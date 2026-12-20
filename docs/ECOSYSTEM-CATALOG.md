@@ -52,21 +52,20 @@ The [official MCP Registry](https://registry.modelcontextprotocol.io/) is the pr
 | [GitHub MCP Server](https://github.com/github/github-mcp-server) | Repository, issue, PR and code-hosting operations | External MCP | Root MIT license checked; configure least-privilege scopes |
 | [Microsoft Playwright MCP](https://github.com/microsoft/playwright-mcp) | Browser automation through structured page snapshots | External MCP | Root Apache-2.0 license checked; browser access can expose authenticated sessions and local data |
 | [Playwright CLI](https://github.com/microsoft/playwright-cli) | CLI-first browser testing for coding agents | CLI + skills | Official docs describe it as a token-efficient option for coding-agent workflows |
-| [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Chrome inspection, debugging, performance and network context | External MCP | Browser profile and page data are sensitive; use isolated test sessions |
+| [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Chrome inspection, debugging, performance and network context | External MCP + CLI + skills | Apache-2.0 shown by repository; browser profile and page data are sensitive |
 | [Context7](https://github.com/upstash/context7) | Current library documentation and code examples | External MCP | Verify current server, package, and terms |
 | [Microsoft MarkItDown](https://github.com/microsoft/markitdown) | Convert documents and files to Markdown; MCP integration is available | Library / MCP | Treat converted documents as untrusted input; inspect supported formats |
-| [Sentry](https://github.com/getsentry/sentry-mcp) | Error and observability context | External MCP | Review event payloads for personal data and secrets |
+| [Sentry Toolkit](https://github.com/getsentry/toolkit) | Sentry CLI and MCP for debugging/observability | External service / CLI | Review event payloads for personal data and secrets |
 | [Atlassian Rovo MCP](https://www.atlassian.com/platform/remote-mcp-server) | Jira and Confluence context/actions | Hosted service | Requires Atlassian account and scoped permissions |
-| [Notion MCP](https://github.com/makenotion/notion-mcp-server) | Notion workspace pages and data | External MCP | Restrict workspace/page access; check official current setup |
-| [Linear](https://linear.app/docs/mcp) | Issue tracking and project context | Hosted service | Scope access to required teams/projects |
-| [Slack MCP](https://github.com/modelcontextprotocol/servers) | Messaging and workspace context via available connectors | External integration | Messaging actions can expose private channels or publish content |
+| [Slack MCP](https://docs.slack.dev/ai/slack-mcp-server/) | Search workspace content and perform Slack actions | Hosted service | Workspace admin approval and data access controls apply |
+| [Linear MCP](https://linear.app/docs/mcp) | Issue tracking and project context/actions | Hosted service | Can find, create, and update Linear objects; restrict workspace access |
 | [Figma](https://www.figma.com/) | Design files, variables, components and design context | Native plugin / MCP | Only useful when actual design assets exist |
 | [Vercel](https://vercel.com/docs) | Deployments, projects, logs and platform operations | Native integration / MCP | Read-only inspection by default; production changes require approval |
 | [Cloudflare](https://developers.cloudflare.com/) | DNS, Workers, storage, security and platform operations | Native integration / MCP | Separate read and write permissions |
 | [Supabase](https://supabase.com/docs) | Database, auth, storage and backend operations | MCP / CLI | Prefer local or read-only database access for review |
 | [Firebase](https://firebase.google.com/docs) | App backend, database, auth and hosting | MCP / CLI | Use project-specific credentials and least privilege |
-| [AWS MCP servers](https://github.com/awslabs/mcp) | AWS service documentation and cloud operations | External MCP collection | High-impact cloud access; start with read-only scopes |
-| [Azure MCP servers](https://github.com/microsoft/mcp) | Azure services and developer workflows | External MCP collection | Confirm exact server ownership and tool permissions |
+| [AWS Agent Toolkit](https://github.com/awslabs/agent-toolkit) | AWS agent skills, tools, and cloud workflows | Toolkit / integrations | AWS Labs identifies this as the successor to its earlier MCP server collection; cloud access is high impact |
+| [Azure MCP Server](https://github.com/mcp/com.microsoft/azure) | Azure service context and operations | MCP | Official registry listing; authenticate with narrowly scoped Azure permissions |
 | [Docker MCP Toolkit](https://docs.docker.com/ai/mcp-catalog-and-toolkit/) | Discover, run, and manage MCP servers | Local platform | Container isolation is not a substitute for reviewing server behavior |
 | [BrowserStack](https://www.browserstack.com/docs/browserstack-mcp-server) | Remote real-device and browser testing | Hosted service / MCP | Availability and cost depend on account plan |
 | [Cline MCP Marketplace](https://cline.bot/mcp-marketplace) | Browse and install MCP servers in Cline | Host-native marketplace | Marketplace listing is discovery, not a safety guarantee |
@@ -77,7 +76,7 @@ The [official MCP Registry](https://registry.modelcontextprotocol.io/) is the pr
 - Source control and CI: GitHub, GitLab, Azure DevOps.
 - Documentation and knowledge: Context7, MarkItDown, Notion, Atlassian.
 - Communication and planning: Slack, Linear, Jira.
-- Cloud and deployment: AWS, Azure, Google Cloud, Cloudflare, Vercel, Docker.
+- Cloud and deployment: AWS Agent Toolkit, Azure, Google Cloud, Cloudflare, Vercel, Docker.
 - Databases and data platforms: PostgreSQL, SQLite, Supabase, Firebase, warehouse-specific servers.
 - Observability: Sentry and platform-specific logs/metrics.
 - Search and retrieval: official registry-listed search providers; verify provider terms and data handling.
