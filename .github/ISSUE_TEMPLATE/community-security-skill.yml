@@ -1,7 +1,7 @@
 name: Community cybersecurity skill contribution
 description: Propose or volunteer to build a defensive application-security or AI-security skill.
 title: "[Community security skill]: "
-labels: ["community", "security", "skills"]
+labels: ["enhancement"]
 body:
   - type: markdown
     attributes:
