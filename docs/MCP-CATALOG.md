@@ -50,7 +50,11 @@ This configures an MCP server; it does not install all browser binaries or prove
 
 Upstream: https://github.com/ChromeDevTools/chrome-devtools-mcp
 
-Credential-free example configuration is provided in mcp/examples/chrome-devtools.mcp.json. The server can inspect and control a live Chrome browser, so use a dedicated test profile and avoid pages containing private or authenticated data. Review the current upstream README before running the example.
+A credential-free example configuration is provided in mcp/examples/chrome-devtools.mcp.json. The example uses an isolated browser profile and opts out of the server's usage-statistics collection. The upstream documentation says usage statistics are enabled by default unless disabled.
+
+The server can inspect and control browser pages. Treat page content as data exposed to the connected MCP client. Use a dedicated test browser, do not sign into personal accounts, and avoid sensitive pages. The example does not guarantee that all browser data is isolated from the host operating system.
+
+Review the current upstream README and privacy notes before enabling it.
 
 ## Example: GitHub MCP
 
