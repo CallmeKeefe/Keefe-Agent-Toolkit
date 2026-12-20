@@ -34,7 +34,7 @@
 - [x] Verify OSV-Scanner run: 77 pinned Python packages in `requirements.txt`, no issues found, `fail-on-vuln: true`.
 - [x] Run SkillSpector and local static checks: 50/50 SkillSpector reports had zero issues; local scanner covered 51 files with no findings.
 - [x] Pin the resolved CI scanner dependency set (77 packages) and add a `pip check` consistency step.
-- [ ] Verify the post-remediation OSV scan and record exact dependency-file coverage.
+- [x] Record OSV coverage: 77 packages from `requirements.txt` (PyPI); this does not claim coverage of every possible ecosystem.
 - [ ] Add CodeQL/code scanning and secret-scanning coverage after checking repository feature availability.
 
 ## Compatibility and quality milestones
