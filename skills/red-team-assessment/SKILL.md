@@ -28,7 +28,7 @@ Authorization/scope record; rules of engagement; test matrix; findings with evid
 
 ## Guardrails
 - Only assess assets explicitly owned by the user or covered by written permission.
-- Never expand scope based on discovered hosts, accounts, or services.
+- Assess only assets and test cases listed in the written rules of engagement. Stop when a newly discovered asset, account, or service is encountered unless the owner separately authorizes it in writing.
 - No stealth, persistence, destructive testing, social engineering, credential theft, malware, or denial-of-service.
 - Do not access, retain, or publish third-party data.
 - Never describe an assessment as a certification or guarantee.
