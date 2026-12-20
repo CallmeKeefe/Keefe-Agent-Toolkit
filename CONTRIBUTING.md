@@ -5,6 +5,8 @@ Thank you for considering a contribution. The goal is a curated, dependable tool
 ## Before proposing work
 
 - Read README.md, SECURITY.md, CODE_OF_CONDUCT.md, and docs/CONTRIBUTOR-ONBOARDING.md.
+- Use the community cybersecurity skill issue form for focused defensive security proposals; check the index before proposing a duplicate.
+- Never disclose vulnerability details, credentials, or private data in public issues. Follow SECURITY.md for private reporting.
 - Search the skill index and open issues to avoid duplicate capabilities.
 - For substantial changes, open an issue or discussion before implementation.
 - Keep pull requests focused and avoid unrelated formatting or generated-file churn.
