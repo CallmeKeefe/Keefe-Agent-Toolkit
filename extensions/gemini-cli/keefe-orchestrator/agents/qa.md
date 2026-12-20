@@ -2,6 +2,7 @@
 name: qa
 description: Run focused validation and report reproducible commands, environment, exit codes, and failures.
 kind: local
+tools: [read_file, list_directory, glob, grep_search, run_shell_command]
 max_turns: 15
 timeout_mins: 15
 ---
