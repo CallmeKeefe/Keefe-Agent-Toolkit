@@ -1,6 +1,6 @@
 # Plugin and Host Extension Catalog
 
-Plugins are host-specific packages. A Claude Code plugin does not automatically install in Cline or Gemini CLI. The links below are upstream entry points, not bundled copies.
+Plugins are host-specific packages. A Claude Code plugin does not automatically install in Cline or another agent host. The links below are upstream entry points, not bundled copies.
 
 ## Candidate integrations
 
@@ -15,8 +15,8 @@ Plugins are host-specific packages. A Claude Code plugin does not automatically 
 | Supabase | Database and backend management | https://claude.com/marketplace/plugins | Use only for Supabase projects |
 | Atlassian | Jira/Confluence workflows | https://claude.com/marketplace/plugins | Use only when the account uses Atlassian |
 | Cline MCP Marketplace | Discover host-compatible MCP servers | https://cline.bot/mcp-marketplace | Marketplace is discovery, not a safety guarantee |
-| Gemini CLI extensions | Host-native extension system | https://geminicli.com/docs/extensions/ | Use Gemini-native packaging |
-| Codex plugins | Host-native plugin system | https://developers.openai.com/codex/plugins/ | Verify current client/version support |
+| Gemini CLI extensions | Host-native extension system | https://geminicli.com/docs/extensions/ | Legacy/transition; official site announces replacement by Antigravity |
+| Codex plugins | Host-native plugin system | https://developers.openai.com/plugins/ | Official plugin format supports skills and optional MCP configuration |
 
 Some marketplace entries may carry a publisher verification label. That is not a blanket security guarantee.
 
@@ -30,7 +30,7 @@ Upstream README documents:
 /plugin install superpowers@claude-plugins-official
 ```
 
-It also documents a Gemini CLI extension installation path. See the upstream README for current instructions.
+It also documents a Gemini CLI extension path. Treat Gemini CLI installation as legacy/transition and verify the current Antigravity migration path before relying on it.
 
 ### Matt Pocock Skills — Claude Code
 
@@ -40,18 +40,30 @@ Upstream README documents:
 claude plugin install mattpocock-skills@claude-plugins-official
 ```
 
-The upstream README also documents Gemini CLI and other client installation paths.
+The upstream README also documents other client installation paths. Verify current support before use.
 
 ### Chrome DevTools MCP plugin
 
-The upstream project documents host-specific plugin installation for supported hosts. It bundles skills and a browser debugging integration. Review its permissions and browser-profile behavior before installing. See its README: https://github.com/ChromeDevTools/chrome-devtools-mcp
+The upstream project documents host-specific plugin installation. For Claude Code, its README describes adding the ChromeDevTools marketplace and installing the plugin. Codex and Gemini CLI installation instructions are also documented upstream. See https://github.com/ChromeDevTools/chrome-devtools-mcp
+
+The plugin bundles browser tooling and companion skills. It can inspect and control browser pages; do not use it with private accounts or sensitive browser sessions unless the access is intentional and approved.
+
+### Codex plugins
+
+OpenAI documents a portable plugin package with a root plugin manifest, optional skills, and optional MCP configuration. Codex CLI supports marketplace management commands such as:
+
+```text
+codex plugin marketplace add owner/repo
+```
+
+See https://developers.openai.com/plugins/ for the current package structure and installation guidance. This toolkit has not yet been packaged or tested as a Codex plugin.
 
 ## Host distinction
 
 - Claude Code plugins use Claude Code marketplaces and plugin commands.
 - Cline has its own extension, skill, and MCP configuration surfaces.
-- Gemini CLI has its own extensions and Agent Skills support.
-- Codex has its own plugin and skill mechanisms.
+- Codex supports a portable plugin format and Agent Skills.
+- Gemini CLI documentation remains available, but the product is in a transition to Antigravity.
 - OpenCode, Cursor, and VS Code integrations each have host-specific configuration and capabilities.
 
 Do not copy a plugin manifest from one host into another and claim compatibility. Prefer portable Agent Skills for instructions and separate host adapters for native features.
