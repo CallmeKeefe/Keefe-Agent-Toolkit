@@ -11,8 +11,8 @@ Keefe Agent Toolkit brings together original, reusable agent skills, workflow pl
 | Area | Purpose |
 |---|---|
 | skills/ | Original, task-focused Agent Skills using SKILL.md |
-| agents/ | Portable role definitions for planning, research, implementation, review, and QA |
-| workflows/ | Human-approved procedures from research through release |
+| agents/ | Portable specialist role definitions for planning, research, architecture, implementation, review, QA, and release |
+| workflows/ | Human-approved procedures from discovery through release |
 | mcp/ | Credential-free MCP configuration examples |
 | docs/ | Setup, compatibility, security, mobile QA, ecosystem catalog, and adoption policy |
 | tests/ | Lightweight checks for skill metadata and repository hygiene |
@@ -20,7 +20,13 @@ Keefe Agent Toolkit brings together original, reusable agent skills, workflow pl
 
 ## Skills
 
-The current library includes repository reconnaissance, evidence-first research, planning, implementation and tests, code review, security review, responsive/mobile QA, multi-agent orchestration, accessibility audits, performance audits, dependency and supply-chain review, API integration review, debugging/root-cause analysis, data-quality analysis, and threat modeling.
+The library currently contains 23 original skills covering:
+
+- **Planning:** product discovery, repository reconnaissance, evidence-first research, plan-before-build, architecture decision records.
+- **Engineering:** implementation and tests, debugging/root-cause analysis, test-strategy design, database design review, API integration review.
+- **Quality:** code review, frontend design review, responsive/mobile QA, accessibility audit, performance audit, documentation quality.
+- **Security and reliability:** security review, threat modeling, dependency/supply-chain review, release engineering.
+- **AI and data:** AI-system evaluation, data-quality analysis, multi-agent orchestration.
 
 Start with only the skills relevant to the task. Loading every skill into every session adds noise and context cost.
 
@@ -50,7 +56,7 @@ A practical starting set:
 - accessibility-audit
 - responsive-mobile-qa
 
-Add specialist skills such as performance-audit, dependency-supply-chain-review, api-integration-review, data-quality-analysis, or threat-modeling only when needed.
+Add specialist skills only when the task needs them.
 
 ### 2. Install for your agent
 
@@ -66,7 +72,7 @@ See docs/SETUP-WINDOWS.md. The canonical source is skills/. Copy or link selecte
 - Third-party copying, attribution, and licensing: docs/UPSTREAM-ADOPTION.md.
 - Hardware-aware installation choices: docs/RESOURCE-PROFILES.md.
 
-No credentials are included. No integration is automatically installed by this repository.
+Credential-free examples currently include Playwright, GitHub, Chrome DevTools, and Linear. Remote services may require account authorization and host support. No credentials are included and no integration is automatically installed.
 
 ## Repository status
 
