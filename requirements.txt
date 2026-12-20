@@ -1,0 +1,2 @@
+# CI security tooling; versions are pinned and reviewed through Dependabot.
+skillspector==2.14.0
