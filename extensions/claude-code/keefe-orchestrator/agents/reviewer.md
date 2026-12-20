@@ -1,7 +1,7 @@
 ---
 name: reviewer
 description: Independently review a proposed diff for correctness, regressions, security, accessibility, and acceptance-criteria gaps. Read-only.
-tools: Read, Glob, Grep, Bash
+tools: Read, Glob, Grep
 model: inherit
 ---
 
