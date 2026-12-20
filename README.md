@@ -10,24 +10,24 @@ Keefe Agent Toolkit brings together original, reusable agent skills, workflow pl
 
 | Area | Purpose |
 |---|---|
-| skills/ | 28 original, task-focused Agent Skills using SKILL.md |
+| skills/ | 29 original, task-focused Agent Skills using SKILL.md |
 | agents/ | Portable specialist role definitions for planning, research, architecture, implementation, review, QA, and release |
 | workflows/ | Human-approved procedures from discovery through release |
 | mcp/ | Credential-free MCP configuration examples |
-| docs/ | Setup, model routing, context/memory, security, mobile QA, ecosystem catalog, and adoption policy |
+| docs/ | Setup, model routing, context/memory, search, security, mobile QA, ecosystem catalog, and adoption policy |
 | third-party/ | Canonical links and provenance notes for independently maintained integrations |
 | tests/ | Lightweight checks for skill metadata and repository hygiene |
 | SOURCES.md | Source and license register |
 
 ## Skills
 
-The library contains 28 first-party skills across:
+The library contains 29 first-party skills across:
 - **Planning:** product discovery, repository reconnaissance, evidence-first research, plan-before-build, architecture decision records.
 - **Engineering:** implementation and tests, debugging, test strategy, database design, API integration, release engineering.
 - **Quality:** code review, frontend design, responsive/mobile QA, accessibility, performance, documentation quality.
 - **Security and reliability:** security review, threat modeling, dependency/supply-chain review.
 - **AI and data:** AI-system evaluation, data-quality analysis, multi-agent orchestration.
-- **Agent operations:** model routing, context and long-term memory, tool discovery and permissions, research/source verification, token-budget auditing.
+- **Agent operations:** model routing, context and long-term memory, tool discovery and permissions, research/source verification, token-budget auditing, search strategy.
 
 Load only relevant skills. Loading every skill into every session adds noise and context cost.
 
@@ -50,8 +50,9 @@ Load only relevant skills. Loading every skill into every session adds noise and
 - [Model routing, context, and long-term memory](docs/MODEL-ROUTING-CONTEXT-MEMORY.md)
 - [Tool access and security model](docs/TOOL-ACCESS-AND-SECURITY.md)
 - [Token-efficiency integrations: Ponytail and Caveman](docs/TOKEN-EFFICIENCY-TOOLS.md)
+- [Search and retrieval tools](docs/SEARCH-AND-RETRIEVAL.md)
 
-Model aliases such as fast, balanced, reasoning, and long-context must map to real provider model IDs in local settings. Verify current pricing, context limits, tool support, privacy, and availability. A skill cannot grant a model or tool access that the host does not provide.
+Model aliases such as fast, balanced, reasoning, and long-context must map to real provider model IDs in local settings. Verify current pricing, context limits, tool support, privacy, and availability. A skill cannot grant tools or model access that the host does not provide.
 
 ## Integrations and governance
 
