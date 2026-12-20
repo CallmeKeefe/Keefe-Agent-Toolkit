@@ -84,7 +84,7 @@ The first specialist scan identified wording-related findings in several defensi
 **Static security assessment passed for the exact skill content scanned at commit 4b54155096c838b53689df6abebb0043f25c86d9.** No suspicious content was detected by the configured checks. This is not an antivirus guarantee, does not prove the package harmless, and does not establish that AI-generated outputs are hallucination-free. Functional quality, factuality, and host compatibility remain separate validation tasks.
 
 
-## Application-security expansion (PR pending review)
+## Application-security expansion (PR #7 final validation)
 
 Twelve first-party defensive skills were added on branch `feat/application-security-skill-pack`:
 
@@ -101,7 +101,13 @@ Twelve first-party defensive skills were added on branch `feat/application-secur
 - sql-injection-prevention
 - xss-prevention
 
-These new files have not yet received the CI SkillSpector/static scan for this branch. Initial proposed task cases are recorded in `evals/application-security-skill-evaluation.json`; baseline/treatment runs remain pending. Do not treat the previous 38-skill scan as evidence for these additions. The new CI workflow also adds OSV-Scanner for supported dependency manifests/lockfiles; its first run and actual discovered-file coverage must be inspected before claiming scan completion.
+Final validation for the application-security skills was completed in PR #7. The evaluation cases are recorded in `evals/application-security-skill-evaluation.json`; baseline/treatment runs remain pending.
+
+- Metadata validation passed for all 50 skills.
+- NVIDIA SkillSpector 2.14.0 inspected 50/50 skills; all 50 reports had zero issues, LOW risk, and SAFE recommendations.
+- Local static hygiene scanner covered 51 files and returned `NO_FINDINGS`; scanner unit tests passed.
+- OSV-Scanner run 50625264765 scanned 77 packages from `requirements.txt` and returned `No issues found` with `fail-on-vuln: true`; `pip check` passed.
+- These are scoped static and dependency checks, not antivirus, dynamic execution, a factuality benchmark, or proof that every possible ecosystem is covered.
 
 
 ## Initial dependency scan findings and remediation (PR validation)
