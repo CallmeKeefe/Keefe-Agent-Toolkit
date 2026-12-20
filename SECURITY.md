@@ -6,7 +6,7 @@ Report vulnerabilities in files maintained by this repository. For vulnerabiliti
 
 ## Reporting
 
-Do not publish credentials, tokens, private student data, or exploitable details in a public issue. Use GitHub's private vulnerability reporting feature if enabled, or contact the repository maintainer privately.
+Do not publish credentials, tokens, private student data, or exploitable details in a public issue. Use GitHub's private vulnerability reporting flow from the repository's Security tab when enabled: https://github.com/CallmeKeefe/Keefe-Agent-Toolkit/security/advisories/new. If the flow is unavailable, open only a minimal public issue asking the maintainer to enable a private reporting channel; do not include technical details there.
 
 ## Safe operating rules
 
