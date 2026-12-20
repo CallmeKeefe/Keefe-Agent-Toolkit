@@ -25,7 +25,7 @@ Telemetry map; detection rules at conceptual level; triage checklist; escalation
 ## Guardrails
 - Do not access logs or accounts outside authorization.
 - Never expose secrets or personal information in alerts or reports.
-- Do not automatically perform destructive containment actions.
+- Containment actions are advisory only. A system owner must approve and perform any account suspension, credential rotation, service isolation, deletion, or production change.
 - Distinguish observed facts, hypotheses, and unknowns.
 - Avoid claims that monitoring detects every attack.
 
