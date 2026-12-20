@@ -119,3 +119,10 @@ Remediation in this PR:
 Relevant advisories include the HTTPX2/HTTPCore2 TLS handling issue (fixed in the 2.10.0+ line) and the HTTPX2 compressed-response and other parsing/request-handling issues (fixed in later 2.10.0–2.12.0 releases), plus OpenTelemetry API tracestate parsing (fixed in 1.45.2+). See the primary advisory records linked in SOURCES.md.
 
 **Status:** remediation is staged; the post-remediation scan is pending. Do not merge until the new OSV run and all other CI checks pass. This record is not a claim that every possible dependency source in the repository is covered.
+
+
+## SkillSpector heuristic dispositions
+
+The first static SkillSpector report identified low-severity heuristic findings in `dependency-vulnerability-scanning` (EA2) and `red-team-assessment` (EA3). The skill wording was clarified to require explicit human approval for dependency changes and strict written authorization for every assessed asset; the next scan reported zero findings for both.
+
+The subsequent report identified one low-severity EA2 heuristic in `blue-team-detection-response` because containment was described as an action that should not be performed automatically. The wording has now been narrowed: containment is advisory only and must be approved and performed by the system owner. A final SkillSpector rerun is pending.
