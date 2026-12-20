@@ -18,7 +18,7 @@ Plugins are host-specific packages. A Claude Code plugin does not automatically 
 | Gemini CLI extensions | Host-native extension system | https://geminicli.com/docs/extensions/ | Legacy/transition; official site announces replacement by Antigravity |
 | Codex plugins | Host-native plugin system | https://developers.openai.com/plugins/ | Official plugin format supports skills and optional MCP configuration |
 
-Some marketplace entries may carry a publisher verification label. That is not a blanket security guarantee.
+Some marketplace entries may carry a publisher verification label. That is not a blanket security guarantee.\n\n## First-party: Keefe Orchestrator\n\nThis toolkit now includes experimental host-native packages (no external dependencies or bundled executables):\n\n- **Claude Code:** `extensions/claude-code/keefe-orchestrator` — plugin manifest, `/keefe-orchestrator:orchestrate` skill, and six specialist subagents. Local test: `claude --plugin-dir .\\extensions\\claude-code\\keefe-orchestrator`.\n- **Gemini CLI:** `extensions/gemini-cli/keefe-orchestrator` — extension manifest, `/keefe:orchestrate` command, skill, and six specialist subagents. Local link: `gemini extensions link .\\extensions\\gemini-cli\\keefe-orchestrator`.\n\nBoth packages are experimental until tested against current installed host versions. They do not install provider CLIs, configure credentials, bypass quotas, or automatically merge. See [Multi-Agent Orchestration](MULTI-AGENT-ORCHESTRATION.md).
 
 ## Verified upstream references
 
