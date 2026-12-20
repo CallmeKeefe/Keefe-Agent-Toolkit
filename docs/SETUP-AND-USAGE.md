@@ -178,8 +178,8 @@ The repository CI workflow runs the local static checks and NVIDIA SkillSpector.
 python tests/validate_skills.py
 python tests/scan_skills.py --all
 python -m unittest discover -s tests -p "test_*.py"
-python -m pip install "skillspector==2.13.9"
-skillspector scan skills/ --recursive --no-llm --format markdown
+python -m pip install "skillspector==2.14.0"
+skillspector scan skills/ --recursive --max-skills 50 --no-llm --fail-on-incomplete --format markdown
 ~~~
 
 The no-LLM option avoids sending skill contents to a model provider. Read docs/SECURITY-REVIEW-PIPELINE.md before using semantic analysis or installing an unfamiliar skill. A clean scan is not a guarantee that a package is safe.

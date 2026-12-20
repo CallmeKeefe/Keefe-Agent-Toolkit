@@ -17,4 +17,4 @@ Do not remove upstream copyright or license notices.
 
 ## CI-only security scanner dependency
 
-The GitHub Actions trust workflow installs NVIDIA SkillSpector from PyPI at version 2.13.9. The upstream project is licensed Apache-2.0. No SkillSpector source files are copied into this repository. The scanner and its transitive dependencies execute only in the CI runner; consult the upstream project and package metadata for current notices and dependency licenses.
+The GitHub Actions trust workflow installs NVIDIA SkillSpector from PyPI at version 2.14.0. The upstream project is licensed Apache-2.0. No SkillSpector source files are copied into this repository. The scanner and its transitive dependencies execute only in the CI runner; consult the upstream project and package metadata for current notices and dependency licenses.

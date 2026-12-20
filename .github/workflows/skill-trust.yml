@@ -55,9 +55,9 @@ jobs:
       - name: Test local scanner
         run: python -m unittest discover -s tests -p "test_*.py"
       - name: Install NVIDIA SkillSpector
-        run: python -m pip install --disable-pip-version-check "skillspector==2.13.9"
+        run: python -m pip install --disable-pip-version-check "skillspector==2.14.0"
       - name: Run NVIDIA SkillSpector (static-only)
-        run: skillspector scan skills/ --recursive --no-llm --format markdown --output ci-reports/skillspector-report.md
+        run: skillspector scan skills/ --recursive --max-skills 50 --no-llm --fail-on-incomplete --format markdown --output ci-reports/skillspector-report.md
       - name: Retain security reports
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4

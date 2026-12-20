@@ -16,7 +16,7 @@ A metadata check is not a security review. A clean scan is not proof of quality.
 
 ## Automated checks
 
-CI runs skill metadata validation, repository-specific static hygiene checks, scanner unit tests, and NVIDIA SkillSpector in static-only mode across the skill tree.
+CI runs skill metadata validation, repository-specific static hygiene checks, scanner unit tests, and NVIDIA SkillSpector in static-only mode across the skill tree. The recursive scan limit is raised to 50 (the upstream default is 32) and incomplete scans fail, so all 38 skills must be included.
 
 The local scanner never executes scanned files. It is a transparent heuristic layer, not antivirus and not a replacement for SkillSpector.
 
@@ -54,7 +54,7 @@ python -m unittest discover -s tests -p "test_*.py"
 Install the specialist scanner in a Python 3.12–3.15 environment:
 
 ~~~powershell
-python -m pip install "skillspector==2.13.9"
+python -m pip install "skillspector==2.14.0"
 skillspector --version
 skillspector scan skills/ --recursive --no-llm --format markdown
 ~~~
