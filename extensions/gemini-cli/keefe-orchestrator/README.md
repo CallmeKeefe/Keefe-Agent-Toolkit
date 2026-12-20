@@ -1,5 +1,7 @@
 # Keefe Orchestrator — Gemini CLI Extension
 
+> **Transition warning:** Gemini CLI's official site announces that Gemini CLI is being replaced by Antigravity. This package targets the Gemini CLI extension format only; it is not compatible with Antigravity unless a separate adapter is implemented and tested.
+
 This extension adds the `/keefe:orchestrate` command, an on-demand orchestration skill, and six specialist subagents.
 
 ## Link locally
