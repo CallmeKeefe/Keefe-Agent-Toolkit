@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security vulnerability privately
+    url: https://github.com/CallmeKeefe/Keefe-Agent-Toolkit/security/advisories/new
+    about: Do not post exploit details, secrets, or private data in a public issue. Use the private advisory flow.
+  - name: Community contribution guide
+    url: https://github.com/CallmeKeefe/Keefe-Agent-Toolkit/blob/main/CONTRIBUTING.md
+    about: Read the contribution requirements before proposing a skill or change.
