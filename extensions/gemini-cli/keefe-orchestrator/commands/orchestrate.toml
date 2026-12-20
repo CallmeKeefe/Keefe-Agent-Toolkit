@@ -1,0 +1,8 @@
+description = "Coordinate a substantial task through a lead agent, specialist subagents, independent review, and verified integration."
+prompt = """
+Use the keefe-orchestrator skill and coordinate this task as the lead agent.
+
+Task: {{args}}
+
+Inspect project instructions and Git state first. Define acceptance criteria and non-goals. Delegate only independent tasks, default to two workers, assign non-overlapping ownership, and keep research/review read-only. Use separate Git worktrees for parallel code-writing. Verify worker reports against actual diffs and test output. Do not merge, deploy, publish, delete, spend, or change permissions without explicit user approval. Return the task graph, agents used, evidence, risks, and next action.
+"""
