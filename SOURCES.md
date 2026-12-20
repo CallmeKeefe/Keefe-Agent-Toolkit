@@ -15,7 +15,7 @@ A link or attribution is not a claim of endorsement. Upstream projects remain in
 | [obra/superpowers](https://github.com/obra/superpowers) | MIT; root LICENSE blob SHA abf0390320aa14406af7a520b9b0739fdda9bf08 | Brainstorm → spec → plan → implementation → review discipline | No upstream files copied |
 | [Addy Osmani Agent Skills](https://github.com/addyosmani/agent-skills) | MIT; root LICENSE blob SHA d67778ada6b9cda6227e9130da182c13e73c8b2e | Engineering lifecycle, testing, security, performance and accessibility evaluation | No upstream files copied |
 | [VoltAgent Claude Code Skills](https://github.com/VoltAgent/claude-code-skills) | MIT; root LICENSE blob SHA a0d0a9bbe350d5c6f22a61ca408364e1c36c964d | Discovery index for vendor and community skills | No upstream files copied; individual skill provenance still requires review |
-| [Awesome MCP Servers](https://github.com/punkpeye/awesome-mcp-servers) | MIT; root LICENSE blob SHA 7f5a6e30ea24860b1528cfb7a54cf777650fd46a | MCP server discovery index | No upstream files copied; listed servers have separate terms |
+| [Awesome MCP Servers](https://github.com/punkpeye/awesome-mcp-servers) | MIT; root LICENSE blob SHA 7f5a6e30ea24860b1528cfb7a54cf777650fd46a | MCP server discovery index | No upstream files copied; listed servers have separate licenses and terms |
 | [Microsoft Playwright MCP](https://github.com/microsoft/playwright-mcp) | Apache-2.0; root LICENSE blob SHA cefe596afef12e19a8e5e923f1a04c7da3188760 | Browser automation and MCP configuration reference | No upstream files copied |
 | [GitHub MCP Server](https://github.com/github/github-mcp-server) | MIT; root LICENSE blob SHA 9a9cc50d37ea399f7ccc2f14b6c6d4cc4de02efc | GitHub API integration reference and permission guidance | No upstream files copied |
 | [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | MIT; root LICENSE blob SHA 1e71cbf26660f31903807d099fe902c098fc7e4c | Design-system and UI quality inspiration | No upstream files copied |
@@ -28,6 +28,7 @@ A link or attribution is not a claim of endorsement. Upstream projects remain in
 | [Claude Code documentation](https://code.claude.com/docs/en/features-overview) | Documentation source | Native extension model: skills, subagents, hooks, MCP and plugins | Linked only |
 | [Playwright MCP documentation](https://playwright.dev/docs/getting-started-mcp) | Documentation source | Browser automation and host configuration distinctions | Linked only |
 | [Playwright CLI documentation](https://playwright.dev/docs/getting-started-cli) | Documentation source | Coding-agent browser automation workflow | Linked only |
+| [Chrome DevTools MCP documentation](https://developer.chrome.com/docs/devtools/agents) | Documentation source | Browser diagnostics and agent workflows | Linked only |
 | [Slack MCP documentation](https://docs.slack.dev/ai/slack-mcp-server/) | Documentation source; Slack terms apply | Slack workspace integration discovery | Linked only |
 | [Linear MCP documentation](https://linear.app/docs/mcp) | Documentation source; Linear terms apply | Issue tracking integration discovery | Linked only |
 | [Sentry Toolkit](https://github.com/getsentry/toolkit) | Not checked for redistribution | Observability integration discovery | Linked only |
@@ -38,13 +39,14 @@ A link or attribution is not a claim of endorsement. Upstream projects remain in
 | [BrowserStack MCP documentation](https://www.browserstack.com/docs/browserstack-mcp-server/tools/mobile-browser-control) | Service documentation; service terms apply | Optional real-device testing reference | Linked only |
 | [Gemini CLI Agent Skills docs](https://geminicli.com/docs/cli/skills/) | Documentation source | Gemini CLI skill discovery, paths, and management | Linked only |
 | [Cline Skills docs](https://docs.cline.bot/customization/skills) | Documentation source | Cline skill behavior and management | Linked only |
+| [Codex plugins documentation](https://developers.openai.com/codex/plugins/) | Documentation source | Codex-native plugin discovery | Linked only |
 
 ## Corrections and cautions
 
 - Do not use unverified star counts or popularity claims in marketing copy.
 - A verified marketplace listing is not a guarantee that every version, dependency, permission, or workflow is risk-free.
 - A repository being MIT- or Apache-2.0-licensed does not automatically mean every dependency, asset, model, or linked service has the same license.
-- Aggregators may contain vendor-authored or community-authored files with separate provenance. Review each candidate skill.
+- Aggregators may contain vendor-authored or community-authored files with separate terms. Review each candidate skill.
 - MCP servers, agent skills, plugins, and developer tools are different integration types. They are not interchangeable and do not share one universal installation manifest.
 - A directory listing or official registry entry is not a security certification.
 - No upstream source code, skill directory, plugin, or MCP server implementation is redistributed by this release.
