@@ -1,5 +1,15 @@
 # Changelog
 
+## Unreleased — agent intelligence, memory, and token efficiency
+
+- Added five original skills: model routing, context and memory management, tool discovery and permissions, research/source verification, and token-budget auditing.
+- Added step-by-step clone, setup, install, validation, and usage instructions for Windows and common agent hosts.
+- Added provider-neutral model-tier guidance and long-running task memory/compaction protocols.
+- Added a least-privilege tool access and security model.
+- Documented canonical Ponytail (MIT) and Caveman (Apache-2.0) integrations without copying upstream source files.
+- Added guidance to measure token savings rather than relying on unverified benchmark claims.
+- Expanded README and setup references.
+
 ## Unreleased — specialist skills and workflows
 
 - Added eight original skills: product discovery, architecture decision records, test-strategy design, AI-system evaluation, database design review, release engineering, documentation quality, and frontend design review.
