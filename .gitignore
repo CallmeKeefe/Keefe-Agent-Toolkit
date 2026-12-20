@@ -25,3 +25,8 @@ __pycache__/
 # Generated security reports
 .ci-reports/
 skillspector-report.md
+
+# Generated security reports
+.ci-reports/
+ci-reports/
+skillspector-report.md
