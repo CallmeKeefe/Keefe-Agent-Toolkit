@@ -57,7 +57,7 @@ All 50 skills in this directory are first-party procedures authored for this too
 
 ## Evaluation
 
-Initial proposed cases for the new application-security skill pack are in `evals/application-security-skill-evaluation.json`. They have not been run; do not treat them as benchmark results.
+Initial proposed cases for the new application-security skill pack are in `evals/application-security-skill-evaluation.json`. They have not been run; do not treat them as benchmark results. The CI scanner environment is pinned in `requirements.txt`, including resolved transitive versions, and checked with `pip check`.
 
 ## Usage guidance
 
