@@ -1,6 +1,6 @@
 # Skills Index
 
-All 38 skills in this directory are first-party procedures authored for this toolkit. They are concise playbooks, not executable tools and not guarantees of correctness.
+All 50 skills in this directory are first-party procedures authored for this toolkit. They are concise playbooks, not executable tools and not guarantees of correctness.
 
 | Skill | Use it when |
 |---|---|
@@ -50,3 +50,16 @@ All 38 skills in this directory are first-party procedures authored for this too
 - Treat each skill as a process aid, not proof that the task is safe or correct.
 - Record commands, versions, evidence, and untested areas honestly.
 - Ask before destructive actions, deployments, publishing, or permission changes.
+
+| api-security-review | Reviewing REST, GraphQL, webhook, and service APIs for authentication, authorization, validation, rate limits, and data exposure |
+| authentication-session-security | Reviewing login, password storage, MFA, account recovery, and session lifecycle |
+| authorization-access-control | Enforcing server-side permissions, ownership, tenant isolation, and least privilege |
+| blue-team-detection-response | Designing security monitoring, alert triage, incident response, and recovery |
+| dependency-vulnerability-scanning | Scanning supported manifests, lockfiles, SBOMs, and containers for known vulnerabilities |
+| http-security-headers | Reviewing CSP, HSTS, cookies, CORS, caching, and HTTP response security headers |
+| input-validation-output-encoding | Defining server-side validation, safe file handling, size limits, and context-aware encoding |
+| llm-application-security | Reviewing RAG and tool-using AI applications for prompt injection, data leakage, and excessive agency |
+| red-team-assessment | Planning authorized, bounded, non-destructive security assessments in labs or approved environments |
+| secure-ci-cd-supply-chain | Auditing CI permissions, action pinning, secrets, artifact integrity, and deployment gates |
+| sql-injection-prevention | Reviewing SQL construction, parameterized queries, stored procedures, and database privileges |
+| xss-prevention | Preventing reflected, stored, and DOM-based XSS through safe rendering and encoding |
