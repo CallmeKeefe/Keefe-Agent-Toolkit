@@ -59,14 +59,26 @@ The following nine first-party skills were authored and read during this change:
 
 Their static scanner and metadata validation results remain pending the GitHub Actions run for this pull request.
 
-## Required next evidence
+## Automated assessment at commit 4b54155096c838b53689df6abebb0043f25c86d9
 
-1. Run the new local static hygiene checks and scanner unit tests.
-2. Run NVIDIA SkillSpector in static-only mode against all 38 skills.
-3. Review all findings and document false-positive dispositions.
-4. Run host discovery checks in Claude Code before claiming compatibility.
-5. Create baseline/treatment evaluation cases before publishing claims that any skill improves model performance.
+- GitHub Actions run: https://github.com/CallmeKeefe/Keefe-Agent-Toolkit/actions/runs/50622947430
+- Metadata validation: passed for all 38 skills.
+- Repository static hygiene check: NO_FINDINGS.
+- Local scanner scope: 39 files in the skill tree; repository-wide text scan mode was enabled for credential-pattern and hidden-Unicode checks.
+- Scanner unit tests: 9 passed.
+- NVIDIA SkillSpector: version 2.14.0; static-only mode; 38/38 skills inspected; 100% coverage; 0 reported issues; all 38 received LOW risk and SAFE recommendation.
+- Scan command: skillspector scan skills/ --recursive --max-skills 50 --no-llm --fail-on-incomplete --format markdown.
+- Security report artifact retained by GitHub Actions until 2027-01-19.
+- No skill code was executed and no LLM semantic scan was run. Dependency contents were not requested.
+
+The first specialist scan identified wording-related findings in several defensive guardrails. Those statements were reviewed and rewritten for clarity; the final full scan reported zero issues.
+
+## Remaining validation
+
+1. Verify skill discovery in Claude Code and other intended hosts; repository metadata validation does not establish host discovery.
+2. Run baseline/treatment task evaluations before publishing claims that a skill improves model performance.
+3. Review the scanner and dependency pins when NVIDIA publishes a new release.
 
 ## Decision
 
-**Manual review only; automated security assessment pending.** No malware-free or hallucination-free guarantee is made. This register records the exact scope and limitations so contributors do not mistake a source read for a complete security audit.
+**Static security assessment passed for the exact skill content scanned at commit 4b54155096c838b53689df6abebb0043f25c86d9.** No suspicious content was detected by the configured checks. This is not an antivirus guarantee, does not prove the package harmless, and does not establish that AI-generated outputs are hallucination-free. Functional quality, factuality, and host compatibility remain separate validation tasks.

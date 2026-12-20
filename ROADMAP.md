@@ -20,8 +20,8 @@
 - [x] Retain scan reports as workflow artifacts.
 - [x] Add contributor onboarding, PR template, skill proposal form, and code of conduct.
 - [x] Add skill evaluation guidance and template.
-- [ ] Verify the new trust workflow succeeds on GitHub Actions.
-- [ ] Review scanner findings and manually disposition any warnings.
+- [x] Verify the new trust workflow succeeds on GitHub Actions (run 50622947430).
+- [x] Review scanner findings and disposition the initial wording-related false positives; final scan reported zero issues.
 - [ ] Run baseline/treatment evaluations for skills before publishing benchmark claims.
 
 ## Compatibility and quality milestones
