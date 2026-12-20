@@ -21,13 +21,17 @@ A link or attribution is not a claim of endorsement. Upstream projects remain in
 | [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | MIT; root LICENSE blob SHA 1e71cbf26660f31903807d099fe902c098fc7e4c | Design-system and UI quality inspiration | No upstream files copied |
 | [MCP reference servers](https://github.com/modelcontextprotocol/servers) | Mixed licensing transition; inspect exact files and revision | Protocol reference and implementation examples | No upstream files copied |
 | [Anthropic Skills](https://github.com/anthropics/skills) | Root LICENSE path returned 404 in earlier check | Reference examples and document workflows | No upstream files copied; individual rights must be established before redistribution |
+| [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Apache-2.0 shown by repository | Browser debugging, performance, and automation discovery | Linked only; no upstream files copied |
+| [AWS Agent Toolkit](https://github.com/awslabs/agent-toolkit) | Not checked for redistribution | AWS agent workflow discovery | Linked only; no upstream files copied |
+| [Azure MCP Server](https://github.com/mcp/com.microsoft/azure) | Registry listing; no code license review | Azure integration discovery | Linked only; no upstream files copied |
 | [Official MCP Registry](https://modelcontextprotocol.io/registry/about) | Registry metadata service; not a code license review | Discover published MCP server metadata | Linked only |
 | [Claude Code documentation](https://code.claude.com/docs/en/features-overview) | Documentation source | Native extension model: skills, subagents, hooks, MCP and plugins | Linked only |
 | [Playwright MCP documentation](https://playwright.dev/docs/getting-started-mcp) | Documentation source | Browser automation and host configuration distinctions | Linked only |
 | [Playwright CLI documentation](https://playwright.dev/docs/getting-started-cli) | Documentation source | Coding-agent browser automation workflow | Linked only |
-| [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Not checked for redistribution | Browser diagnostics and performance discovery | Linked only |
+| [Slack MCP documentation](https://docs.slack.dev/ai/slack-mcp-server/) | Documentation source; Slack terms apply | Slack workspace integration discovery | Linked only |
+| [Linear MCP documentation](https://linear.app/docs/mcp) | Documentation source; Linear terms apply | Issue tracking integration discovery | Linked only |
+| [Sentry Toolkit](https://github.com/getsentry/toolkit) | Not checked for redistribution | Observability integration discovery | Linked only |
 | [Microsoft MarkItDown](https://github.com/microsoft/markitdown) | Not checked for redistribution | Document conversion and MCP discovery | Linked only |
-| [Sentry MCP](https://github.com/getsentry/sentry-mcp) | Not checked for redistribution | Observability discovery | Linked only |
 | [Atlassian Rovo MCP](https://www.atlassian.com/platform/remote-mcp-server) | Service terms apply; no source copied | Jira/Confluence integration discovery | Linked only |
 | [Docker MCP Toolkit](https://docs.docker.com/ai/mcp-catalog-and-toolkit/) | Documentation source | MCP discovery and local server management | Linked only |
 | [Cline MCP Marketplace](https://cline.bot/mcp-marketplace) | Marketplace listing; each server has separate terms | Cline-native MCP discovery and installation | Linked only |
