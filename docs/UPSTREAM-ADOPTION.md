@@ -11,7 +11,7 @@ Keep the project in its original repository. Add a catalog entry, explain its us
 Write a new, independently authored workflow that describes the same general engineering process without copying protected wording or code. Cite the upstream project as inspiration where appropriate. Keep the procedure meaningfully original and record the design rationale.
 
 ### 3. Vendor
-Copy a specific upstream file or directory only after reviewing the exact source revision and all applicable licenses. Preserve required copyright and license notices. Place it under a clearly separated third_party/<owner>_<project>/ directory. Do not rewrite upstream history as first-party work.
+Copy a specific upstream file or directory only after reviewing the exact source revision and all applicable licenses. Preserve required copyright and license notices. Place it under a clearly separated third_party/&lt;owner&gt;_&lt;project&gt;/ directory. Do not rewrite upstream history as first-party work.
 
 ### 4. Wrap
 Create a Keefe-authored adapter, installer, or configuration template that invokes the upstream tool without bundling its source. Keep the dependency pinned or version-constrained and explain how to update it.
@@ -43,8 +43,8 @@ A public GitHub repository is not automatically public domain. Attribution alone
 ## Directory separation
 
 - First-party original work: skills/, agents/, workflows/, rules/, commands/.
-- Host adapters authored here: adapters/<host>/.
-- Third-party redistributed files: third_party/<owner>_<project>/.
+- Host adapters authored here: adapters/&lt;host&gt;/.
+- Third-party redistributed files: third_party/&lt;owner&gt;_&lt;project&gt;/.
 - External services and tools not redistributed: documented in docs/ECOSYSTEM-CATALOG.md.
 - Provenance and license details: SOURCES.md and THIRD_PARTY_NOTICES.md.
 
