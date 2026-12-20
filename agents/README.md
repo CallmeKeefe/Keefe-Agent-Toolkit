@@ -1,0 +1,19 @@
+# Agent Role Index
+
+Role files define responsibilities and boundaries. They are not autonomous permissions; the host's actual tool access and user approvals still apply.
+
+| Role | File | Primary responsibility |
+|---|---|---|
+| Planner | planner.md | Convert a request into requirements, non-goals, and an approved plan |
+| Researcher | researcher.md | Find primary sources and maintain claim-to-source evidence |
+| Implementer | implementer.md | Make bounded changes within explicitly approved files |
+| Reviewer | reviewer.md | Independently inspect changes and report findings without editing |
+| QA | qa.md | Run approved checks and capture reproducible evidence |
+| Architect | architect.md | Compare architectural options and draft decision records |
+| Test Engineer | test-engineer.md | Design and implement bounded tests |
+| Product Discovery | product-discovery.md | Clarify users, problems, scope, and acceptance criteria |
+| Release Manager | release-manager.md | Verify release readiness without publishing or deploying |
+
+## Orchestration
+
+Use one lead agent to own the task, define file boundaries, and integrate results. Parallelize only independent work. Do not assign multiple agents to edit the same files concurrently.
