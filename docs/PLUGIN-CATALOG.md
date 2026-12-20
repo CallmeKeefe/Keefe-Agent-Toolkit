@@ -78,3 +78,10 @@ Do not install every candidate. Add a plugin only when:
 - it does not duplicate an existing tool without a clear benefit.
 
 No plugin is automatically installed by this toolkit.
+
+
+## Extension architecture update
+
+The current Claude Code documentation distinguishes persistent project context, skills, subagents, hooks, MCP connections, and plugins. Plugins package host-native components; MCP provides external tools/data; skills provide instructions and workflows. These are complementary layers, not interchangeable formats. See the [official extension overview](https://code.claude.com/docs/en/features-overview) and [plugin creation guide](https://code.claude.com/docs/en/plugins/create) for current manifests and lifecycle details.
+
+This toolkit keeps its portable skills, role prompts, workflows, and prompt templates separate. It does not yet publish a tested Claude Code or Codex plugin package. A native package must pass the target host's manifest validation, install/update/uninstall tests, and permissions review before it is labeled supported.
