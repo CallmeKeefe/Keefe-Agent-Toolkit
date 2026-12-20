@@ -77,3 +77,29 @@ This register is informational and is not legal advice.
 | [GitHub Copilot Agent Skills documentation](https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/add-skills) | Documentation link; no passages copied | GitHub Copilot skill paths and host-specific discovery notes | Linked only |
 
 SkillSpector is a third-party CI dependency. Its package and transitive dependencies are installed by the workflow; review the upstream license, release notes, and dependency changes before updating the pin. Static-only mode is used in CI to avoid sending skill contents to an LLM provider.
+
+
+## Application-security standards and scanning references (2026-12-20)
+
+| Source | Use | Redistribution |
+|---|---|---|
+| [OWASP Top 10:2025](https://owasp.org/Top10/) | Current application-risk taxonomy, including access control, misconfiguration, supply-chain failures, and injection | Linked only; no text copied |
+| [OWASP Authentication Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html) | Login, credential and authentication review guidance | Linked only |
+| [OWASP Password Storage Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html) | Adaptive password hashing and password-storage guidance | Linked only |
+| [OWASP Session Management Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html) | Session lifecycle, cookie and token handling | Linked only |
+| [OWASP Authorization Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html) | Server-side authorization and least privilege | Linked only |
+| [OWASP XSS Prevention Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html) | Context-aware output encoding and safe rendering | Linked only |
+| [OWASP SQL Injection Prevention Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html) | Parameterized queries and database least privilege | Linked only |
+| [OWASP Input Validation Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html) | Syntactic/semantic validation and trust-boundary handling | Linked only |
+| [OWASP HTTP Headers Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/HTTP_Headers_Cheat_Sheet.html) | Browser-facing security headers and CSP | Linked only |
+| [OWASP API Security Project](https://owasp.org/www-project-api-security/) | API threat categories and defensive review | Linked only |
+| [OWASP GenAI LLM01:2025 Prompt Injection](https://genai.owasp.org/llmrisk/llm01-prompt-injection/) | Direct/indirect prompt injection, privilege controls, and human approval | Linked only |
+| [OWASP Web Security Testing Guide](https://owasp.org/www-project-web-security-testing-guide/) | Authorized application testing methodology | Linked only |
+| [NIST SP 800-115](https://csrc.nist.gov/pubs/sp/800/115/final) | Technical security testing and assessment planning | Linked only |
+| [NIST SP 800-61 Rev. 3](https://csrc.nist.gov/pubs/sp/800/61/r3/final) | Incident response guidance | Linked only |
+| [OSV-Scanner](https://github.com/google/osv-scanner) | Dependency vulnerability scanning across supported ecosystems | External CI dependency; no source copied |
+| [OSV-Scanner Action](https://github.com/google/osv-scanner-action) | Reusable GitHub Actions workflow; pinned at commit `32d3cd482bdadfb38b186c0ad1b031902d55d932` (v2.7.1) | External reusable workflow; no source copied |
+| [GitHub Dependency Review](https://docs.github.com/en/code-security/concepts/supply-chain-security/dependency-review) | Review dependency changes and known vulnerabilities in pull requests | Linked only |
+| [GitHub Actions Security Hardening](https://docs.github.com/en/actions/security-for-github-actions/security-guides/security-hardening-for-github-actions) | Least-privilege CI, untrusted workflow input, and credential protections | Linked only |
+
+These references informed original, concise procedures. No OWASP or NIST text is copied into the skill files. Verify source freshness and implementation-specific requirements during future reviews.

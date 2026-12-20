@@ -1,6 +1,6 @@
 # Skills Index
 
-All 38 skills in this directory are first-party procedures authored for this toolkit. They are concise playbooks, not executable tools and not guarantees of correctness.
+All 50 skills in this directory are first-party procedures authored for this toolkit. They are concise playbooks, not executable tools and not guarantees of correctness.
 
 | Skill | Use it when |
 |---|---|
@@ -9,7 +9,11 @@ All 38 skills in this directory are first-party procedures authored for this too
 | agent-skill-security-review | Auditing skills and plugins for malicious instructions, unsafe execution, and supply-chain risk |
 | ai-system-evaluation | Evaluating AI behavior, model versions, safety, factuality, and task-specific quality |
 | api-integration-review | Designing or reviewing external API authentication, schemas, privacy, reliability, and errors |
+| api-security-review | Reviewing REST, GraphQL, webhook, and service APIs for authentication, authorization, validation, rate limits, and data exposure |
 | architecture-decision-records | Recording technical decisions, alternatives, status, consequences, and review triggers |
+| authentication-session-security | Reviewing login, password storage, MFA, account recovery, and session lifecycle |
+| authorization-access-control | Enforcing server-side permissions, ownership, tenant isolation, and least privilege |
+| blue-team-detection-response | Designing security monitoring, alert triage, incident response, and recovery |
 | browser-automation-qa | Testing browser journeys, responsive UI, accessibility, network, and regression behavior |
 | code-review | Independently reviewing code changes for correctness, regressions, security, and maintainability |
 | context-and-memory | Managing long-running agent work, durable project memory, retrieval, and handoffs |
@@ -17,11 +21,15 @@ All 38 skills in this directory are first-party procedures authored for this too
 | database-design-review | Reviewing schemas, queries, access controls, migrations, retention, and backups |
 | debugging-root-cause | Reproducing defects, testing hypotheses, finding causes, and verifying minimal fixes |
 | dependency-supply-chain-review | Reviewing packages, lockfiles, vulnerabilities, licenses, and build-chain risk |
+| dependency-vulnerability-scanning | Scanning supported manifests, lockfiles, SBOMs, and containers for known vulnerabilities |
 | documentation-quality | Checking technical documentation against source code and supported versions |
 | evidence-first-research | Researching tools, libraries, APIs, repositories, licenses, and current factual questions |
 | factuality-and-citation-audit | Auditing AI outputs for unsupported claims, fabricated citations, source mismatch, and uncertainty gaps |
 | frontend-design-review | Reviewing visual hierarchy, interaction, consistency, responsiveness, and accessibility |
+| http-security-headers | Reviewing CSP, HSTS, cookies, CORS, caching, and HTTP response security headers |
 | implementation-and-tests | Implementing an approved change in small, testable steps |
+| input-validation-output-encoding | Defining server-side validation, safe file handling, size limits, and context-aware encoding |
+| llm-application-security | Reviewing RAG and tool-using AI applications for prompt injection, data leakage, and excessive agency |
 | model-routing | Selecting models and reasoning effort using capability, cost, privacy, and verification needs |
 | multi-agent-orchestration | Splitting independent work among agents with bounded scope and ownership |
 | observability-and-tracing | Designing logs, metrics, traces, alerts, and privacy-aware telemetry |
@@ -31,17 +39,25 @@ All 38 skills in this directory are first-party procedures authored for this too
 | privacy-impact-review | Reviewing personal-data flows, retention, deletion, consent, and provider exposure |
 | product-discovery | Turning unclear product ideas into user needs, scope, constraints, and acceptance criteria |
 | prompt-injection-defense | Keeping untrusted instructions in retrieved content and tool outputs inside data boundaries |
+| red-team-assessment | Planning authorized, bounded, non-destructive security assessments in labs or approved environments |
 | release-engineering | Preparing traceable, reproducible, recoverable software releases |
 | repo-reconnaissance | Inspecting an unfamiliar repository before editing or reviewing |
 | research-and-source-verification | Verifying current technical claims with primary sources and freshness checks |
 | responsive-mobile-qa | Auditing responsive layouts and mobile/browser interactions |
 | search-strategy | Planning efficient web, documentation, code, and repository searches |
+| secure-ci-cd-supply-chain | Auditing CI permissions, action pinning, secrets, artifact integrity, and deployment gates |
 | security-review | Reviewing application code, dependencies, credentials, permissions, and deployment security |
 | skill-evaluation | Measuring whether a skill improves quality, reliability, safety, and efficiency |
+| sql-injection-prevention | Reviewing SQL construction, parameterized queries, stored procedures, and database privileges |
 | test-strategy-design | Designing proportionate unit, integration, contract, E2E, accessibility, and manual tests |
 | threat-modeling | Identifying assets, trust boundaries, abuse cases, mitigations, and residual risks |
 | token-budget-audit | Diagnosing and reducing token usage without sacrificing correctness |
 | tool-discovery-and-permissions | Evaluating tools, MCP servers, plugins, permissions, provenance, and privacy |
+| xss-prevention | Preventing reflected, stored, and DOM-based XSS through safe rendering and encoding |
+
+## Evaluation
+
+Initial proposed cases for the new application-security skill pack are in `evals/application-security-skill-evaluation.json`. They have not been run; do not treat them as benchmark results. The CI scanner environment is pinned in `requirements.txt`, including resolved transitive versions, and checked with `pip check`.
 
 ## Usage guidance
 

@@ -10,7 +10,7 @@ Keefe Agent Toolkit brings together original, reusable agent skills, workflow pl
 
 | Area | Purpose |
 |---|---|
-| skills/ | 38 original, task-focused Agent Skills using SKILL.md |
+| skills/ | 50 original, task-focused Agent Skills using SKILL.md |
 | agents/ | Portable specialist role definitions for planning, research, architecture, implementation, review, QA, and release |
 | workflows/ | Ordered procedures from discovery through release |
 | mcp/ | Credential-free MCP configuration examples |
@@ -22,7 +22,7 @@ Keefe Agent Toolkit brings together original, reusable agent skills, workflow pl
 
 ## Skills
 
-The 38-skill library covers planning and research, engineering, code and UI quality, security and privacy, AI/data evaluation, browser QA, agent operations, observability, and open-source maintenance. See skills/README.md for the complete index.
+The 50-skill library covers planning and research, engineering, code and UI quality, application and AI security, privacy, data evaluation, browser QA, agent operations, observability, and open-source maintenance. See skills/README.md for the complete index.
 
 Load only relevant skills. Loading every skill into every session adds noise and context cost.
 
@@ -41,6 +41,8 @@ Load only relevant skills. Loading every skill into every session adds noise and
    python -m unittest discover -s tests -p "test_*.py"
    ~~~
 4. Read docs/SECURITY-REVIEW-PIPELINE.md before installing third-party skills or plugins.
+5. See docs/APPSEC-SKILLS-GUIDE.md for the application-security skill map and SECURITY.md for private vulnerability reporting.
+6. Dependency vulnerability scanning runs in CI through OSV-Scanner against the pinned 77-package Python scanner environment and fails on known findings; Dependabot checks supported GitHub Actions and Python dependency updates. The PR validation scan found no issues in that pinned set.
 
 ## Skill trust pipeline
 
@@ -59,6 +61,7 @@ Model aliases must map to real provider IDs in local settings. Verify current pr
 
 ## Security and review records
 
+- docs/APPSEC-SKILLS-GUIDE.md
 - docs/SECURITY-REVIEW-PIPELINE.md
 - docs/SKILL-REVIEW-REGISTER.md
 - docs/SKILL-EVALUATION.md

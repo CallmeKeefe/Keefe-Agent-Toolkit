@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased — application security skill pack
+
+- Expanded the first-party library from 38 to 50 skills with 12 defensive skills covering authentication/session security, authorization, XSS, SQL injection, input validation/output encoding, HTTP security headers, API security, authorized red-team assessment, blue-team detection/response, dependency vulnerability scanning, CI/CD supply-chain security, and LLM application security.
+- Added an application-security learning map, private vulnerability reporting guidance, and community-facing issue forms for security skill proposals, bugs, and feature requests.
+- Added an OSV-Scanner reusable workflow pinned to a reviewed upstream commit and Dependabot configuration for supported Python and GitHub Actions dependencies.
+- CI validation passed: 50/50 SkillSpector reports had zero issues, the local static scanner reported no findings across 51 files, and OSV-Scanner found no issues in the 77 pinned Python CI packages with vulnerability failure enabled. These are scoped static/dependency checks, not a security certification or complete dependency-coverage claim.
+
 ## Unreleased — skill trust pipeline and contributor readiness
 
 - Expanded the first-party library from 29 to 38 skills, adding agent-skill security review, skill evaluation, prompt-injection defense, agent-harness testing, observability, privacy-impact review, browser automation QA, open-source maintenance, and factuality/citation auditing.

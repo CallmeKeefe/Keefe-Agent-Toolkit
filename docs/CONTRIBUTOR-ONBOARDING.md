@@ -5,7 +5,7 @@ Contributions should make agents more reliable, safer, more useful, and easier t
 ## First contribution
 
 1. Read README.md, CONTRIBUTING.md, SECURITY.md, CODE_OF_CONDUCT.md, and docs/SECURITY-REVIEW-PIPELINE.md.
-2. Browse the skill index and open issues before proposing a new capability.
+2. Browse the skill index and open issues before proposing a new capability. Use the community cybersecurity skill form for defensive security contributions.
 3. Choose a small, specific issue. Avoid adding a skill that duplicates an existing one.
 4. Discuss major changes before implementation.
 5. Create a branch and keep the pull request focused.
@@ -24,6 +24,10 @@ Contributions should make agents more reliable, safer, more useful, and easier t
 ## New skill proposals
 
 Identify the concrete task, intended trigger, overlap with existing skills, required tools/permissions, expected evidence/output, and test plan. Use docs/SKILL-CARD-TEMPLATE.md and evals/skill-evaluation-template.json.
+
+## Security reporting
+
+Never post exploit details, credentials, private data, or proof-of-concept material in a public issue. Follow SECURITY.md and use the repository's private vulnerability reporting flow when enabled.
 
 ## Review expectations
 

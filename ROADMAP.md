@@ -24,6 +24,19 @@
 - [x] Review scanner findings and disposition the initial wording-related false positives; final scan reported zero issues.
 - [ ] Run baseline/treatment evaluations for skills before publishing benchmark claims.
 
+## Application security expansion
+
+- [x] Add 12 defensive application-security and AI-security skills.
+- [x] Add a security skill map and community contribution issue forms.
+- [x] Add a private vulnerability reporting policy and public-issue safety guidance.
+- [x] Add OSV-Scanner scheduled/PR dependency scanning and Dependabot update configuration.
+- [x] Add initial evaluation cases for the 12 new security skills; baseline/treatment evaluation remains pending.
+- [x] Verify OSV-Scanner run: 77 pinned Python packages in `requirements.txt`, no issues found, `fail-on-vuln: true`.
+- [x] Run SkillSpector and local static checks: 50/50 SkillSpector reports had zero issues; local scanner covered 51 files with no findings.
+- [x] Pin the resolved CI scanner dependency set (77 packages) and add a `pip check` consistency step.
+- [x] Record OSV coverage: 77 packages from `requirements.txt` (PyPI); this does not claim coverage of every possible ecosystem.
+- [ ] Add CodeQL/code scanning and secret-scanning coverage after checking repository feature availability.
+
 ## Compatibility and quality milestones
 
 - [ ] Verify skill discovery in Claude Code on Windows.
