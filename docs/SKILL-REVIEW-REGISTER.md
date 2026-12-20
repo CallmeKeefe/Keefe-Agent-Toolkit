@@ -102,3 +102,20 @@ Twelve first-party defensive skills were added on branch `feat/application-secur
 - xss-prevention
 
 These new files have not yet received the CI SkillSpector/static scan for this branch. Initial proposed task cases are recorded in `evals/application-security-skill-evaluation.json`; baseline/treatment runs remain pending. Do not treat the previous 38-skill scan as evidence for these additions. The new CI workflow also adds OSV-Scanner for supported dependency manifests/lockfiles; its first run and actual discovered-file coverage must be inspected before claiming scan completion.
+
+
+## Initial dependency scan findings and remediation (PR validation)
+
+The first OSV-Scanner run (workflow run 50624654003) completed and uploaded SARIF successfully. It scanned the initial, single-line `requirements.txt` manifest and reported 8 vulnerability records across three Python packages: `httpcore2`, `httpx2`, and `opentelemetry-api` (3 High, 5 Medium). The report resolved older versions (`httpcore2 2.9.1`, `httpx2 2.9.1`, `opentelemetry-api 1.9.1`).
+
+The same CI job's pip installation log showed the actual resolved environment as `httpcore2 2.18.1`, `httpx2 2.18.1`, and `opentelemetry-api 1.46.2`. This discrepancy means the original manifest did not accurately describe the full resolved dependency tree for scanning. It is not appropriate to dismiss the advisories as false positives.
+
+Remediation in this PR:
+- Replaced the single direct requirement with 77 exact package-version pins from the successful Python 3.13 CI install.
+- Added `pip check` after installation to verify dependency consistency.
+- Enabled fail-on-vulnerability for the OSV workflow so future findings fail the check.
+- Re-run OSV against the pinned dependency set and review the exact package coverage before merge.
+
+Relevant advisories include the HTTPX2/HTTPCore2 TLS handling issue (fixed in the 2.10.0+ line) and the HTTPX2 compressed-response and other parsing/request-handling issues (fixed in later 2.10.0–2.12.0 releases), plus OpenTelemetry API tracestate parsing (fixed in 1.45.2+). See the primary advisory records linked in SOURCES.md.
+
+**Status:** remediation is staged; the post-remediation scan is pending. Do not merge until the new OSV run and all other CI checks pass. This record is not a claim that every possible dependency source in the repository is covered.
