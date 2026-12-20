@@ -82,3 +82,23 @@ The first specialist scan identified wording-related findings in several defensi
 ## Decision
 
 **Static security assessment passed for the exact skill content scanned at commit 4b54155096c838b53689df6abebb0043f25c86d9.** No suspicious content was detected by the configured checks. This is not an antivirus guarantee, does not prove the package harmless, and does not establish that AI-generated outputs are hallucination-free. Functional quality, factuality, and host compatibility remain separate validation tasks.
+
+
+## Application-security expansion (PR pending review)
+
+Twelve first-party defensive skills were added on branch `feat/application-security-skill-pack`:
+
+- api-security-review
+- authentication-session-security
+- authorization-access-control
+- blue-team-detection-response
+- dependency-vulnerability-scanning
+- http-security-headers
+- input-validation-output-encoding
+- llm-application-security
+- red-team-assessment
+- secure-ci-cd-supply-chain
+- sql-injection-prevention
+- xss-prevention
+
+These new files have not yet received the CI SkillSpector/static scan for this branch. Do not treat the previous 38-skill scan as evidence for these additions. The new CI workflow also adds OSV-Scanner for supported dependency manifests/lockfiles; its first run and actual discovered-file coverage must be inspected before claiming scan completion.
