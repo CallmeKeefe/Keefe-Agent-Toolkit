@@ -113,3 +113,20 @@ SkillSpector is a third-party CI dependency. Its package and transitive dependen
 | [GitHub Actions Security Hardening](https://docs.github.com/en/actions/security-for-github-actions/security-guides/security-hardening-for-github-actions) | Least-privilege CI, untrusted workflow input, and credential protections | Linked only |
 
 These references informed original, concise procedures. No OWASP or NIST text is copied into the skill files. Verify source freshness and implementation-specific requirements during future reviews.
+
+
+## Multi-agent orchestration references (2026-12-20)
+
+| Source | Use | Redistribution |
+|---|---|---|
+| [multi-agent-orchestrator-skill](https://github.com/hyw007726/multi-agent-orchestrator-skill) | CLI adapter, task ownership, worktree isolation, supervision, and handoff patterns | Linked only; no source files copied |
+| [MCO](https://github.com/mco-org/mco) | Provider-neutral CLI routing and parallel review patterns | Linked only; no source files copied |
+| [Cezar](https://github.com/open-mercato/cezar) | Worktree-per-task, task queue, session monitoring, and human review gates | Linked only; no source files copied |
+| [Open-Agents](https://github.com/Impertio-Studio/Open-Agents) | Parallel sessions and specialist agent roles | Linked only; no source files copied |
+| [Gemini Multi-Agent Orchestrator](https://github.com/lucad87/gemini-orchestrator) | Gemini CLI specialist-agent workflow discovery | Linked only; no source files copied |
+| [Claude Code extension overview](https://code.claude.com/docs/en/features-overview) | Official distinction between skills, subagents, dynamic workflows, sessions, and plugins | Linked only |
+| [Claude Code Agent View](https://code.claude.com/docs/en/agent-view) | Background session dispatch and monitoring | Linked only |
+| [Gemini CLI extensions](https://geminicli.com/docs/extensions/) | Official extension packaging and installation | Linked only |
+| [Gemini CLI subagents](https://geminicli.com/docs/core/subagents/) | Official subagent definitions, isolation, and preview limitations | Linked only |
+
+The first-party Keefe Orchestrator packages are original implementations informed by these public references. No upstream code, agent definitions, or prompt packs were copied.

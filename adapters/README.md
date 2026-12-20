@@ -4,12 +4,12 @@ Adapters explain how to map the toolkit's portable content into a specific agent
 
 | Host | Portable skills | Native extensions | Status in this repository |
 |---|---|---|---|
-| Claude Code | Agent Skills | Plugins, subagents, hooks, commands, MCP, LSP | Setup guidance; verify current host version |
+| Claude Code | Agent Skills | Plugins, subagents, hooks, commands, MCP, LSP | Experimental first-party plugin package added; local host smoke test pending |
 | OpenAI Codex | Agent Skills | Plugins and MCP configuration | Setup guidance; verify current host version |
 | Cline | Skills | MCP Marketplace and host-native settings | Setup guidance; verify current host version |
 | OpenCode | Skills where supported by current version | Code plugins and configuration | Documentation-only; verify current version |
 | Cursor | Agent Skills / project rules where supported | MCP and Cursor-specific rules | Documentation-only; verify current version |
-| Gemini CLI / Antigravity | Host-specific skill support | Extensions and MCP | Transition-sensitive; verify current official documentation |
+| Gemini CLI (legacy transition) | Agent Skills | Gemini CLI extensions, local subagents, commands, MCP | Experimental Gemini CLI-only package added; product is being replaced by Antigravity; not Antigravity-compatible; host smoke test pending |
 | GitHub Copilot | Agent Skills where supported | Repository instructions, agents, MCP, extensions | Documentation-only; verify product surface |
 
 ## Adapter rules

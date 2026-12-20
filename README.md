@@ -34,11 +34,12 @@ This repository provides a structured alternative:
 | Layer | Contents | Purpose |
 |---|---|---|
 | **Skills** | 62 first-party Agent Skills | Reusable procedures for product, UX, engineering, security, AI, and operations |
-| **Agents** | Specialist role prompts | Bounded planner, researcher, architect, implementer, UX, backend, integration, QA, and reviewer roles |
-| **Workflows** | 15 ordered playbooks | Repeatable paths from user request to verified delivery |
+| **Agents** | 15 specialist role prompts, including a lead orchestrator | Bounded planner, researcher, architect, implementer, UX, backend, integration, QA, and reviewer roles |
+| **Workflows** | 16 ordered playbooks | Repeatable paths from user request to verified delivery |
 | **Prompt library** | Copy-ready prompt templates | Consistent briefs, audits, reviews, and integration decisions |
 | **MCP catalog** | Curated MCP server references and examples | External tools and data, with permission and provenance guidance |
 | **Connector matrix** | Native connectors, APIs, MCP, and CLI | Select the right integration for the actual task |
+| **Orchestration plugins** | Claude Code plugin + Gemini CLI extension | Main orchestrator, six specialists, task ownership, and worktree-safe parallel delivery |
 | **Extension guidance** | Host-specific extension architecture | Skills, subagents, hooks, commands, plugins, and adapters |
 | **Security pipeline** | Metadata validation, static hygiene checks, SkillSpector, OSV scanning | Best-effort checks with explicit scope and limitations |
 | **Governance** | Contribution, provenance, licensing, evaluation, and security policies | Make the toolkit reviewable and community-friendly |
@@ -69,6 +70,7 @@ Do not load the entire library into every session. Pick the smallest useful set.
 | Develop an MCP server | `mcp-server-development`, `agent-harness-testing` |
 | Create or improve prompts | `prompt-engineering`, `prompt-library-curation`, `skill-evaluation` |
 | Review security | `threat-modeling`, `security-review`, `llm-application-security` |
+| Coordinate parallel work | `multi-agent-orchestration`, `orchestrator` role, multi-agent delivery workflow |
 | Ship safely | `test-strategy-design`, `code-review`, `release-readiness` |
 
 ### 3. Install selectively
@@ -121,7 +123,9 @@ The toolkit distinguishes five integration types:
 4. **MCP server / native connector:** access to external tools and services.
 5. **CLI / API / SDK:** direct integration when it is simpler and safer than MCP.
 
-Browse [MCP Catalog](docs/MCP-CATALOG.md), [Plugin Catalog](docs/PLUGIN-CATALOG.md), [Connector Matrix](docs/CONNECTOR-MATRIX.md), and [Extension Architecture](docs/EXTENSION-ARCHITECTURE.md).
+Browse [MCP Catalog](docs/MCP-CATALOG.md), [Plugin Catalog](docs/PLUGIN-CATALOG.md), [Connector Matrix](docs/CONNECTOR-MATRIX.md), [Extension Architecture](docs/EXTENSION-ARCHITECTURE.md), and the [Multi-Agent Orchestration guide](docs/MULTI-AGENT-ORCHESTRATION.md).
+
+The first-party orchestrator packages are in `extensions/claude-code/keefe-orchestrator` and `extensions/gemini-cli/keefe-orchestrator`. They provide host-native skills and specialist agents; install and test them locally using their READMEs. Host runtime compatibility is not yet certified.
 
 Catalog entries are discovery references, not claims that every service is installed, free, secure, or compatible with every host. Begin with read-only permissions and verify the publisher, data flow, pricing, license, and supported operations.
 

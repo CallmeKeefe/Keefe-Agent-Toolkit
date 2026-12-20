@@ -1,0 +1,6 @@
+{
+  "name": "keefe-orchestrator",
+  "version": "0.1.0",
+  "description": "A main-agent-led orchestration plugin with bounded parallel specialists, independent review, and worktree-safe integration.",
+  "author": { "name": "Keefe Agent Toolkit" }
+}

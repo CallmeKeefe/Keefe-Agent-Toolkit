@@ -39,7 +39,7 @@ All **62 skills** in this directory are first-party procedures authored for this
 | llm-application-security | Reviewing RAG and tool-using AI applications for prompt injection, data leakage, and excessive agency |
 | mcp-server-development | Designing and testing MCP servers with safe tool contracts and least-privilege access |
 | model-routing | Selecting models and reasoning effort using capability, cost, privacy, and verification needs |
-| multi-agent-orchestration | Splitting independent work among agents with bounded scope and ownership |
+| multi-agent-orchestration | Leading dependency-aware parallel work across coding agents with task contracts, worktrees, independent review, and safe integration |
 | observability-and-tracing | Designing logs, metrics, traces, alerts, and privacy-aware telemetry |
 | open-source-maintainer | Preparing contributor workflows, issue triage, PR review, and release hygiene |
 | performance-audit | Measuring frontend/backend performance and identifying evidence-backed bottlenecks |
