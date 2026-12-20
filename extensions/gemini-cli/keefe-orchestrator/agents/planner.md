@@ -2,6 +2,7 @@
 name: planner
 description: Build a dependency-aware task graph and acceptance criteria for a substantial request. Read-only.
 kind: local
+tools: [read_file, list_directory, glob, grep_search, write_todos]
 max_turns: 12
 timeout_mins: 10
 ---
