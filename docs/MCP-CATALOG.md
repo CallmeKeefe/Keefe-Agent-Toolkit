@@ -15,15 +15,16 @@ The registry is a discovery mechanism, not a security certification. Verify the 
 |---|---|---|
 | [GitHub MCP](https://github.com/github/github-mcp-server) | Repositories, issues, PRs, Actions | Start read-only; scope write access narrowly |
 | [Playwright MCP](https://github.com/microsoft/playwright-mcp) | Browser interaction and exploratory UI QA | Prefer CLI for token-efficient coding-agent loops; MCP for persistent exploratory sessions |
-| [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Browser debugging, performance, network and console | Use an isolated test profile; browser sessions may contain private data |
+| [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Browser debugging, performance, network and console | Supports MCP, CLI, and companion skills; use an isolated test profile |
 | [Context7](https://github.com/upstash/context7) | Current library documentation | Verify package and host setup; documentation is not a substitute for testing |
 | [MarkItDown](https://github.com/microsoft/markitdown) | Document conversion and extraction | Treat converted content as untrusted; conversion does not prove factual accuracy |
-| [Sentry MCP](https://github.com/getsentry/sentry-mcp) | Error and observability investigation | Review event payloads for secrets and personal data |
+| [Sentry Toolkit](https://github.com/getsentry/toolkit) | Error and observability investigation | Review event payloads for secrets and personal data |
 | [Atlassian Rovo MCP](https://www.atlassian.com/platform/remote-mcp-server) | Jira and Confluence | Only if the project uses Atlassian; limit workspace permissions |
-| [Notion MCP](https://github.com/makenotion/notion-mcp-server) | Notion pages and workspace content | Scope access to necessary pages/workspaces |
-| [Linear MCP](https://linear.app/docs/mcp) | Issue tracking and project planning | Restrict teams/projects where possible |
+| [Slack MCP](https://docs.slack.dev/ai/slack-mcp-server/) | Workspace search and actions | Requires an approved Slack app and workspace controls |
+| [Linear MCP](https://linear.app/docs/mcp) | Issue tracking and project planning | Can find, create, and update objects; restrict access |
+| [AWS Agent Toolkit](https://github.com/awslabs/agent-toolkit) | AWS agent skills and cloud workflows | AWS Labs identifies it as the successor to its earlier MCP server collection |
+| [Azure MCP Server](https://github.com/mcp/com.microsoft/azure) | Azure service context and operations | Official registry listing; verify exact server and scopes |
 | [Docker MCP Toolkit](https://docs.docker.com/ai/mcp-catalog-and-toolkit/) | Discover and manage MCP servers | Containerization does not remove the need for source review |
-| [AWS MCP collection](https://github.com/awslabs/mcp) | AWS documentation and service operations | Cloud access can be high impact; start read-only |
 | [BrowserStack MCP](https://www.browserstack.com/docs/browserstack-mcp-server) | Remote browser/device testing | Check account plan, cost, and data-handling terms |
 
 This is a shortlist, not a complete inventory. Use the official registry for current candidates and add a server to this file only after evaluating its concrete use case.
@@ -72,7 +73,7 @@ Search the registry for a specific need rather than installing a broad bundle:
 - Source control and CI: GitHub, GitLab, Azure DevOps.
 - Documentation and knowledge: Context7, MarkItDown, Notion, Atlassian.
 - Communication and planning: Slack, Linear, Jira.
-- Cloud and deployment: AWS, Azure, Google Cloud, Cloudflare, Vercel, Docker.
+- Cloud and deployment: AWS Agent Toolkit, Azure, Google Cloud, Cloudflare, Vercel, Docker.
 - Databases and analytics: PostgreSQL, SQLite, Supabase, Firebase, and warehouse-specific integrations.
 - Observability: Sentry and platform-specific logs/metrics.
 - Search and retrieval: registry-listed providers; review query logging and data retention.
