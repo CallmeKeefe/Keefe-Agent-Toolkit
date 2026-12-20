@@ -13,7 +13,12 @@ Role files define responsibilities and boundaries. They are not autonomous permi
 | Test Engineer | test-engineer.md | Design and implement bounded tests |
 | Product Discovery | product-discovery.md | Clarify users, problems, scope, and acceptance criteria |
 | Release Manager | release-manager.md | Verify release readiness without publishing or deploying |
+| UX Architect | ux-architect.md | Translate user goals into accessible journeys and interaction models |
+| Frontend Engineer | frontend-engineer.md | Implement responsive, accessible frontend changes |
+| Backend Engineer | backend-engineer.md | Implement secure APIs, data changes, and backend behavior |
+| Integration Engineer | integration-engineer.md | Connect services using least-privilege permissions |
+| Prompt Engineer | prompt-engineer.md | Design and evaluate reusable prompts and prompt workflows |
 
 ## Orchestration
 
-Use one lead agent to own the task, define file boundaries, and integrate results. Parallelize only independent work. Do not assign multiple agents to edit the same files concurrently.
+Use one lead agent to own the task, define file boundaries, and integrate results. Parallelize only independent work. Do not assign multiple agents to edit the same files concurrently. Require independent review before merging substantial changes.

@@ -1,5 +1,17 @@
 # Changelog
 
+## Unreleased — product, UX, engineering, prompts, and integrations expansion
+
+- Expanded the first-party Agent Skills library from 50 to 62 with user-intent discovery, UX research, interaction design, design systems, frontend/backend architecture, API contracts, prompt engineering, prompt curation, connector integration, MCP server development, and extension authoring.
+- Expanded specialist roles from 9 to 14 with UX, frontend, backend, integration, and prompt engineering roles.
+- Expanded workflows from 8 to 15 with end-to-end user request delivery, UX, frontend, backend, connector onboarding, prompt lifecycle, and extension release playbooks.
+- Added a six-template prompt library for product briefs, UI/UX audits, frontend architecture, backend/API security, connector evaluation, and independent PR review.
+- Added connector selection, extension architecture, design/UX engineering, and host adapter guides. Added official Firebase and Supabase MCP references with least-privilege guidance.
+- Rebuilt the README around user outcomes, product/engineering coverage, selective setup, integrations, trust, contribution, and roadmap.
+- Raised SkillSpector's explicit per-run limit from 50 to 100 and included prompts/extensions/adapters in the trust workflow path filters.
+- Kept pywhatwgurl at 0.1.1, regex at 2026.5.9, tree-sitter at 0.25.2, and typer at 0.23.2 because SkillSpector 2.14.0 constrains those versions; Dependabot PRs #12–#15 conflict with its scanner environment and are deferred until the upstream dependency constraints change.
+- Compatibility and quality benchmarks for new skills, roles, prompts, and host adapters remain unverified until evaluated in real target environments.
+
 ## Unreleased — application security skill pack
 
 - Expanded the first-party library from 38 to 50 skills with 12 defensive skills covering authentication/session security, authorization, XSS, SQL injection, input validation/output encoding, HTTP security headers, API security, authorized red-team assessment, blue-team detection/response, dependency vulnerability scanning, CI/CD supply-chain security, and LLM application security.

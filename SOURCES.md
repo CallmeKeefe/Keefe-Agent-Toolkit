@@ -79,6 +79,16 @@ This register is informational and is not legal advice.
 SkillSpector is a third-party CI dependency. Its package and transitive dependencies are installed by the workflow; review the upstream license, release notes, and dependency changes before updating the pin. Static-only mode is used in CI to avoid sending skill contents to an LLM provider.
 
 
+## Additional integration references (2026-12-20)
+
+| Source | Use | Redistribution |
+|---|---|---|
+| [Firebase MCP server documentation](https://firebase.google.com/docs/ai-assistance/mcp-server) | Official Firebase MCP capabilities, local stdio setup, and supported clients | Linked only; no source copied |
+| [Supabase MCP server repository](https://github.com/supabase/mcp) | Official Supabase MCP server and security guidance | Linked only; no source copied |
+| [Supabase MCP documentation](https://supabase.com/docs/guides/ai-tools/mcp) | Project scoping, read-only mode, feature groups, and write-operation safeguards | Linked only; no source copied |
+| [Claude Code extension overview](https://code.claude.com/docs/en/features-overview) | Distinction among skills, subagents, hooks, MCP, and plugins | Linked only; no source copied |
+| [Claude Code plugin creation guide](https://code.claude.com/docs/en/plugins/create) | Host-native plugin structure and test lifecycle | Linked only; no source copied |
+
 ## Application-security standards and scanning references (2026-12-20)
 
 | Source | Use | Redistribution |
@@ -98,7 +108,7 @@ SkillSpector is a third-party CI dependency. Its package and transitive dependen
 | [NIST SP 800-115](https://csrc.nist.gov/pubs/sp/800/115/final) | Technical security testing and assessment planning | Linked only |
 | [NIST SP 800-61 Rev. 3](https://csrc.nist.gov/pubs/sp/800/61/r3/final) | Incident response guidance | Linked only |
 | [OSV-Scanner](https://github.com/google/osv-scanner) | Dependency vulnerability scanning across supported ecosystems | External CI dependency; no source copied |
-| [OSV-Scanner Action](https://github.com/google/osv-scanner-action) | Reusable GitHub Actions workflow; pinned at commit `32d3cd482bdadfb38b186c0ad1b031902d55d932` (v2.7.1) | External reusable workflow; no source copied |
+| [OSV-Scanner Action](https://github.com/google/osv-scanner-action) | Reusable GitHub Actions workflow; pinned at commit `a2b667c3c1f146327c5e3ec33cc24173895ae77e` (v2.8.0) | External reusable workflow; no source copied |
 | [GitHub Dependency Review](https://docs.github.com/en/code-security/concepts/supply-chain-security/dependency-review) | Review dependency changes and known vulnerabilities in pull requests | Linked only |
 | [GitHub Actions Security Hardening](https://docs.github.com/en/actions/security-for-github-actions/security-guides/security-hardening-for-github-actions) | Least-privilege CI, untrusted workflow input, and credential protections | Linked only |
 

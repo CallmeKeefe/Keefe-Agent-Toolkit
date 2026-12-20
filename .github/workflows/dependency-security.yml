@@ -41,3 +41,25 @@ jobs:
         ./
       fail-on-vuln: true
       upload-sarif: true
+
+  scanner-compatibility:
+    name: Validate pinned scanner environment
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+      - name: Install pinned scanner environment
+        run: python -m pip install --disable-pip-version-check -r requirements.txt
+      - name: Verify dependency consistency
+        run: python -m pip check
+      - name: Validate skill metadata
+        run: python tests/validate_skills.py
+      - name: Test repository scanner
+        run: python -m unittest discover -s tests -p "test_*.py"
+      - name: Run SkillSpector compatibility scan
+        run: skillspector scan skills/ --recursive --max-skills 100 --no-llm --fail-on-incomplete --format markdown --output skillspector-compatibility-report.md

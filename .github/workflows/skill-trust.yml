@@ -6,6 +6,9 @@ on:
       - "skills/**"
       - "agents/**"
       - "workflows/**"
+      - "prompts/**"
+      - "extensions/**"
+      - "adapters/**"
       - "mcp/**"
       - "docs/**"
       - "tests/**"
@@ -21,6 +24,9 @@ on:
       - "skills/**"
       - "agents/**"
       - "workflows/**"
+      - "prompts/**"
+      - "extensions/**"
+      - "adapters/**"
       - "mcp/**"
       - "docs/**"
       - "tests/**"
@@ -30,6 +36,7 @@ on:
       - "CONTRIBUTING.md"
       - "SECURITY.md"
       - "CODE_OF_CONDUCT.md"
+      - "requirements.txt"
   workflow_dispatch:
 
 permissions:
@@ -60,7 +67,7 @@ jobs:
       - name: Verify pinned dependency consistency
         run: python -m pip check
       - name: Run NVIDIA SkillSpector (static-only)
-        run: skillspector scan skills/ --recursive --max-skills 50 --no-llm --fail-on-incomplete --format markdown --output ci-reports/skillspector-report.md
+        run: skillspector scan skills/ --recursive --max-skills 100 --no-llm --fail-on-incomplete --format markdown --output ci-reports/skillspector-report.md
       - name: Retain security reports
         if: always()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
