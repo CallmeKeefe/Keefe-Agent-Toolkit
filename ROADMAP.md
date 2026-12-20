@@ -31,8 +31,8 @@
 - [x] Add a private vulnerability reporting policy and public-issue safety guidance.
 - [x] Add OSV-Scanner scheduled/PR dependency scanning and Dependabot update configuration.
 - [x] Add initial evaluation cases for the 12 new security skills; baseline/treatment evaluation remains pending.
-- [ ] Verify first OSV-Scanner workflow run and record exact dependency-file coverage.
-- [ ] Run SkillSpector and local static checks against all 50 skills on this branch.
+- [x] Verify OSV-Scanner run: 77 pinned Python packages in `requirements.txt`, no issues found, `fail-on-vuln: true`.
+- [x] Run SkillSpector and local static checks: 50/50 SkillSpector reports had zero issues; local scanner covered 51 files with no findings.
 - [x] Pin the resolved CI scanner dependency set (77 packages) and add a `pip check` consistency step.
 - [ ] Verify the post-remediation OSV scan and record exact dependency-file coverage.
 - [ ] Add CodeQL/code scanning and secret-scanning coverage after checking repository feature availability.
