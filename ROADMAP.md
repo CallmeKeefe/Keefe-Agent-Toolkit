@@ -33,7 +33,8 @@
 - [x] Add initial evaluation cases for the 12 new security skills; baseline/treatment evaluation remains pending.
 - [ ] Verify first OSV-Scanner workflow run and record exact dependency-file coverage.
 - [ ] Run SkillSpector and local static checks against all 50 skills on this branch.
-- [ ] Add dependency lockfile and transitive dependency coverage where supported by the repository's actual package managers.
+- [x] Pin the resolved CI scanner dependency set (77 packages) and add a `pip check` consistency step.
+- [ ] Verify the post-remediation OSV scan and record exact dependency-file coverage.
 - [ ] Add CodeQL/code scanning and secret-scanning coverage after checking repository feature availability.
 
 ## Compatibility and quality milestones
