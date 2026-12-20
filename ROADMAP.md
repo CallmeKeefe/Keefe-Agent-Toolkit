@@ -24,6 +24,17 @@
 - [x] Review scanner findings and disposition the initial wording-related false positives; final scan reported zero issues.
 - [ ] Run baseline/treatment evaluations for skills before publishing benchmark claims.
 
+## Application security expansion
+
+- [x] Add 12 defensive application-security and AI-security skills.
+- [x] Add a security skill map and community contribution issue forms.
+- [x] Add a private vulnerability reporting policy and public-issue safety guidance.
+- [x] Add OSV-Scanner scheduled/PR dependency scanning and Dependabot update configuration.
+- [ ] Verify first OSV-Scanner workflow run and record exact dependency-file coverage.
+- [ ] Run SkillSpector and local static checks against all 50 skills on this branch.
+- [ ] Add dependency lockfile and transitive dependency coverage where supported by the repository's actual package managers.
+- [ ] Add CodeQL/code scanning and secret-scanning coverage after checking repository feature availability.
+
 ## Compatibility and quality milestones
 
 - [ ] Verify skill discovery in Claude Code on Windows.
