@@ -1,4 +1,13 @@
-# Changelog\n\n## Unreleased — multi-agent orchestration packages\n\n- Strengthened the existing multi-agent-orchestration skill with dependency-aware task graphs, task contracts, explicit ownership, worktree isolation, independent review, and approval gates.\n- Added a lead Orchestrator role and a multi-agent delivery workflow.\n- Added experimental native packages for Claude Code and Gemini CLI, each with an orchestration skill and six specialist agents.\n- Added host setup guides, compatibility caveats, and upstream architecture attribution. No third-party code or prompt packs were copied.\n- Default concurrency is two workers; parallel code writers require separate Git worktrees. Workers cannot merge, deploy, publish, or change permissions.\n- Host installation/runtime compatibility remains unverified until smoke-tested on supported host versions.\n\n# Changelog
+# Changelog
+
+## Unreleased — multi-agent orchestration packages
+
+- Strengthened the existing multi-agent-orchestration skill with dependency-aware task graphs, task contracts, explicit ownership, worktree isolation, independent review, and approval gates.
+- Added a lead Orchestrator role and a multi-agent delivery workflow.
+- Added experimental native packages for Claude Code and Gemini CLI, each with an orchestration skill and six specialist agents.
+- Added host setup guides, compatibility caveats, and upstream architecture attribution. No third-party code or prompt packs were copied.
+- Default concurrency is two workers; parallel code writers require separate Git worktrees. Workers cannot merge, deploy, publish, or change permissions.
+- Host installation/runtime compatibility remains unverified until smoke-tested on supported host versions.
 
 ## Unreleased — product, UX, engineering, prompts, and integrations expansion
 
