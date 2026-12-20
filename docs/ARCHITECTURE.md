@@ -27,3 +27,8 @@ Every material conclusion should be labeled as one of:
 - **Unknown** — evidence is unavailable or insufficient.
 
 For claims about external facts, attach a source URL or primary artifact where practical. A URL alone does not prove that the source supports the claim.
+
+
+## Trust and quality layer
+
+Skill packages are reviewed through provenance/licensing, static security checks, human semantic review, and task evaluation. CI uses a local heuristic scanner and NVIDIA SkillSpector in static-only mode. These checks do not grant permissions, prove malware absence, or establish that a skill improves model output. See docs/SECURITY-REVIEW-PIPELINE.md.

@@ -168,3 +168,18 @@ Review the changelog and compatibility matrix. Re-test skills after host upgrade
 ## 9. Low-resource Windows setup
 
 On a modest PC, use one coding agent and one browser session at a time. Avoid local Android emulators unless necessary. Prefer selective file reads, bounded searches, and remote CI for heavy test jobs. Do not run multiple broad subagents that inspect or edit the same files.
+
+
+## 10. Review skill packages for security
+
+The repository CI workflow runs the local static checks and NVIDIA SkillSpector. To run the same checks locally, use Python 3.12–3.15:
+
+~~~powershell
+python tests/validate_skills.py
+python tests/scan_skills.py --all
+python -m unittest discover -s tests -p "test_*.py"
+python -m pip install "skillspector==2.13.9"
+skillspector scan skills/ --recursive --no-llm --format markdown
+~~~
+
+The no-LLM option avoids sending skill contents to a model provider. Read docs/SECURITY-REVIEW-PIPELINE.md before using semantic analysis or installing an unfamiliar skill. A clean scan is not a guarantee that a package is safe.

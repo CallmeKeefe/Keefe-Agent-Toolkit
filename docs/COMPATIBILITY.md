@@ -12,6 +12,8 @@ Last checked: 2026-12-20. This matrix records documented host capabilities, not 
 | OpenCode, Cursor, VS Code agents | Varies by product/version | Varies | Host-specific | Verify current host documentation before claiming compatibility |
 | DevSwarm | Not independently verified for this toolkit | Depends on configured MCP client | Depends on runtime | Unverified until a test workspace confirms discovery and execution |
 
+| GitHub Copilot | Agent Skills for cloud agent, code review, CLI, and supported VS Code agent modes | Host-managed integrations | Copilot extensions and repository custom instructions | Documented by GitHub; toolkit discovery not yet tested |
+
 ## Compatibility levels
 
 - **Documented**: upstream documentation explicitly describes the capability.

@@ -64,3 +64,16 @@ Follow docs/UPSTREAM-ADOPTION.md. In brief:
 7. If compatibility is unclear, link to the upstream project instead of redistributing it.
 
 This register is informational and is not legal advice.
+
+
+## Additional security and skill-format references
+
+| Source | License evidence checked | Use in this toolkit | Redistribution |
+|---|---|---|---|
+| [NVIDIA SkillSpector](https://github.com/NVIDIA/skillspector) | Apache-2.0 shown by upstream repository; PyPI package pinned to 2.13.9 in CI | Static skill security scanning in CI; no LLM semantic mode by default | External CI dependency only; no source files copied |
+| [NVIDIA skill scanning guide](https://docs.nvidia.com/skills/scanning-agent-skills/) | Documentation link; no passages copied | Scanner scope, static/semantic distinction, and triage guidance | Linked only |
+| [NVIDIA agent-skill trust pipeline](https://docs.nvidia.com/skills/agent-skill-trust-pipeline) | Documentation link; no passages copied | Separation of security scan, evaluation, skill cards, and artifact integrity | Linked only |
+| [Microsoft Agent Skills specification](https://github.com/microsoft/skills) | Documentation/reference link; no files copied | Metadata, discovery, progressive disclosure, and script-safety guidance | Linked only |
+| [GitHub Copilot Agent Skills documentation](https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/add-skills) | Documentation link; no passages copied | GitHub Copilot skill paths and host-specific discovery notes | Linked only |
+
+SkillSpector is a third-party CI dependency. Its package and transitive dependencies are installed by the workflow; review the upstream license, release notes, and dependency changes before updating the pin. Static-only mode is used in CI to avoid sending skill contents to an LLM provider.
