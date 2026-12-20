@@ -21,12 +21,6 @@ screenshots-local/
 __pycache__/
 *.pyc
 
-
 # Generated security reports
-.ci-reports/
-skillspector-report.md
-
-# Generated security reports
-.ci-reports/
 ci-reports/
 skillspector-report.md
