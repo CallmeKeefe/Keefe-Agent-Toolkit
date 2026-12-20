@@ -9,6 +9,7 @@
 - Added connector selection, extension architecture, design/UX engineering, and host adapter guides. Added official Firebase and Supabase MCP references with least-privilege guidance.
 - Rebuilt the README around user outcomes, product/engineering coverage, selective setup, integrations, trust, contribution, and roadmap.
 - Raised SkillSpector's explicit per-run limit from 50 to 100 and included prompts/extensions/adapters in the trust workflow path filters.
+- Kept pywhatwgurl at 0.1.1 because SkillSpector 2.14.0 pins that exact version; Dependabot PR #12's 0.1.2 update conflicts with the scanner and is deferred until the upstream pin changes.
 - Compatibility and quality benchmarks for new skills, roles, prompts, and host adapters remain unverified until evaluated in real target environments.
 
 ## Unreleased — application security skill pack
