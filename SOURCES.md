@@ -1,42 +1,52 @@
 # Sources, Attribution, and License Register
 
-Last reviewed: **2026-12-20**. License checks below were made against the linked upstream `LICENSE` files through the GitHub repository integration. Re-check before copying or redistributing upstream files.
+Last reviewed: **2026-12-20**. The license revision SHAs below identify the exact root LICENSE blobs inspected through the GitHub repository integration. They are not immutable release pins for the whole project. Re-check the exact file, commit, nested licenses, and dependencies before redistributing any upstream material.
 
 ## How this toolkit uses sources
 
-The initial release does **not** copy upstream skill folders, scripts, plugin manifests, MCP server code, or documentation passages. It contains original procedures informed by public standards and upstream project documentation. Links below identify the source of the relevant ideas and installation guidance.
+The current release does **not** copy upstream skill folders, scripts, plugin manifests, MCP server code, or documentation passages. It contains original procedures informed by public standards and upstream project documentation. Links below identify discovery sources, standards, and installation guidance.
 
 A link or attribution is not a claim of endorsement. Upstream projects remain independent.
 
-| Source | Upstream license checked | Use in this toolkit | Redistribution in this release |
+| Source | License evidence checked | Use in this toolkit | Redistribution in this release |
 |---|---|---|---|
-| [Agent Skills specification](https://github.com/agentskills/agentskills) | Apache-2.0 shown by repository | `SKILL.md` format and progressive-disclosure model | No upstream files copied |
-| [Matt Pocock — Skills for Real Engineers](https://github.com/mattpocock/skills) | MIT; `LICENSE` checked | Planning, clarification, engineering workflow inspiration; install instructions linked upstream | No upstream files copied |
-| [obra/superpowers](https://github.com/obra/superpowers) | MIT; `LICENSE` checked | Brainstorm → spec → plan → implementation → review discipline; plugin is installed from upstream | No upstream files copied |
-| [Microsoft Playwright MCP](https://github.com/microsoft/playwright-mcp) | Apache-2.0; `LICENSE` checked | Browser automation and MCP configuration reference | No upstream files copied |
-| [Microsoft Playwright CLI](https://github.com/microsoft/playwright-cli) | Apache-2.0 shown in upstream package metadata and license page | CLI-first browser testing option; upstream notes CLI+skills can be more token-efficient for coding agents | No upstream files copied |
-| [GitHub MCP Server](https://github.com/github/github-mcp-server) | MIT; `LICENSE` checked | GitHub API integration reference; credential and permission guidance | No upstream files copied |
-| [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | MIT; `LICENSE` checked | Design-system and UI quality inspiration; install/review upstream rather than copying | No upstream files copied |
+| [Agent Skills specification](https://github.com/agentskills/agentskills) | Apache-2.0 shown by repository | SKILL.md format and progressive-disclosure model | No upstream files copied |
+| [Matt Pocock — Skills](https://github.com/mattpocock/skills) | MIT; root LICENSE blob SHA f1dd2c09108dde1a5f56097cee8461b3ea834499 | Engineering workflow inspiration; upstream install linked | No upstream files copied |
+| [obra/superpowers](https://github.com/obra/superpowers) | MIT; root LICENSE blob SHA abf0390320aa14406af7a520b9b0739fdda9bf08 | Brainstorm → spec → plan → implementation → review discipline | No upstream files copied |
+| [Addy Osmani Agent Skills](https://github.com/addyosmani/agent-skills) | MIT; root LICENSE blob SHA d67778ada6b9cda6227e9130da182c13e73c8b2e | Engineering lifecycle, testing, security, performance and accessibility evaluation | No upstream files copied |
+| [VoltAgent Claude Code Skills](https://github.com/VoltAgent/claude-code-skills) | MIT; root LICENSE blob SHA a0d0a9bbe350d5c6f22a61ca408364e1c36c964d | Discovery index for vendor and community skills | No upstream files copied; individual skill provenance still requires review |
+| [Awesome MCP Servers](https://github.com/punkpeye/awesome-mcp-servers) | MIT; root LICENSE blob SHA 7f5a6e30ea24860b1528cfb7a54cf777650fd46a | MCP server discovery index | No upstream files copied; listed servers have separate terms |
+| [Microsoft Playwright MCP](https://github.com/microsoft/playwright-mcp) | Apache-2.0; root LICENSE blob SHA cefe596afef12e19a8e5e923f1a04c7da3188760 | Browser automation and MCP configuration reference | No upstream files copied |
+| [GitHub MCP Server](https://github.com/github/github-mcp-server) | MIT; root LICENSE blob SHA 9a9cc50d37ea399f7ccc2f14b6c6d4cc4de02efc | GitHub API integration reference and permission guidance | No upstream files copied |
+| [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | MIT; root LICENSE blob SHA 1e71cbf26660f31903807d099fe902c098fc7e4c | Design-system and UI quality inspiration | No upstream files copied |
+| [MCP reference servers](https://github.com/modelcontextprotocol/servers) | Repository states a licensing transition: new code/specification Apache-2.0, documentation CC-BY-4.0, and some older contributions remain MIT; root LICENSE blob SHA 4a93985763241755401a10678395303de4e720ba | Protocol reference and implementation examples | No upstream files copied; do not assume one license covers every file |
+| [Anthropic Skills](https://github.com/anthropics/skills) | Root LICENSE path returned 404 in this check | Reference examples and document workflows | No upstream files copied; individual rights must be established before redistribution |
+| [Official MCP Registry](https://modelcontextprotocol.io/registry/about) | Registry metadata service; not a code license review | Discover published MCP server metadata | Linked only |
+| [Claude Code documentation](https://code.claude.com/docs/en/features-overview) | Documentation source | Native extension model: skills, subagents, hooks, MCP and plugins | Linked only |
+| [Cline MCP Marketplace](https://cline.bot/mcp-marketplace) | Marketplace listing; each server has separate terms | Cline-native MCP discovery and installation | Linked only |
+| [BrowserStack MCP documentation](https://www.browserstack.com/docs/browserstack-mcp-server/tools/mobile-browser-control) | Service documentation; service terms apply | Optional real-device testing reference | Linked only |
 | [Gemini CLI Agent Skills docs](https://geminicli.com/docs/cli/skills/) | Documentation source | Gemini CLI skill discovery, paths, and management | Linked only |
-| [Cline Skills docs](https://docs.cline.bot/customization/skills) | Documentation source | Cline skill behavior and Skills UI guidance | Linked only |
-| [Claude Marketplace](https://claude.com/marketplace/plugins) | Marketplace listing; each plugin has separate terms | Discover official/verified Claude plugins | Linked only |
+| [Cline Skills docs](https://docs.cline.bot/customization/skills) | Documentation source | Cline skill behavior and management | Linked only |
+| [Claude Marketplace](https://claude.com/marketplace/plugins) | Marketplace listing; each plugin has separate terms | Discover Claude plugins | Linked only |
 
-## Corrections to earlier research notes
+## Corrections and cautions
 
-- The very large star count previously attributed to Matt Pocock's skills was not verified for that repository. Do not use that figure in marketing copy.
-- Anthropic Marketplace verification means a plugin is listed as verified by Anthropic; it does not mean every version, dependency, permission, or workflow is risk-free.
+- Do not use unverified star counts or popularity claims in marketing copy.
+- A verified marketplace listing is not a guarantee that every version, dependency, permission, or workflow is risk-free.
 - A repository being MIT- or Apache-2.0-licensed does not automatically mean every dependency, asset, model, or linked service has the same license.
+- Aggregators may contain vendor-authored or community-authored files with separate provenance. Review each candidate skill.
 - MCP servers, agent skills, and plugins are different integration types. They are not interchangeable and do not share one universal installation manifest.
+- The MCP reference-server repository describes a mixed licensing transition. Do not copy its contents wholesale.
 
 ## Adding third-party material later
 
-Before adding any upstream file:
+Follow docs/UPSTREAM-ADOPTION.md. In brief:
 
-1. Identify the exact repository, commit/tag, path, author, and copyright notice.
+1. Identify the exact repository, immutable revision, path, author, and copyright notice.
 2. Read the license at that exact revision. If missing, ambiguous, or custom, do not copy.
-3. Check for nested licenses, model/data licenses, fonts, images, and vendored dependencies.
+3. Check nested licenses, model/data terms, fonts, images, and vendored dependencies.
 4. Preserve required copyright, license, NOTICE, and modification notices.
-5. Record the source and exact commit in this file and in `THIRD_PARTY_NOTICES.md`.
+5. Record the source and exact revision in this file and THIRD_PARTY_NOTICES.md.
 6. Keep third-party files in a clearly separated directory; do not rewrite their history as first-party work.
 7. If compatibility is unclear, link to the upstream project instead of redistributing it.
 
