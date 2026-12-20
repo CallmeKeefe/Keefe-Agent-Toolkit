@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "skill_name": "application-security-skill-pack",
-  "skill_revision": "PR-7-head-2236e1774d656698147c0431b9747ab33157a26f",
+  "skill_revision": "0dc1c5d09dce08d2052fcbdcd6092e10f10e28c2",
   "evaluation_date": "2026-12-20",
   "host": "not yet evaluated",
   "model": "not yet evaluated",
