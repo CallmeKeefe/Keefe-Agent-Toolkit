@@ -17,7 +17,7 @@ Role files define responsibilities and boundaries. They are not autonomous permi
 | Frontend Engineer | frontend-engineer.md | Implement responsive, accessible frontend changes |
 | Backend Engineer | backend-engineer.md | Implement secure APIs, data changes, and backend behavior |
 | Integration Engineer | integration-engineer.md | Connect services using least-privilege permissions |
-| Prompt Engineer | prompt-engineer.md | Design and evaluate reusable prompts and prompt workflows |
+| Prompt Engineer | prompt-engineer.md | Design and evaluate reusable prompts and prompt workflows |\n| Orchestrator | orchestrator.md | Coordinate specialist agents, task dependencies, worktree ownership, integration, and verification |
 
 ## Orchestration
 
