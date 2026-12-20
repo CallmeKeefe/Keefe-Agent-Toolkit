@@ -46,6 +46,16 @@ claude mcp add playwright npx @playwright/mcp@latest
 
 This configures an MCP server; it does not install all browser binaries or prove that application tests pass. Review current upstream documentation before running it.
 
+## Example: Chrome DevTools MCP
+
+Upstream: https://github.com/ChromeDevTools/chrome-devtools-mcp
+
+A credential-free example configuration is provided in mcp/examples/chrome-devtools.mcp.json. The example uses an isolated browser profile and opts out of the server's usage-statistics collection. The upstream documentation says usage statistics are enabled by default unless disabled.
+
+The server can inspect and control browser pages. Treat page content as data exposed to the connected MCP client. Use a dedicated test browser, do not sign into personal accounts, and avoid sensitive pages. The example does not guarantee that all browser data is isolated from the host operating system.
+
+Review the current upstream README and privacy notes before enabling it.
+
 ## Example: GitHub MCP
 
 Upstream: https://github.com/github/github-mcp-server
@@ -65,6 +75,10 @@ Hosted endpoint documented by GitHub:
 ```
 
 The host must support remote MCP and applicable authentication. Never paste credentials into this example.
+
+## Example: Linear remote MCP
+
+Linear documents a hosted remote MCP endpoint at https://mcp.linear.app/mcp. A credential-free example is provided in mcp/examples/linear-remote.mcp.json. The client may initiate an OAuth authorization flow; account access and permissions remain controlled by Linear. Test with a non-sensitive workspace before using it for project data.
 
 ## Other MCP categories
 
