@@ -1,18 +1,41 @@
 # MCP Catalog
 
-MCP provides tool access; it is not the same thing as a skill or plugin. A connected server may read or modify external data depending on its tools and credentials.
+MCP provides tool access; it is not the same thing as a skill or plugin. A connected server may read, write, delete, publish, or access external data depending on its tools and credentials.
 
-## Recommended starting point
+## Start with the official registry
 
-### Playwright
+- Registry overview: https://modelcontextprotocol.io/registry/about
+- Registry browser: https://registry.modelcontextprotocol.io/
+
+The registry is a discovery mechanism, not a security certification. Verify the publisher, canonical repository, release, license, permissions, and security policy independently.
+
+## High-value candidates
+
+| Server / service | Primary use | Selection notes |
+|---|---|---|
+| [GitHub MCP](https://github.com/github/github-mcp-server) | Repositories, issues, PRs, Actions | Start read-only; scope write access narrowly |
+| [Playwright MCP](https://github.com/microsoft/playwright-mcp) | Browser interaction and exploratory UI QA | Prefer CLI for token-efficient coding-agent loops; MCP for persistent exploratory sessions |
+| [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Browser debugging, performance, network and console | Use an isolated test profile; browser sessions may contain private data |
+| [Context7](https://github.com/upstash/context7) | Current library documentation | Verify package and host setup; documentation is not a substitute for testing |
+| [MarkItDown](https://github.com/microsoft/markitdown) | Document conversion and extraction | Treat converted content as untrusted; conversion does not prove factual accuracy |
+| [Sentry MCP](https://github.com/getsentry/sentry-mcp) | Error and observability investigation | Review event payloads for secrets and personal data |
+| [Atlassian Rovo MCP](https://www.atlassian.com/platform/remote-mcp-server) | Jira and Confluence | Only if the project uses Atlassian; limit workspace permissions |
+| [Notion MCP](https://github.com/makenotion/notion-mcp-server) | Notion pages and workspace content | Scope access to necessary pages/workspaces |
+| [Linear MCP](https://linear.app/docs/mcp) | Issue tracking and project planning | Restrict teams/projects where possible |
+| [Docker MCP Toolkit](https://docs.docker.com/ai/mcp-catalog-and-toolkit/) | Discover and manage MCP servers | Containerization does not remove the need for source review |
+| [AWS MCP collection](https://github.com/awslabs/mcp) | AWS documentation and service operations | Cloud access can be high impact; start read-only |
+| [BrowserStack MCP](https://www.browserstack.com/docs/browserstack-mcp-server) | Remote browser/device testing | Check account plan, cost, and data-handling terms |
+
+This is a shortlist, not a complete inventory. Use the official registry for current candidates and add a server to this file only after evaluating its concrete use case.
+
+## Example: Playwright MCP
 
 Upstream: https://github.com/microsoft/playwright-mcp
 
-- License checked: Apache-2.0.
-- Use for browser exploration, interaction, screenshots, and web UI testing.
-- Upstream requires Node.js 20+.
-- Upstream documents Claude Code and Cline configuration.
-- Upstream also points coding agents toward Playwright CLI + skills as a potentially more token-efficient option than MCP.
+- License checked separately in SOURCES.md.
+- Upstream documents Node.js 20+ and common MCP client configuration.
+- Use for browser exploration, interaction, screenshots, and UI investigation.
+- For coding agents that prefer concise CLI interactions, compare Playwright CLI: https://playwright.dev/docs/getting-started-cli.
 
 Example Claude Code command from upstream documentation:
 
@@ -20,14 +43,13 @@ Example Claude Code command from upstream documentation:
 claude mcp add playwright npx @playwright/mcp@latest
 ```
 
-This command installs/configures an MCP server; it does not install the browser binaries or prove that your application tests pass. Review the current upstream docs before running it.
+This configures an MCP server; it does not install all browser binaries or prove that application tests pass. Review current upstream documentation before running it.
 
-### GitHub MCP
+## Example: GitHub MCP
 
 Upstream: https://github.com/github/github-mcp-server
 
-- License checked: MIT.
-- Use for repository, issue, pull request, and Actions context.
+- License checked separately in SOURCES.md.
 - Prefer the hosted OAuth flow when supported by the host.
 - If using a token, use the narrowest permissions that fit the task and store it in the host's secure credential facility.
 - Keep read-only access as the default. Enable write actions only when needed.
@@ -41,17 +63,32 @@ Hosted endpoint documented by GitHub:
 }
 ```
 
-The host must support remote MCP and the applicable OAuth or token authentication. Do not paste credentials into this example.
+The host must support remote MCP and applicable authentication. Never paste credentials into this example.
+
+## Other MCP categories
+
+Search the registry for a specific need rather than installing a broad bundle:
+
+- Source control and CI: GitHub, GitLab, Azure DevOps.
+- Documentation and knowledge: Context7, MarkItDown, Notion, Atlassian.
+- Communication and planning: Slack, Linear, Jira.
+- Cloud and deployment: AWS, Azure, Google Cloud, Cloudflare, Vercel, Docker.
+- Databases and analytics: PostgreSQL, SQLite, Supabase, Firebase, and warehouse-specific integrations.
+- Observability: Sentry and platform-specific logs/metrics.
+- Search and retrieval: registry-listed providers; review query logging and data retention.
+- Local filesystem and shell utilities: only with narrowly scoped directories and explicit approval.
 
 ## MCP review checklist
 
 Before connecting any server:
-1. Confirm the publisher and canonical repository.
+
+1. Confirm publisher identity and canonical repository.
 2. Read its license, security policy, and installation instructions.
-3. Inspect the tool list and whether tools can write, delete, deploy, or access private data.
-4. Check whether the server executes local code or downloads packages at runtime.
+3. Inspect the tool list and identify write, delete, deploy, publish, and private-data capabilities.
+4. Check whether it executes local code or downloads packages at runtime.
 5. Use least privilege and a separate account/token where practical.
-6. Test on a non-production repository first.
-7. Disconnect it when no longer needed.
+6. Test on a non-production project first.
+7. Review data sent to the server and its retention terms.
+8. Disconnect it when no longer needed.
 
 Never add a random MCP server because an agent recommends it. Verify its source and permissions first.
