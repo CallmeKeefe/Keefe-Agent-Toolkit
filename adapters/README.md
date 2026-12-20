@@ -9,7 +9,7 @@ Adapters explain how to map the toolkit's portable content into a specific agent
 | Cline | Skills | MCP Marketplace and host-native settings | Setup guidance; verify current host version |
 | OpenCode | Skills where supported by current version | Code plugins and configuration | Documentation-only; verify current version |
 | Cursor | Agent Skills / project rules where supported | MCP and Cursor-specific rules | Documentation-only; verify current version |
-| Gemini CLI / Antigravity | Agent Skills | Extensions, local subagents, commands, MCP | Experimental Gemini CLI extension package added; subagents are preview/version-dependent; host smoke test pending |
+| Gemini CLI (legacy transition) | Agent Skills | Gemini CLI extensions, local subagents, commands, MCP | Experimental Gemini CLI-only package added; product is being replaced by Antigravity; not Antigravity-compatible; host smoke test pending |
 | GitHub Copilot | Agent Skills where supported | Repository instructions, agents, MCP, extensions | Documentation-only; verify product surface |
 
 ## Adapter rules
