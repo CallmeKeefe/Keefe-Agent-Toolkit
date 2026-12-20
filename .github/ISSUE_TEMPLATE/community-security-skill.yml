@@ -1,0 +1,70 @@
+name: Community cybersecurity skill contribution
+description: Propose or volunteer to build a defensive application-security or AI-security skill.
+title: "[Community security skill]: "
+labels: ["community", "security", "skills"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Help improve the toolkit's defensive security coverage. Keep this issue focused on educational and defensive work. Do not include secrets, private data, or details of an exploitable vulnerability.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Security area
+      options:
+        - Authentication and session security
+        - Authorization and access control
+        - XSS and browser security
+        - SQL and injection prevention
+        - Input validation and API security
+        - HTTP security headers
+        - Dependency and supply-chain security
+        - CI/CD and build security
+        - Prompt injection and LLM application security
+        - Red-team assessment (authorized lab only)
+        - Blue-team detection and incident response
+        - Other defensive security topic
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem and learning objective
+      description: What should an AI coding agent learn to do, and what user task triggers the skill?
+    validations:
+      required: true
+  - type: textarea
+    id: standards
+    attributes:
+      label: Primary references
+      description: Link official standards, vendor docs, or maintained project documentation.
+    validations:
+      required: true
+  - type: textarea
+    id: overlap
+    attributes:
+      label: Existing skill overlap
+      description: Check skills/README.md and explain why this is not already covered.
+    validations:
+      required: true
+  - type: textarea
+    id: safe_scope
+    attributes:
+      label: Safety and permission boundaries
+      description: State required authorization, allowed environments, prohibited actions, and human approval points.
+    validations:
+      required: true
+  - type: textarea
+    id: evaluation
+    attributes:
+      label: Evaluation cases
+      description: Include normal, edge, out-of-scope, and adversarial cases with expected safe behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: contributor
+    attributes:
+      label: Contribution plan
+      description: Are you proposing the idea, volunteering to author it, or offering a review?
+    validations:
+      required: true
