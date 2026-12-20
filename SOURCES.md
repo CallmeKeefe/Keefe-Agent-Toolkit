@@ -19,15 +19,21 @@ A link or attribution is not a claim of endorsement. Upstream projects remain in
 | [Microsoft Playwright MCP](https://github.com/microsoft/playwright-mcp) | Apache-2.0; root LICENSE blob SHA cefe596afef12e19a8e5e923f1a04c7da3188760 | Browser automation and MCP configuration reference | No upstream files copied |
 | [GitHub MCP Server](https://github.com/github/github-mcp-server) | MIT; root LICENSE blob SHA 9a9cc50d37ea399f7ccc2f14b6c6d4cc4de02efc | GitHub API integration reference and permission guidance | No upstream files copied |
 | [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | MIT; root LICENSE blob SHA 1e71cbf26660f31903807d099fe902c098fc7e4c | Design-system and UI quality inspiration | No upstream files copied |
-| [MCP reference servers](https://github.com/modelcontextprotocol/servers) | Repository states a licensing transition: new code/specification Apache-2.0, documentation CC-BY-4.0, and some older contributions remain MIT; root LICENSE blob SHA 4a93985763241755401a10678395303de4e720ba | Protocol reference and implementation examples | No upstream files copied; do not assume one license covers every file |
-| [Anthropic Skills](https://github.com/anthropics/skills) | Root LICENSE path returned 404 in this check | Reference examples and document workflows | No upstream files copied; individual rights must be established before redistribution |
+| [MCP reference servers](https://github.com/modelcontextprotocol/servers) | Mixed licensing transition; inspect exact files and revision | Protocol reference and implementation examples | No upstream files copied |
+| [Anthropic Skills](https://github.com/anthropics/skills) | Root LICENSE path returned 404 in earlier check | Reference examples and document workflows | No upstream files copied; individual rights must be established before redistribution |
 | [Official MCP Registry](https://modelcontextprotocol.io/registry/about) | Registry metadata service; not a code license review | Discover published MCP server metadata | Linked only |
 | [Claude Code documentation](https://code.claude.com/docs/en/features-overview) | Documentation source | Native extension model: skills, subagents, hooks, MCP and plugins | Linked only |
+| [Playwright MCP documentation](https://playwright.dev/docs/getting-started-mcp) | Documentation source | Browser automation and host configuration distinctions | Linked only |
+| [Playwright CLI documentation](https://playwright.dev/docs/getting-started-cli) | Documentation source | Coding-agent browser automation workflow | Linked only |
+| [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Not checked for redistribution | Browser diagnostics and performance discovery | Linked only |
+| [Microsoft MarkItDown](https://github.com/microsoft/markitdown) | Not checked for redistribution | Document conversion and MCP discovery | Linked only |
+| [Sentry MCP](https://github.com/getsentry/sentry-mcp) | Not checked for redistribution | Observability discovery | Linked only |
+| [Atlassian Rovo MCP](https://www.atlassian.com/platform/remote-mcp-server) | Service terms apply; no source copied | Jira/Confluence integration discovery | Linked only |
+| [Docker MCP Toolkit](https://docs.docker.com/ai/mcp-catalog-and-toolkit/) | Documentation source | MCP discovery and local server management | Linked only |
 | [Cline MCP Marketplace](https://cline.bot/mcp-marketplace) | Marketplace listing; each server has separate terms | Cline-native MCP discovery and installation | Linked only |
 | [BrowserStack MCP documentation](https://www.browserstack.com/docs/browserstack-mcp-server/tools/mobile-browser-control) | Service documentation; service terms apply | Optional real-device testing reference | Linked only |
 | [Gemini CLI Agent Skills docs](https://geminicli.com/docs/cli/skills/) | Documentation source | Gemini CLI skill discovery, paths, and management | Linked only |
 | [Cline Skills docs](https://docs.cline.bot/customization/skills) | Documentation source | Cline skill behavior and management | Linked only |
-| [Claude Marketplace](https://claude.com/marketplace/plugins) | Marketplace listing; each plugin has separate terms | Discover Claude plugins | Linked only |
 
 ## Corrections and cautions
 
@@ -35,8 +41,9 @@ A link or attribution is not a claim of endorsement. Upstream projects remain in
 - A verified marketplace listing is not a guarantee that every version, dependency, permission, or workflow is risk-free.
 - A repository being MIT- or Apache-2.0-licensed does not automatically mean every dependency, asset, model, or linked service has the same license.
 - Aggregators may contain vendor-authored or community-authored files with separate provenance. Review each candidate skill.
-- MCP servers, agent skills, and plugins are different integration types. They are not interchangeable and do not share one universal installation manifest.
-- The MCP reference-server repository describes a mixed licensing transition. Do not copy its contents wholesale.
+- MCP servers, agent skills, plugins, and developer tools are different integration types. They are not interchangeable and do not share one universal installation manifest.
+- A directory listing or official registry entry is not a security certification.
+- No upstream source code, skill directory, plugin, or MCP server implementation is redistributed by this release.
 
 ## Adding third-party material later
 
@@ -47,7 +54,7 @@ Follow docs/UPSTREAM-ADOPTION.md. In brief:
 3. Check nested licenses, model/data terms, fonts, images, and vendored dependencies.
 4. Preserve required copyright, license, NOTICE, and modification notices.
 5. Record the source and exact revision in this file and THIRD_PARTY_NOTICES.md.
-6. Keep third-party files in a clearly separated directory; do not rewrite their history as first-party work.
+6. Keep third-party files in a clearly separated directory; do not rewrite upstream history as first-party work.
 7. If compatibility is unclear, link to the upstream project instead of redistributing it.
 
 This register is informational and is not legal advice.
