@@ -1,6 +1,6 @@
 ---
 name: architecture-decision-records
-description: Write and maintain concise Architecture Decision Records that capture context, alternatives, consequences, status, and review triggers.
+description: Document architectural rationale, alternatives, consequences, decision status, and review triggers in concise records.
 ---
 
 # Architecture Decision Records

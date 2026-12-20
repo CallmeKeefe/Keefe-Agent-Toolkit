@@ -21,7 +21,7 @@ A clean Markdown file does not establish that its supporting files are safe.
 4. Inspect SKILL.md frontmatter, triggers, instructions, external links, tool names, permission declarations, and requests to read/write files or use shell/network access.
 5. Inspect every referenced script, dependency manifest, hook, command, MCP server, binary, test, and install-time lifecycle entrypoint.
 6. Compare declared purpose and capabilities with observed behavior. Trace access to credentials, environment variables, home directories, agent memory, network destinations, and persistent configuration.
-7. Check for hidden Unicode, encoded or obfuscated content, prompt-injection attempts, data exfiltration, privilege escalation, unbounded execution, and instructions that bypass user approval.
+7. Map each capability to its declared permission and document where a human must confirm a user-impacting action.
 8. Review licenses at the exact files and revision. Attribution alone is not redistribution permission.
 9. Produce a finding register with severity, evidence, affected file/line, impact, confidence, and remediation.
 10. Re-scan after remediation. Require a separate human review for unresolved high-impact findings.

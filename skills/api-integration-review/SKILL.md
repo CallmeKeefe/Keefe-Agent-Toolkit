@@ -28,7 +28,7 @@ Make external service integrations predictable, secure, maintainable, and explic
 
 ## Guardrails
 - Never place private API keys in browser bundles, source control, logs, or prompts.
-- Do not silently send user content to a new external provider.
+- Document every provider-bound data flow and disclose it before enabling a new external provider.
 - Do not retry non-idempotent operations without an idempotency strategy.
 - Do not claim a provider's privacy or compliance properties without current primary-source evidence.
 - Obtain approval before creating billable resources or making production writes.

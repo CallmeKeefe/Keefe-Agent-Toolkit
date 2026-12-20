@@ -28,7 +28,7 @@ Reduce avoidable dependency, licensing, and build-chain risk without treating ev
 ## Guardrails
 - Do not install or execute an unfamiliar package merely to inspect it.
 - Do not delete or regenerate lockfiles without understanding the package manager and project state.
-- Do not claim a vulnerability is exploitable without checking affected code paths and configuration.
+- Assess exploitability only after checking affected code paths, configuration, and runtime reachability.
 - Do not copy package source or assets into this repository without file-level license review.
 - Never paste secrets into package registries, issue trackers, or public scanners.
 

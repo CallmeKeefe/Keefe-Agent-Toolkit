@@ -30,7 +30,7 @@ Identify the bottleneck before recommending optimization. Avoid speculative rewr
 - Do not present Lighthouse scores as a complete measure of real-user experience.
 - Do not compare measurements from materially different environments as if equivalent.
 - Do not optimize microbenchmarks without evidence of user impact.
-- Do not add analytics or third-party monitoring without approval.
+- Analytics and third-party monitoring require a documented purpose, data-minimization plan, and explicit owner authorization.
 - Avoid loading large local emulators or multiple browsers on resource-constrained machines.
 
 ## References
