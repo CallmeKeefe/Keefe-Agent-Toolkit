@@ -23,20 +23,17 @@ Last researched: 2026-12-20. This is a discovery and evaluation catalog, not an 
 | [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Design systems, visual direction, UI patterns | Portable skill | High-priority file-level evaluation; root MIT LICENSE checked |
 | [awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit) | Discovery of commands, agents, hooks, plugins, MCP | Claude Code ecosystem index | Discovery index only; inspect every referenced project separately |
 
-### Skills to evaluate next
+### Future specialty areas to evaluate
 
-- Requirements interview and product discovery
-- Architecture and ADR writing
-- Repository reconnaissance and dependency mapping
-- Test strategy, test design, debugging and failure triage
-- Code review and simplification
-- Security threat modeling and secure implementation
-- Accessibility, responsive UI and visual QA
-- Performance profiling and bundle analysis
-- Documentation, migration and release engineering
-- Data engineering, SQL, notebooks and evaluation
-- AI application engineering, prompt evaluation and model integration
-- Mobile app testing and cross-device QA
+The current first-party library already covers product discovery, architecture records, test strategy, AI evaluation, database design, release engineering, documentation, frontend design, accessibility, performance, API integration, data quality, and threat modeling.
+
+Potential future additions should address a demonstrated gap, such as:
+- Site reliability engineering and incident response.
+- Observability design and alert quality.
+- Privacy engineering and data-protection reviews.
+- Cloud cost and infrastructure optimization.
+- Localization quality and internationalization audits.
+- ML data curation, experiment tracking, and model operations.
 
 Avoid importing thousands of skills as one undifferentiated bundle. Duplicate, low-quality, stale, and overlapping skills increase discovery noise and maintenance cost.
 
@@ -52,7 +49,7 @@ The [official MCP Registry](https://registry.modelcontextprotocol.io/) is the pr
 | [GitHub MCP Server](https://github.com/github/github-mcp-server) | Repository, issue, PR and code-hosting operations | External MCP | Root MIT license checked; configure least-privilege scopes |
 | [Microsoft Playwright MCP](https://github.com/microsoft/playwright-mcp) | Browser automation through structured page snapshots | External MCP | Root Apache-2.0 license checked; browser access can expose authenticated sessions and local data |
 | [Playwright CLI](https://github.com/microsoft/playwright-cli) | CLI-first browser testing for coding agents | CLI + skills | Official docs describe it as a token-efficient option for coding-agent workflows |
-| [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Chrome inspection, debugging, performance and network context | External MCP + CLI + skills | Apache-2.0 shown by repository; browser profile and page data are sensitive |
+| [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Chrome inspection, debugging, performance and network context | External MCP + CLI + skills | Apache-2.0 shown by repository; browser profile and page data are sensitive; usage metrics are enabled by default unless disabled |
 | [Context7](https://github.com/upstash/context7) | Current library documentation and code examples | External MCP | Verify current server, package, and terms |
 | [Microsoft MarkItDown](https://github.com/microsoft/markitdown) | Convert documents and files to Markdown; MCP integration is available | Library / MCP | Treat converted documents as untrusted input; inspect supported formats |
 | [Sentry Toolkit](https://github.com/getsentry/toolkit) | Sentry CLI and MCP for debugging/observability | External service / CLI | Review event payloads for personal data and secrets |
@@ -103,7 +100,9 @@ These are tools and libraries, not all MCP servers. Check current license, prici
 
 ## Agent hosts and extension systems
 
-Candidate hosts include Claude Code, Cline, Gemini CLI, OpenAI Codex CLI, OpenCode, Cursor, and VS Code agent integrations. Their skills, plugin, command, hook, and MCP configuration formats differ.
+Candidate hosts include Claude Code, Cline, OpenAI Codex, OpenCode, Cursor, VS Code agent integrations, and Google Antigravity. Host capabilities and extension formats differ.
+
+Gemini CLI documentation still exists, but its official site announces that Gemini CLI is being replaced by Antigravity. Treat Gemini CLI as a legacy/transition target and verify the current migration path before building new integrations.
 
 Claude Code's official extension model separates:
 - Skills: reusable instructions and workflows.
@@ -112,7 +111,7 @@ Claude Code's official extension model separates:
 - MCP: external tools and data.
 - Plugins and marketplaces: packages of extensions.
 
-See the [official extension overview](https://code.claude.com/docs/en/features-overview). Do not copy host-specific manifests into another agent's configuration and claim portability.
+Codex has a portable plugin format that can package skills and optional MCP configuration. See the [OpenAI plugin documentation](https://developers.openai.com/plugins/). Do not copy host-specific manifests into another agent's configuration and claim portability.
 
 ## Mobile and browser testing
 
