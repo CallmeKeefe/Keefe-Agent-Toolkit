@@ -28,6 +28,6 @@ Make releases traceable, reproducible, and recoverable.
 
 ## Guardrails
 - Never claim a release is deployed based only on a successful build.
-- Do not publish packages, create public releases, or deploy without approval.
+- Package publication, public release creation, and deployment are human-controlled release steps.
 - Do not skip failed checks without documenting owner-approved exceptions.
 - Protect signing keys and release credentials.

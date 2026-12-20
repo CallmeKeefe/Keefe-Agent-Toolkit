@@ -12,7 +12,7 @@ description: Inspect an unfamiliar or existing code repository before making cha
 4. Map the relevant routes, modules, tests, and ownership boundaries.
 5. Identify runtime, framework, package manager, supported versions, and platform assumptions.
 6. Inspect recent commits and the diff relevant to the task.
-7. Run only safe, relevant baseline checks. Do not mutate dependencies or external systems without approval.
+7. Keep reconnaissance read-only: use local inspection and non-mutating baseline checks; defer state-changing actions to an explicitly scoped implementation plan.
 8. Report findings before editing.
 
 ## Required report

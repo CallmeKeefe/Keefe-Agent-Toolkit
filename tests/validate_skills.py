@@ -6,6 +6,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SKILLS = ROOT / "skills"
 errors = []
 count = 0
+names = set()
 
 for skill_file in sorted(SKILLS.glob("*/SKILL.md")):
     count += 1
@@ -22,10 +23,25 @@ for skill_file in sorted(SKILLS.glob("*/SKILL.md")):
     description = re.search(r"(?m)^description:\s*(.+)$", frontmatter)
     if not name:
         errors.append(f"{skill_file}: missing or invalid name")
-    elif name.group(1) != skill_file.parent.name:
-        errors.append(f"{skill_file}: name does not match folder")
+    else:
+        value = name.group(1)
+        if value != skill_file.parent.name:
+            errors.append(f"{skill_file}: name does not match folder")
+        if len(value) > 64:
+            errors.append(f"{skill_file}: name exceeds 64 characters")
+        if value in names:
+            errors.append(f"{skill_file}: duplicate skill name {value}")
+        names.add(value)
     if not description:
         errors.append(f"{skill_file}: missing description")
+    else:
+        value = description.group(1).strip().strip('"').strip("'")
+        if not value:
+            errors.append(f"{skill_file}: description is empty")
+        if len(value) > 1024:
+            errors.append(f"{skill_file}: description exceeds 1024 characters")
+        if len(value.split()) > 60:
+            errors.append(f"{skill_file}: description exceeds 60 words")
     if len(text.split()) > 5000:
         errors.append(f"{skill_file}: exceeds 5000 words; consider progressive disclosure")
 
@@ -39,4 +55,4 @@ if errors:
     sys.exit(1)
 
 print(f"Skill metadata validation passed for {count} skills.")
-print("Note: this does not test discovery or behavior in any agent host.")
+print("Note: metadata validation does not test skill behavior or host discovery.")

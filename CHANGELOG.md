@@ -1,5 +1,14 @@
 # Changelog
 
+## Unreleased — skill trust pipeline and contributor readiness
+
+- Expanded the first-party library from 29 to 38 skills, adding agent-skill security review, skill evaluation, prompt-injection defense, agent-harness testing, observability, privacy-impact review, browser automation QA, open-source maintenance, and factuality/citation auditing.
+- Added a layered trust pipeline with repository static hygiene checks and NVIDIA SkillSpector pinned in static-only CI mode.
+- Added scanner regression tests, security report artifacts, and stronger skill metadata validation.
+- Added contributor onboarding, a code of conduct, a skill proposal form, and a pull-request review template.
+- Added skill cards, evaluation guidance, a reusable evaluation template, and an upstream reimplementation map.
+- Updated skill indexes and repository documentation. Runtime host compatibility and benchmark results remain unverified unless separately tested.
+
 ## Unreleased — search and retrieval
 
 - Added an original search-strategy skill for efficient web, documentation, code, and repository research.

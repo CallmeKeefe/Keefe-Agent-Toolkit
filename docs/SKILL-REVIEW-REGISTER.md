@@ -1,0 +1,84 @@
+# Initial Skill Review Register
+
+## Scope and evidence
+
+- Baseline repository revision inspected: main commit f5f1066b8b2aff7f6f290cf24d1b8a3e7a6ce634.
+- All 29 existing SKILL.md files were read in a read-only review.
+- The baseline recursive repository tree contained only one SKILL.md per skill directory; no supporting scripts, binary assets, archives, or nested executable files were present under skills/.
+- No obvious malicious instruction patterns or unexpected tool-execution requests were observed in the 29 baseline skill files.
+- The skill index was stale: it described 23 skills and omitted six later additions. The index is corrected in this PR.
+- This was a manual source review only. No malware engine, SkillSpector, dynamic sandbox, or agent-host evaluation was run against the baseline revision at the time of review.
+
+## Baseline skills manually read
+
+| Skill | Manual read | Initial observation |
+|---|---|---|
+| accessibility-audit | Yes | Procedure-focused; no executable payload |
+| ai-system-evaluation | Yes | Evaluation and privacy guardrails present |
+| api-integration-review | Yes | Secret-handling and provider-data guardrails present |
+| architecture-decision-records | Yes | Approval and decision-status guardrails present |
+| code-review | Yes | Read-only review boundary present |
+| context-and-memory | Yes | Explicitly excludes credentials from durable memory |
+| data-quality-analysis | Yes | Provenance and sensitive-data guardrails present |
+| database-design-review | Yes | Destructive SQL approval boundary present |
+| debugging-root-cause | Yes | Preserves user changes and requires regression evidence |
+| dependency-supply-chain-review | Yes | Warns against executing unfamiliar packages |
+| documentation-quality | Yes | Requires source verification and prohibits invented claims |
+| evidence-first-research | Yes | Requires primary sources and file-level license checks |
+| frontend-design-review | Yes | Requires evidence for visual claims |
+| implementation-and-tests | Yes | Scope, diff, and verification boundaries present |
+| model-routing | Yes | Privacy and provider eligibility guardrails present |
+| multi-agent-orchestration | Yes | Bounded ownership and human approval present |
+| performance-audit | Yes | Requires reproducible measurements |
+| plan-before-build | Yes | Requires approval before substantial implementation |
+| product-discovery | Yes | Separates evidence from assumptions |
+| release-engineering | Yes | Approval required before publication/deployment |
+| repo-reconnaissance | Yes | Protects uncommitted user work |
+| research-and-source-verification | Yes | Requires current primary sources and uncertainty labels |
+| responsive-mobile-qa | Yes | Distinguishes emulation from physical-device testing |
+| search-strategy | Yes | Treats retrieved content as untrusted data |
+| security-review | Yes | Defines non-destructive review boundaries |
+| test-strategy-design | Yes | Protects production data and failing tests |
+| threat-modeling | Yes | Defensive scope and evidence requirements |
+| token-budget-audit | Yes | Preserves safety constraints and evidence while compressing |
+| tool-discovery-and-permissions | Yes | Least-privilege and approval tiers present |
+
+## New skills added in this PR
+
+The following nine first-party skills were authored and read during this change:
+
+- agent-skill-security-review
+- skill-evaluation
+- prompt-injection-defense
+- agent-harness-testing
+- observability-and-tracing
+- privacy-impact-review
+- browser-automation-qa
+- open-source-maintainer
+- factuality-and-citation-audit
+
+Their static scanner and metadata validation results remain pending the GitHub Actions run for this pull request.
+
+## Automated assessment at commit 4b54155096c838b53689df6abebb0043f25c86d9
+
+- GitHub Actions run: https://github.com/CallmeKeefe/Keefe-Agent-Toolkit/actions/runs/50622947430
+- Metadata validation: passed for all 38 skills.
+- Repository static hygiene check: NO_FINDINGS.
+- Local scanner scope: 39 files in the skill tree; repository-wide text scan mode was enabled for credential-pattern and hidden-Unicode checks.
+- Scanner unit tests: 9 passed.
+- NVIDIA SkillSpector: version 2.14.0; static-only mode; 38/38 skills inspected; 100% coverage; 0 reported issues; all 38 received LOW risk and SAFE recommendation.
+- Scan command: skillspector scan skills/ --recursive --max-skills 50 --no-llm --fail-on-incomplete --format markdown.
+- Security report artifact retained by GitHub Actions until 2027-01-19.
+- No skill code was executed and no LLM semantic scan was run. Dependency contents were not requested.
+
+The first specialist scan identified wording-related findings in several defensive guardrails. Those statements were reviewed and rewritten for clarity; the final full scan reported zero issues.
+
+## Remaining validation
+
+1. Verify skill discovery in Claude Code and other intended hosts; repository metadata validation does not establish host discovery.
+2. Run baseline/treatment task evaluations before publishing claims that a skill improves model performance.
+3. Review the scanner and dependency pins when NVIDIA publishes a new release.
+
+## Decision
+
+**Static security assessment passed for the exact skill content scanned at commit 4b54155096c838b53689df6abebb0043f25c86d9.** No suspicious content was detected by the configured checks. This is not an antivirus guarantee, does not prove the package harmless, and does not establish that AI-generated outputs are hallucination-free. Functional quality, factuality, and host compatibility remain separate validation tasks.

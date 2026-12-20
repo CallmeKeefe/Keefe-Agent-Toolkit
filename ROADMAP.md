@@ -12,26 +12,38 @@
 - [x] Integration decision matrix
 - [x] GitHub Actions skill metadata validation
 
-## Next validation milestones
+## Skill trust and contributor readiness
 
-- [ ] Verify skill discovery in Claude Code on Windows
-- [ ] Verify skill discovery in Cline
-- [ ] Verify skill discovery in Gemini CLI
-- [ ] Verify OpenCode and Codex CLI compatibility before claiming support
-- [ ] Test Playwright CLI or MCP in one browser session
-- [ ] Test Chrome DevTools MCP with an isolated browser profile
-- [ ] Test GitHub MCP with read-only permissions first
-- [ ] Verify Linear remote MCP authorization with a test workspace
-- [ ] Record DevSwarm compatibility (currently unverified)
-- [ ] Add Markdown linting and link checking to CI
-- [ ] Add host-native plugin packaging only after validating the format
-- [ ] Add physical Android device QA instructions after testing the actual device workflow
-- [ ] Review selected upstream skills individually before considering any vendoring
+- [x] Add repository-specific static skill hygiene scanner.
+- [x] Add scanner unit tests and stronger metadata validation.
+- [x] Add NVIDIA SkillSpector static-only scan to CI at a pinned package version.
+- [x] Retain scan reports as workflow artifacts.
+- [x] Add contributor onboarding, PR template, skill proposal form, and code of conduct.
+- [x] Add skill evaluation guidance and template.
+- [x] Verify the new trust workflow succeeds on GitHub Actions (run 50622947430).
+- [x] Review scanner findings and disposition the initial wording-related false positives; final scan reported zero issues.
+- [ ] Run baseline/treatment evaluations for skills before publishing benchmark claims.
+
+## Compatibility and quality milestones
+
+- [ ] Verify skill discovery in Claude Code on Windows.
+- [ ] Verify skill discovery in Cline.
+- [ ] Verify Codex and GitHub Copilot skill discovery.
+- [ ] Verify OpenCode and Antigravity compatibility before claiming support.
+- [ ] Test Playwright CLI or MCP in one browser session.
+- [ ] Test Chrome DevTools MCP with an isolated browser profile.
+- [ ] Test GitHub MCP with read-only permissions first.
+- [ ] Verify Linear remote MCP authorization with a test workspace.
+- [ ] Record DevSwarm compatibility (currently unverified).
+- [ ] Add Markdown linting and link checking to CI.
+- [ ] Add host-native plugin packaging only after validating the format.
+- [ ] Add physical Android device QA instructions after testing the actual device workflow.
+- [ ] Review selected upstream skills individually before considering any vendoring.
 
 ## Explicitly deferred
 
-- Automatic installation of third-party plugins
-- Automatic production deployment
-- Android emulator setup on low-resource hardware
-- Broad multi-agent parallel execution
-- Copying large upstream skill or MCP collections without file-level provenance and license review
+- Automatic installation of third-party plugins.
+- Automatic production deployment.
+- Android emulator setup on low-resource hardware.
+- Broad multi-agent parallel execution.
+- Copying large upstream skill or MCP collections without file-level provenance and license review.

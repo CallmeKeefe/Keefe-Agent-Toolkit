@@ -20,3 +20,7 @@ test-results/
 screenshots-local/
 __pycache__/
 *.pyc
+
+# Generated security reports
+ci-reports/
+skillspector-report.md

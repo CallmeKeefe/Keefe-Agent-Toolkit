@@ -1,0 +1,46 @@
+name: New skill proposal
+description: Propose a focused, non-duplicative agent skill.
+title: "[Skill proposal]: "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Task or problem
+      description: What real task should this skill improve?
+    validations:
+      required: true
+  - type: textarea
+    id: users
+    attributes:
+      label: Intended users and trigger
+      description: Who needs it, and when should an agent activate it?
+    validations:
+      required: true
+  - type: textarea
+    id: overlap
+    attributes:
+      label: Existing skill overlap
+      description: Which current skills are similar, and why is a new one justified?
+    validations:
+      required: true
+  - type: textarea
+    id: permissions
+    attributes:
+      label: Tools and permissions
+      description: Does it need shell, network, file writes, MCP, credentials, or external actions?
+    validations:
+      required: true
+  - type: textarea
+    id: evaluation
+    attributes:
+      label: Evaluation plan
+      description: Give normal, edge, non-trigger, and adversarial test cases with expected behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources and licensing
+      description: Link canonical sources and state whether content is original, adapted, linked, wrapped, or vendored.
+    validations:
+      required: true

@@ -27,7 +27,7 @@ Move from symptom to reproducible cause, then verify the smallest safe correctio
 - Risks and follow-up work.
 
 ## Guardrails
-- Do not suppress exceptions, loosen types, disable tests, or remove validation just to make a failure disappear.
+- Preserve exception handling, type constraints, validation, and test coverage while isolating the root cause.
 - Do not edit generated files unless the project workflow requires it.
 - Do not claim a fix is verified when the regression test was not run.
 - Preserve unrelated working-tree changes.

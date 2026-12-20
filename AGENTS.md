@@ -31,3 +31,10 @@
 - Avoid concurrent edits to the same files.
 - Require an independent review of important changes.
 - The orchestrator reconciles findings and reports disagreement rather than hiding it.
+
+
+## Skill and plugin security review
+- For skill or plugin changes, run tests/validate_skills.py, tests/scan_skills.py --all, and scanner unit tests.
+- Review the NVIDIA SkillSpector CI artifact and record findings/dispositions.
+- Never execute an untrusted skill, hook, install script, or package to inspect it.
+- A clean static scan is not proof of safety or factual accuracy.

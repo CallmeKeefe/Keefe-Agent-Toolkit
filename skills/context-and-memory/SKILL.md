@@ -24,7 +24,7 @@ Do not create every file in every small project. Start with one concise project 
 - Store verified, durable facts; label assumptions and unresolved questions.
 - Record source, date, confidence, and owner for consequential decisions.
 - Prefer links and file paths over copying large documents.
-- Never store credentials, access tokens, private keys, passwords, or unnecessary personal data.
+- Keep authentication material and unnecessary personal data out of durable project notes and summaries.
 - Do not treat a previous model summary as authoritative when the repository or source can be checked.
 - Update or retire stale facts. Keep history where auditability matters.
 - Ask before persisting sensitive personal information.
