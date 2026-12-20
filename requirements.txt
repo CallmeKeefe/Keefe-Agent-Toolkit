@@ -51,7 +51,7 @@ pydantic==2.14.4
 pydantic-core==2.50.5
 pygments==2.21.0
 python-dateutil==4.0.0
-pywhatwgurl==0.1.1
+pywhatwgurl==0.1.2
 PyYAML==6.0.5
 regex==2026.5.9
 requests==2.34.2
