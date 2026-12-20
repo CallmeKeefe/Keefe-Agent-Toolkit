@@ -58,7 +58,7 @@ Monitor with `claude agents --cwd <repository-path>`; inspect or attach to a ses
 
 ## Gemini CLI
 
-The package at `extensions/gemini-cli/keefe-orchestrator` includes `gemini-extension.json`, a context file, a command, skills, and specialist subagent definitions.
+The package at `extensions/gemini-cli/keefe-orchestrator` includes `gemini-extension.json`, a context file, a command, skills, and specialist subagent definitions. **Important:** Gemini CLI's official site currently announces that Gemini CLI is being replaced by Antigravity. This package targets the Gemini CLI extension format only; it is not an Antigravity extension and must not be installed there without a separately verified adapter.
 
 Link locally:
 
