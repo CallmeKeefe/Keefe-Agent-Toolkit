@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased — search and retrieval
+
+- Added an original search-strategy skill for efficient web, documentation, code, and repository research.
+- Added a tool selection guide for Exa MCP, Tavily MCP, Context7, GitHub search, and the official MCP Registry.
+- Documented source verification, bounded retrieval, and search-context efficiency.
+
 ## Unreleased — agent intelligence, memory, and token efficiency
 
 - Added five original skills: model routing, context and memory management, tool discovery and permissions, research/source verification, and token-budget auditing.
