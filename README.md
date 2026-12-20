@@ -42,7 +42,7 @@ Load only relevant skills. Loading every skill into every session adds noise and
    ~~~
 4. Read docs/SECURITY-REVIEW-PIPELINE.md before installing third-party skills or plugins.
 5. See docs/APPSEC-SKILLS-GUIDE.md for the application-security skill map and SECURITY.md for private vulnerability reporting.
-6. Dependency vulnerability scanning runs in CI through OSV-Scanner against the pinned 77-package Python scanner environment; Dependabot checks supported GitHub Actions and Python dependency updates. Review the actual scan report before treating the dependency set as clean.
+6. Dependency vulnerability scanning runs in CI through OSV-Scanner against the pinned 77-package Python scanner environment and fails on known findings; Dependabot checks supported GitHub Actions and Python dependency updates. The PR validation scan found no issues in that pinned set.
 
 ## Skill trust pipeline
 
