@@ -26,6 +26,8 @@ The registry is a discovery mechanism, not a security certification. Verify the 
 | [Azure MCP Server](https://github.com/mcp/com.microsoft/azure) | Azure service context and operations | Official registry listing; verify exact server and scopes |
 | [Docker MCP Toolkit](https://docs.docker.com/ai/mcp-catalog-and-toolkit/) | Discover and manage MCP servers | Containerization does not remove the need for source review |
 | [BrowserStack MCP](https://www.browserstack.com/docs/browserstack-mcp-server) | Remote browser/device testing | Check account plan, cost, and data-handling terms |
+| [Supabase MCP](https://github.com/supabase/mcp) | Supabase project, database, logs, and development tools | Scope to one project; prefer read-only mode and restrict feature groups; review all writes |
+| [Firebase MCP](https://firebase.google.com/docs/ai-assistance/mcp-server) | Firebase project, Authentication, Firestore, SQL Connect, and rules context | Local stdio server with potentially broad project access; test in a non-production project |
 
 This is a shortlist, not a complete inventory. Use the official registry for current candidates and add a server to this file only after evaluating its concrete use case.
 
@@ -79,6 +81,18 @@ The host must support remote MCP and applicable authentication. Never paste cred
 ## Example: Linear remote MCP
 
 Linear documents a hosted remote MCP endpoint at https://mcp.linear.app/mcp. A credential-free example is provided in mcp/examples/linear-remote.mcp.json. The client may initiate an OAuth authorization flow; account access and permissions remain controlled by Linear. Test with a non-sensitive workspace before using it for project data.
+
+## Example: Supabase MCP
+
+Official docs: https://supabase.com/docs/guides/ai-tools/mcp
+
+Supabase documents a hosted MCP endpoint and a local development endpoint. Its documentation supports project scoping and a read-only mode; feature groups can also be restricted to reduce exposed tools. The server can expose powerful database and project operations, so start with a dedicated development project, read-only access, and only the feature groups needed. Keep confirmation controls enabled for migrations, SQL execution, resource creation, and other writes. Never connect an end-user-facing product directly to a developer-scoped MCP session.
+
+## Example: Firebase MCP
+
+Official docs: https://firebase.google.com/docs/ai-assistance/mcp-server
+
+Firebase documents a local stdio MCP server compatible with multiple MCP clients, including Claude Code, Codex, Cursor, Cline, Antigravity, and VS Code Copilot. Its capabilities can include project management, Authentication, Firestore, SQL Connect, security rules, and messaging. Treat this as a developer tool with potentially broad project access. Use a dedicated test project and review the current tool list before connecting.
 
 ## Other MCP categories
 
