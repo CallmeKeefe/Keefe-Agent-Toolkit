@@ -55,6 +55,10 @@ All 50 skills in this directory are first-party procedures authored for this too
 | tool-discovery-and-permissions | Evaluating tools, MCP servers, plugins, permissions, provenance, and privacy |
 | xss-prevention | Preventing reflected, stored, and DOM-based XSS through safe rendering and encoding |
 
+## Evaluation
+
+Initial proposed cases for the new application-security skill pack are in `evals/application-security-skill-evaluation.json`. They have not been run; do not treat them as benchmark results.
+
 ## Usage guidance
 
 - Load only the skill relevant to the current task.
