@@ -1,0 +1,33 @@
+name: Feature or skill request
+description: Suggest a focused capability or improvement for the toolkit.
+title: "[Feature]: "
+labels: ["enhancement", "triage"]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: User problem
+      description: What real task or pain point is not covered?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed outcome
+      description: Describe the desired behavior, not just a tool or package name.
+    validations:
+      required: true
+  - type: textarea
+    id: overlap
+    attributes:
+      label: Existing toolkit coverage
+      description: Which skills or workflows have you checked?
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Sources and evaluation
+      description: Link primary references and explain how success could be tested.
+    validations:
+      required: true
