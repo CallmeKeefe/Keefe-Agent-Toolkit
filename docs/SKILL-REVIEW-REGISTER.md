@@ -101,4 +101,4 @@ Twelve first-party defensive skills were added on branch `feat/application-secur
 - sql-injection-prevention
 - xss-prevention
 
-These new files have not yet received the CI SkillSpector/static scan for this branch. Do not treat the previous 38-skill scan as evidence for these additions. The new CI workflow also adds OSV-Scanner for supported dependency manifests/lockfiles; its first run and actual discovered-file coverage must be inspected before claiming scan completion.
+These new files have not yet received the CI SkillSpector/static scan for this branch. Initial proposed task cases are recorded in `evals/application-security-skill-evaluation.json`; baseline/treatment runs remain pending. Do not treat the previous 38-skill scan as evidence for these additions. The new CI workflow also adds OSV-Scanner for supported dependency manifests/lockfiles; its first run and actual discovered-file coverage must be inspected before claiming scan completion.
