@@ -18,6 +18,6 @@ Workflows are ordered procedures. Select one based on the task; do not run every
 | Backend delivery | backend-delivery.md | Deliver secure backend changes with contracts and operational controls |
 | Connector onboarding | connector-onboarding.md | Evaluate and connect APIs, native integrations, and MCP servers |
 | Prompt lifecycle | prompt-lifecycle.md | Version, test, evaluate, and improve prompts |
-| Extension release | extension-release.md | Validate host-specific extensions and their install/update lifecycle |
+| Extension release | extension-release.md | Validate host-specific extensions and their install/update lifecycle |\n| Multi-agent delivery | multi-agent-delivery.md | Coordinate bounded parallel workers, worktrees, independent review, and human-controlled integration |
 
 Every workflow must respect project-specific instructions, current repository state, least privilege, and explicit approval boundaries.
