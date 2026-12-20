@@ -125,9 +125,13 @@ For every integration:
 6. Enable write permissions only for a specific task.
 7. Require confirmation before deployment, deletion, publishing, spending, or permission changes.
 
-See MCP-CATALOG.md and INTEGRATION-DECISION-MATRIX.md.
+See [MCP-CATALOG.md](MCP-CATALOG.md), [CONNECTOR-MATRIX.md](CONNECTOR-MATRIX.md), [PLUGIN-CATALOG.md](PLUGIN-CATALOG.md), and [EXTENSION-ARCHITECTURE.md](EXTENSION-ARCHITECTURE.md). For host-specific setup, see [adapters/README.md](../adapters/README.md).
 
-## 7. Use skills in a task
+## 7. Use prompts and specialist roles
+
+Copy and adapt templates from [prompts/README.md](../prompts/README.md). Use a specialist role from [agents/README.md](../agents/README.md) only when the task has a bounded responsibility and output contract. Prompts and role files do not grant tool permissions.
+
+## 8. Use skills in a task
 
 Example request:
 
@@ -155,7 +159,7 @@ Before ending, update the handoff with decisions, changed files, verification,
 unverified items, blockers, and the next action. Never store secrets.
 ```
 
-## 8. Keep the toolkit updated
+## 9. Keep the toolkit updated
 
 ```powershell
 cd $HOME\Documents\Keefe-Agent-Toolkit
@@ -165,12 +169,12 @@ python tests/validate_skills.py
 
 Review the changelog and compatibility matrix. Re-test skills after host upgrades.
 
-## 9. Low-resource Windows setup
+## 10. Low-resource Windows setup
 
 On a modest PC, use one coding agent and one browser session at a time. Avoid local Android emulators unless necessary. Prefer selective file reads, bounded searches, and remote CI for heavy test jobs. Do not run multiple broad subagents that inspect or edit the same files.
 
 
-## 10. Review skill packages for security
+## 11. Review skill packages for security
 
 The repository CI workflow runs the local static checks and NVIDIA SkillSpector. To run the same checks locally, use Python 3.12–3.15:
 
@@ -179,7 +183,7 @@ python tests/validate_skills.py
 python tests/scan_skills.py --all
 python -m unittest discover -s tests -p "test_*.py"
 python -m pip install "skillspector==2.14.0"
-skillspector scan skills/ --recursive --max-skills 50 --no-llm --fail-on-incomplete --format markdown
+skillspector scan skills/ --recursive --max-skills 100 --no-llm --fail-on-incomplete --format markdown
 ~~~
 
 The no-LLM option avoids sending skill contents to a model provider. Read docs/SECURITY-REVIEW-PIPELINE.md before using semantic analysis or installing an unfamiliar skill. A clean scan is not a guarantee that a package is safe.
