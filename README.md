@@ -1,87 +1,190 @@
 # Keefe Agent Toolkit
 
-**A source-attributed, cross-agent toolkit for reliable software work.**
+**A practical, security-conscious operating system for AI-assisted software work.**
 
-Keefe Agent Toolkit brings together original, reusable agent skills, workflow playbooks, role prompts, and carefully documented integrations for Claude Code, Cline, Codex, Gemini CLI/Antigravity, GitHub Copilot, and other compatible agents.
+Keefe Agent Toolkit helps developers turn unclear requests into well-scoped work, research before implementation, design usable interfaces, build reliable frontend and backend systems, connect external tools, test changes, and review the result before release.
 
-> This is a curated toolkit, not a repackaging of other people's repositories. First-party skills and workflows are maintained here. Third-party projects are linked to their maintainers; upstream skill packs and MCP server source are not copied into this release.
+It is a curated, source-attributed toolkit for **Claude Code, Codex, Cline, OpenCode, Cursor, Gemini CLI / Antigravity, GitHub Copilot**, and other compatible agent environments. Host support varies: portable guidance is separated from host-specific extensions and MCP configuration.
 
-## What it contains
+<p align="center">
+  <a href="https://github.com/CallmeKeefe/Keefe-Agent-Toolkit/actions/workflows/skill-trust.yml"><img alt="Skill Trust Review" src="https://github.com/CallmeKeefe/Keefe-Agent-Toolkit/actions/workflows/skill-trust.yml/badge.svg"></a>
+  <a href="https://github.com/CallmeKeefe/Keefe-Agent-Toolkit/actions/workflows/validate-skills.yml"><img alt="Skill Validation" src="https://github.com/CallmeKeefe/Keefe-Agent-Toolkit/actions/workflows/validate-skills.yml/badge.svg"></a>
+  <a href="https://github.com/CallmeKeefe/Keefe-Agent-Toolkit/blob/main/LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/license-MIT-blue.svg"></a>
+  <a href="https://github.com/CallmeKeefe/Keefe-Agent-Toolkit"><img alt="Public repository" src="https://img.shields.io/badge/status-open%20source-success"></a>
+</p>
 
-| Area | Purpose |
+> **Design principle:** optimize for the user's real outcome, not for the number of agents, prompts, tools, or files. Start small, add capabilities only when they solve a demonstrated need, and verify what the agent actually did.
+
+## Why this toolkit
+
+Most agent setups accumulate disconnected prompts, plugins, MCP servers, and copied skills. That can create duplicated instructions, excessive context, broad permissions, and fragile workflows.
+
+This repository provides a structured alternative:
+
+- **Understand first:** clarify user intent, constraints, acceptance criteria, and non-goals.
+- **Plan before changing:** inspect the real project and choose the smallest viable approach.
+- **Build usable software:** product discovery, UX research, interaction design, design systems, frontend and backend architecture.
+- **Connect responsibly:** compare native connectors, MCP servers, APIs, CLIs, and host extensions.
+- **Secure by design:** threat modeling, application security, prompt-injection defense, dependency review, and least privilege.
+- **Verify independently:** tests, accessibility, performance, security checks, factuality, and release readiness.
+- **Preserve context:** model routing, memory, handoffs, token efficiency, and evidence-backed decisions.
+
+## What's included
+
+| Layer | Contents | Purpose |
+|---|---|---|
+| **Skills** | 62 first-party Agent Skills | Reusable procedures for product, UX, engineering, security, AI, and operations |
+| **Agents** | Specialist role prompts | Bounded planner, researcher, architect, implementer, UX, backend, integration, QA, and reviewer roles |
+| **Workflows** | 15 ordered playbooks | Repeatable paths from user request to verified delivery |
+| **Prompt library** | Copy-ready prompt templates | Consistent briefs, audits, reviews, and integration decisions |
+| **MCP catalog** | Curated MCP server references and examples | External tools and data, with permission and provenance guidance |
+| **Connector matrix** | Native connectors, APIs, MCP, and CLI | Select the right integration for the actual task |
+| **Extension guidance** | Host-specific extension architecture | Skills, subagents, hooks, commands, plugins, and adapters |
+| **Security pipeline** | Metadata validation, static hygiene checks, SkillSpector, OSV scanning | Best-effort checks with explicit scope and limitations |
+| **Governance** | Contribution, provenance, licensing, evaluation, and security policies | Make the toolkit reviewable and community-friendly |
+
+See [Skills](skills/README.md), [Agents](agents/README.md), [Workflows](workflows/README.md), and [Prompts](prompts/README.md) for the indexes.
+
+## Quick start
+
+### 1. Clone
+
+```bash
+git clone https://github.com/CallmeKeefe/Keefe-Agent-Toolkit.git
+cd Keefe-Agent-Toolkit
+```
+
+### 2. Choose one relevant skill
+
+Do not load the entire library into every session. Pick the smallest useful set.
+
+| Task | Start with |
 |---|---|
-| skills/ | 50 original, task-focused Agent Skills using SKILL.md |
-| agents/ | Portable specialist role definitions for planning, research, architecture, implementation, review, QA, and release |
-| workflows/ | Ordered procedures from discovery through release |
-| mcp/ | Credential-free MCP configuration examples |
-| docs/ | Setup, model routing, memory, search, security, mobile QA, evaluation, and contributor guides |
-| tests/ | Skill metadata validation, static security hygiene checks, and scanner tests |
-| evals/ | Reusable skill evaluation template |
-| third-party/ | Canonical links and provenance notes for independent integrations |
-| SOURCES.md | Source and license register |
+| Understand an unclear request | `user-intent-and-requirements`, `product-discovery` |
+| Plan a new feature | `repo-reconnaissance`, `plan-before-build`, `architecture-decision-records` |
+| Improve UI/UX | `ux-research-usability`, `interaction-design`, `design-system-architecture`, `accessibility-audit` |
+| Build frontend | `frontend-architecture`, `frontend-design-review`, `responsive-mobile-qa` |
+| Build backend/API | `backend-architecture`, `api-design-contracts`, `api-security-review` |
+| Connect a service | `connector-integration-engineering`, `tool-discovery-and-permissions` |
+| Develop an MCP server | `mcp-server-development`, `agent-harness-testing` |
+| Create or improve prompts | `prompt-engineering`, `prompt-library-curation`, `skill-evaluation` |
+| Review security | `threat-modeling`, `security-review`, `llm-application-security` |
+| Ship safely | `test-strategy-design`, `code-review`, `release-readiness` |
 
-## Skills
+### 3. Install selectively
 
-The 50-skill library covers planning and research, engineering, code and UI quality, application and AI security, privacy, data evaluation, browser QA, agent operations, observability, and open-source maintenance. See skills/README.md for the complete index.
+Skills are portable Markdown guidance. Host-specific installation paths and extension formats differ.
 
-Load only relevant skills. Loading every skill into every session adds noise and context cost.
+- **Claude Code:** copy selected skill folders to the project or user skills directory, or use a supported skill installer.
+- **Codex:** use the current Agent Skills or native plugin documentation.
+- **Cline:** use Cline's current Skills interface and MCP configuration.
+- **OpenCode / Cursor / Antigravity / Copilot:** follow each host's current official format and supported directories.
 
-## Start here
+Start with [Setup and Usage](docs/SETUP-AND-USAGE.md). Never assume one host's plugin, hook, or manifest works in another.
 
-1. Clone the repository:
-   ~~~powershell
-   git clone https://github.com/CallmeKeefe/Keefe-Agent-Toolkit.git
-   cd Keefe-Agent-Toolkit
-   ~~~
-2. Follow docs/SETUP-AND-USAGE.md for installation and usage.
-3. Run validation and static checks:
-   ~~~powershell
-   python tests/validate_skills.py
-   python tests/scan_skills.py --all
-   python -m unittest discover -s tests -p "test_*.py"
-   ~~~
-4. Read docs/SECURITY-REVIEW-PIPELINE.md before installing third-party skills or plugins.
-5. See docs/APPSEC-SKILLS-GUIDE.md for the application-security skill map and SECURITY.md for private vulnerability reporting.
-6. Dependency vulnerability scanning runs in CI through OSV-Scanner against the pinned 77-package Python scanner environment and fails on known findings; Dependabot checks supported GitHub Actions and Python dependency updates. The PR validation scan found no issues in that pinned set.
+### 4. Validate the repository
 
-## Skill trust pipeline
+Python is needed for the repository's validation scripts. The CI environment pins its own scanner dependencies.
 
-Every skill change is checked through metadata validation, repository-specific static hygiene checks, and NVIDIA SkillSpector in static-only mode in CI. Human review and task evaluation remain required. Reports are retained as workflow artifacts.
+```bash
+python tests/validate_skills.py
+python tests/scan_skills.py --all
+python -m unittest discover -s tests -p "test_*.py"
+```
 
-This is not antivirus and does not prove a skill is safe or factually correct. See docs/SECURITY-REVIEW-PIPELINE.md and docs/SKILL-EVALUATION.md.
+For the full static trust pipeline, follow [Security Review Pipeline](docs/SECURITY-REVIEW-PIPELINE.md).
 
-## Model, context, and search
+## Product and engineering coverage
 
-- docs/MODEL-ROUTING-CONTEXT-MEMORY.md
-- docs/TOOL-ACCESS-AND-SECURITY.md
-- docs/TOKEN-EFFICIENCY-TOOLS.md
-- docs/SEARCH-AND-RETRIEVAL.md
+### Understand the user
+Intent discovery, product discovery, requirements, scope control, user research, usability tests, and acceptance criteria.
 
-Model aliases must map to real provider IDs in local settings. Verify current pricing, context limits, tool support, privacy, and availability. A skill cannot grant tools or model access that the host does not provide.
+### Design the experience
+Information architecture, interaction states, design tokens, design systems, accessibility, responsive behavior, visual QA, and performance.
 
-## Security and review records
+### Build the system
+Frontend architecture, backend architecture, API contracts, database design, debugging, testing, release engineering, and documentation.
 
-- docs/APPSEC-SKILLS-GUIDE.md
-- docs/SECURITY-REVIEW-PIPELINE.md
-- docs/SKILL-REVIEW-REGISTER.md
-- docs/SKILL-EVALUATION.md
-- docs/UPSTREAM-REVERSE-ENGINEERING.md
+### Extend agent capability
+Prompt engineering, prompt libraries, role prompts, model routing, context/memory, multi-agent orchestration, MCP server development, connectors, and host extensions.
 
-## Contributors
+### Protect users and systems
+Authentication, authorization, XSS, SQL injection, input validation, HTTP headers, API security, LLM application security, prompt injection, dependency scanning, CI/CD supply chain, privacy, and incident response.
 
-Read CONTRIBUTING.md and docs/CONTRIBUTOR-ONBOARDING.md. New skills need a focused purpose, provenance, permission declaration, security review, and evaluation cases. See the pull request template and skill proposal issue form.
+## Integrations: choose deliberately
 
-## Integrations and governance
+The toolkit distinguishes five integration types:
 
-- docs/MCP-CATALOG.md
-- docs/PLUGIN-CATALOG.md
-- docs/ECOSYSTEM-CATALOG.md
-- docs/INTEGRATION-DECISION-MATRIX.md
-- docs/UPSTREAM-ADOPTION.md
-- docs/RESOURCE-PROFILES.md
+1. **Skill:** reusable instructions and procedures.
+2. **Agent / subagent:** a specialist role with a bounded task and output contract.
+3. **Host extension:** host-specific commands, hooks, plugins, or packaged configuration.
+4. **MCP server / native connector:** access to external tools and services.
+5. **CLI / API / SDK:** direct integration when it is simpler and safer than MCP.
 
-Credential-free examples do not imply that services are installed or authenticated. External services may require accounts, authorization, and separate terms.
+Browse [MCP Catalog](docs/MCP-CATALOG.md), [Plugin Catalog](docs/PLUGIN-CATALOG.md), [Connector Matrix](docs/CONNECTOR-MATRIX.md), and [Extension Architecture](docs/EXTENSION-ARCHITECTURE.md).
+
+Catalog entries are discovery references, not claims that every service is installed, free, secure, or compatible with every host. Begin with read-only permissions and verify the publisher, data flow, pricing, license, and supported operations.
+
+## Security and trust
+
+Security is a process, not a badge.
+
+The repository's CI includes:
+- Agent Skill metadata validation.
+- Repository-specific static hygiene checks for exposed secrets, suspicious instruction patterns, hidden Unicode, unsafe scripts, and resource escapes.
+- NVIDIA SkillSpector in static-only mode.
+- Pinned Python scanner dependencies and dependency vulnerability scanning through OSV-Scanner.
+- Scanner regression tests and retained CI reports.
+
+**Important limitations:** static scanners are not antivirus; they do not execute skills, prove absence of malicious behavior, guarantee factual correctness, or cover every ecosystem. Review source, permissions, dependencies, and behavior independently. See [SECURITY.md](SECURITY.md) and [Security Review Pipeline](docs/SECURITY-REVIEW-PIPELINE.md).
+
+## Quality standards
+
+Every substantial contribution should include:
+- A clear user problem and acceptance criteria.
+- Narrow scope and explicit non-goals.
+- Source and license provenance.
+- Declared permissions, network access, and data handling.
+- Relevant tests and evaluation cases.
+- Exact versions and reproducible evidence.
+- Known limitations and untested environments.
+
+A green CI run does not replace human review. Do not claim benchmarks, compatibility, or security guarantees without evidence.
+
+## Contributing
+
+Community contributions are welcome. Start with [CONTRIBUTING.md](CONTRIBUTING.md), [Contributor Onboarding](docs/CONTRIBUTOR-ONBOARDING.md), and the [Code of Conduct](CODE_OF_CONDUCT.md).
+
+Good contributions improve usefulness, clarity, quality, or safety—not just the raw count of skills and integrations. Propose a capability with a concrete user problem, a non-duplicate scope, evaluation cases, and provenance.
+
+Report vulnerabilities privately using the process in [SECURITY.md](SECURITY.md). Do not publish credentials or exploit details in public issues.
+
+## Project structure
+
+```text
+skills/       Portable first-party Agent Skills
+agents/       Specialist role prompts
+workflows/    Ordered delivery playbooks
+prompts/      Reusable prompt templates
+mcp/          Credential-free MCP examples
+adapters/     Host-specific setup and compatibility guidance
+docs/         Architecture, setup, catalogs, security, evaluation
+evals/        Skill and prompt evaluation cases
+tests/        Metadata validation and static scanner tests
+third_party/  Reserved for reviewed, license-compliant vendored files
+SOURCES.md    Source attribution and license register
+```
+
+## Roadmap
+
+- Expand skills and prompts through real task evaluations.
+- Improve connector and host compatibility records with reproducible tests.
+- Add optional extension packages only where host-specific packaging provides clear value.
+- Strengthen automated quality and security checks without overstating their coverage.
+- Welcome community-maintained workflows, adapters, and evaluation cases.
+
+See [CHANGELOG.md](CHANGELOG.md) for changes and [GitHub Issues](https://github.com/CallmeKeefe/Keefe-Agent-Toolkit/issues) for proposals.
 
 ## License
 
-Original content is released under MIT. Third-party projects retain their own licenses, copyrights, trademarks, and terms.
+Original first-party content is released under the [MIT License](LICENSE). Third-party projects retain their own licenses, copyrights, trademarks, and terms. See [SOURCES.md](SOURCES.md) and [UPSTREAM-ADOPTION.md](docs/UPSTREAM-ADOPTION.md) before redistributing external material.
