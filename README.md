@@ -10,13 +10,13 @@ Keefe Agent Toolkit brings together original, reusable agent skills, workflow pl
 
 | Area | Purpose |
 |---|---|
-| `skills/` | Original, task-focused Agent Skills using `SKILL.md` |
-| `agents/` | Portable role definitions for planner, researcher, implementer, reviewer, and QA |
-| `workflows/` | Human-approved procedures from research through release |
-| `mcp/` | Safe, credential-free MCP configuration examples |
-| `docs/` | Setup, compatibility, security, mobile QA, and architecture |
-| `tests/` | Lightweight checks for skill metadata and repository hygiene |
-| `SOURCES.md` | Source and license register, including how upstream work influenced this toolkit |
+| skills/ | Original, task-focused Agent Skills using SKILL.md |
+| agents/ | Portable role definitions for planner, researcher, implementer, reviewer, and QA |
+| workflows/ | Human-approved procedures from research through release |
+| mcp/ | Safe, credential-free MCP configuration examples |
+| docs/ | Setup, compatibility, security, mobile QA, architecture, ecosystem discovery, and adoption policy |
+| tests/ | Lightweight checks for skill metadata and repository hygiene |
+| SOURCES.md | Source and license register, including how upstream work influenced this toolkit |
 
 ## Design principles
 
@@ -35,40 +35,45 @@ Keefe Agent Toolkit brings together original, reusable agent skills, workflow pl
 
 Start with a few relevant skills rather than enabling everything:
 
-- `evidence-first-research`
-- `repo-reconnaissance`
-- `plan-before-build`
-- `implementation-and-tests`
-- `code-review`
-- `responsive-mobile-qa`
-- `security-review`
-- `multi-agent-orchestration`
+- evidence-first-research
+- repo-reconnaissance
+- plan-before-build
+- implementation-and-tests
+- code-review
+- responsive-mobile-qa
+- security-review
+- multi-agent-orchestration
 
 ### 2. Install for your agent
 
-See [`docs/SETUP-WINDOWS.md`](docs/SETUP-WINDOWS.md). The canonical source is `skills/`. Copy or link selected skill folders into the agent's supported skills directory. Do not assume one plugin or MCP config works in every host.
+See docs/SETUP-WINDOWS.md. The canonical source is skills/. Copy or link selected skill folders into the agent's supported skills directory. Do not assume one plugin or MCP config works in every host.
 
 ### 3. Configure integrations separately
 
-- Playwright: see [`docs/MOBILE-QA.md`](docs/MOBILE-QA.md) and [`mcp/`](mcp/).
-- GitHub: see [`docs/MCP-CATALOG.md`](docs/MCP-CATALOG.md).
-- Claude plugins: see [`docs/PLUGIN-CATALOG.md`](docs/PLUGIN-CATALOG.md).
+- Playwright: see docs/MOBILE-QA.md and mcp/.
+- GitHub: see docs/MCP-CATALOG.md.
+- Claude plugins: see docs/PLUGIN-CATALOG.md.
+- Broader skill, MCP, plugin, and service discovery: see docs/ECOSYSTEM-CATALOG.md.
+- Third-party copying, attribution, and licensing: see docs/UPSTREAM-ADOPTION.md.
+- Hardware-aware installation choices: see docs/RESOURCE-PROFILES.md.
 
 No credentials are included. No integration is automatically installed by this repository.
 
 ## Repository status
 
-This is the **initial foundation release**. Skills and role prompts are original first-party material. External integrations are documented recommendations, not claims of successful installation or end-to-end testing.
+This is the **initial foundation release plus an ecosystem research catalog**. Skills and role prompts are original first-party material. External integrations are documented recommendations, not claims of successful installation or end-to-end testing.
 
 See:
-- [`SOURCES.md`](SOURCES.md) for upstream attribution and license checks.
-- [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) for redistribution status.
-- [`SECURITY.md`](SECURITY.md) for security reporting and operating boundaries.
-- [`docs/COMPATIBILITY.md`](docs/COMPATIBILITY.md) for host support distinctions.
+- SOURCES.md for upstream attribution and license checks.
+- THIRD_PARTY_NOTICES.md for redistribution status.
+- SECURITY.md for security reporting and operating boundaries.
+- docs/COMPATIBILITY.md for host support distinctions.
+- docs/ECOSYSTEM-CATALOG.md for the current discovery shortlist.
+- docs/UPSTREAM-ADOPTION.md for the file-level adoption process.
 
 ## License
 
-Original content in this repository is released under the MIT License. Third-party projects retain their own names, copyrights, licenses, and terms. See [`SOURCES.md`](SOURCES.md) and [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
+Original content in this repository is released under the MIT License. Third-party projects retain their own names, copyrights, licenses, and terms. See SOURCES.md and THIRD_PARTY_NOTICES.md.
 
 ## Important limitations
 
