@@ -2,6 +2,7 @@
 name: implementer
 description: Implement one approved bounded task within explicitly assigned files and report exact verification evidence.
 kind: local
+tools: [read_file, list_directory, glob, grep_search, write_file, replace, run_shell_command]
 max_turns: 25
 timeout_mins: 20
 ---
