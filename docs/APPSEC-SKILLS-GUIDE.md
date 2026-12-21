@@ -16,6 +16,7 @@ This guide maps the toolkit's defensive application-security skills to common en
 | Authorized, bounded, non-destructive assessment | `red-team-assessment` |
 | Defensive monitoring, triage, response, recovery | `blue-team-detection-response` |
 | Vulnerability scans across manifests, lockfiles, SBOMs, containers | `dependency-vulnerability-scanning` |
+| Secrets lifecycle, storage, rotation, redaction, scanning, client exposure | `secrets-management` |
 | CI permissions, action pinning, secrets, build provenance | `secure-ci-cd-supply-chain` |
 | LLM/RAG/agent trust boundaries and tool security | `llm-application-security` |
 | Retrieved content and tool-output instruction boundaries | `prompt-injection-defense` |
@@ -27,7 +28,7 @@ This guide maps the toolkit's defensive application-security skills to common en
 1. Start with `threat-modeling` to map assets, users, data flows, and trust boundaries.
 2. Use `authentication-session-security` and `authorization-access-control` for identity and permission controls.
 3. Apply input validation, XSS, SQL injection, and API security skills at application boundaries.
-4. Review browser and deployment configuration with `http-security-headers` and `secure-ci-cd-supply-chain`.
+4. Review browser, secret-handling, and deployment configuration with `http-security-headers`, `secrets-management`, and `secure-ci-cd-supply-chain`.
 5. Scan declared dependencies with `dependency-vulnerability-scanning`.
 6. For AI-enabled products, add `llm-application-security` and `prompt-injection-defense`.
 7. Use `red-team-assessment` only with explicit authorization and written scope; use `blue-team-detection-response` to prepare monitoring and response.

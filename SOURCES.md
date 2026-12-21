@@ -130,3 +130,11 @@ These references informed original, concise procedures. No OWASP or NIST text is
 | [Gemini CLI subagents](https://geminicli.com/docs/core/subagents/) | Official subagent definitions, isolation, and preview limitations | Linked only |
 
 The first-party Keefe Orchestrator packages are original implementations informed by these public references. No upstream code, agent definitions, or prompt packs were copied.
+
+## Secrets management references (2026-12-21)
+
+| Source | Use | Redistribution |
+|---|---|---|
+| [OWASP Secrets Management Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html) | Secrets lifecycle, centralized storage, runtime safeguards, and CI/CD/IaC handling | Linked only; no text copied |
+| [NIST SP 800-57 Part 1 Rev. 5](https://csrc.nist.gov/pubs/sp/800/57/pt1/r5/final) | Cryptographic key lifecycle, crypto-periods, and management practices | Linked only; no text copied |
+| [NIST SSDF](https://csrc.nist.gov/Projects/ssdf) | Secure software development framework context | Linked only; no text copied |

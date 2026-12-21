@@ -33,7 +33,7 @@ This repository provides a structured alternative:
 
 | Layer | Contents | Purpose |
 |---|---|---|
-| **Skills** | 62 first-party Agent Skills | Reusable procedures for product, UX, engineering, security, AI, and operations |
+| **Skills** | 63 first-party Agent Skills | Reusable procedures for product, UX, engineering, security, AI, and operations |
 | **Agents** | 15 specialist role prompts, including a lead orchestrator | Bounded planner, researcher, architect, implementer, UX, backend, integration, QA, and reviewer roles |
 | **Workflows** | 16 ordered playbooks | Repeatable paths from user request to verified delivery |
 | **Prompt library** | Copy-ready prompt templates | Consistent briefs, audits, reviews, and integration decisions |

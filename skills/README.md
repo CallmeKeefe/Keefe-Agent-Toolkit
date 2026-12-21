@@ -1,6 +1,6 @@
 # Skills Index
 
-All **62 skills** in this directory are first-party procedures authored for this toolkit. They are concise playbooks, not executable tools and not guarantees of correctness.
+All **63 skills** in this directory are first-party procedures authored for this toolkit. They are concise playbooks, not executable tools and not guarantees of correctness.
 
 | Skill | Use it when |
 |---|---|
@@ -55,6 +55,7 @@ All **62 skills** in this directory are first-party procedures authored for this
 | research-and-source-verification | Verifying current technical claims with primary sources and freshness checks |
 | responsive-mobile-qa | Auditing responsive layouts and mobile/browser interactions |
 | search-strategy | Planning efficient web, documentation, code, and repository searches |
+| secrets-management | Auditing application secrets lifecycles, storage, rotation, redaction, scanning, and client-exposure boundaries |
 | secure-ci-cd-supply-chain | Auditing CI permissions, action pinning, secrets, artifact integrity, and deployment gates |
 | security-review | Reviewing application code, dependencies, credentials, permissions, and deployment security |
 | skill-evaluation | Measuring whether a skill improves quality, reliability, safety, and efficiency |
