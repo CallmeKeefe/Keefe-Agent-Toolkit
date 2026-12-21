@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased — secrets management skill
+
+- Added the first-party `secrets-management` defensive skill (62 → 63 skills), covering secret metadata inventories, centralized storage, least privilege, runtime injection, client-bundle isolation, log redaction, rotation/revocation lifecycles, and secret-scanning limitations.
+- Added `skills/secrets-management/skill-card.md` and proposed evaluation cases in `evals/secrets-management-skill-evaluation.json` (baseline/treatment evaluation remains pending).
+- Updated `skills/README.md`, `README.md`, `docs/APPSEC-SKILLS-GUIDE.md`, and `SOURCES.md` with primary OWASP/NIST references (checked 2026-12-21; linked only).
+
 ## Unreleased — multi-agent orchestration packages
 
 - Strengthened the existing multi-agent-orchestration skill with dependency-aware task graphs, task contracts, explicit ownership, worktree isolation, independent review, and approval gates.
