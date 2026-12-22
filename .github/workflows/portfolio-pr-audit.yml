@@ -64,7 +64,7 @@ jobs:
             const current = freshPr.data;
             const reasons = [];
             if (current.draft) reasons.push('PR is still a draft.');
-            if (current.mergeable === false) reasons.push('GitHub reports merge conflicts.');
+            if (current.mergeable !== true) reasons.push('GitHub mergeability is not confirmed or conflicts are present.');
             if (!hasChecks) reasons.push('No CI/check evidence is available for this head commit.');
             if (failing.length) reasons.push(String(failing.length) + ' check(s) failed or require action.');
             if (pending.length) reasons.push(String(pending.length) + ' check(s) are still pending.');
@@ -80,7 +80,8 @@ jobs:
               { name: 'audit:needs-tests', color: 'd93f0b', description: 'Source changes lack test files in this PR' },
               { name: 'audit:high-risk', color: '5319e7', description: 'PR touches security-sensitive or deployment-critical paths' }
             ];
-            for (const label of labelSpecs) {
+            try {
+              for (const label of labelSpecs) {
               try {
                 await github.rest.issues.createLabel({ owner, repo, ...label });
               } catch (error) {
@@ -129,6 +130,9 @@ jobs:
             } else {
               await github.rest.issues.createComment({ owner, repo, issue_number: pull_number, body });
             }
+            } catch (error) {
+              core.warning('Repository write permissions are unavailable; audit findings were computed but labels/comments could not be updated: ' + error.message);
+            }
             await core.summary
               .addHeading('Portfolio PR audit')
               .addTable([
@@ -138,6 +142,6 @@ jobs:
               .addList(reasons.length ? reasons : ['No automated blockers detected.'])
               .write();
             core.setOutput('recommendation', hold ? 'hold' : 'review');
-            if (core.getInput('strict_mode') === 'true' && hold) {
+            if (process.env.STRICT_MODE === 'true' && hold) {
               core.setFailed('Strict mode: the PR audit recommends HOLD.');
             }
