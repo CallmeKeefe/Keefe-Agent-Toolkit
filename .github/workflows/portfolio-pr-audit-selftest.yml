@@ -1,0 +1,16 @@
+name: Portfolio PR Audit Self-Test
+
+on:
+  pull_request:
+    types: [opened, reopened, synchronize, ready_for_review]
+
+permissions:
+  contents: read
+  pull-requests: write
+  issues: write
+
+jobs:
+  audit:
+    uses: ./.github/workflows/portfolio-pr-audit.yml
+    with:
+      strict_mode: false
