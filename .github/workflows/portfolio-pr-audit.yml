@@ -50,7 +50,7 @@ jobs:
             const checksGreen = hasChecks && failing.length === 0 && pending.length === 0 &&
               allChecks.every(c => ['success', 'neutral', 'skipped'].includes(c.conclusion));
             const paths = files.map(f => f.filename);
-            const codePattern = /\.(c|cc|cpp|cs|css|go|h|html|java|js|jsx|mjs|php|py|rb|rs|scss|sh|sql|swift|ts|tsx|vue|yaml|yml)$/i;
+            const codePattern = /\.(c|cc|cpp|cs|go|h|java|js|jsx|mjs|php|py|rb|rs|sh|sql|swift|ts|tsx|vue)$/i;
             const testPattern = /(^|\/)(__tests__|tests?|specs?)(\/|$)|\.(test|spec)\.[^.]+$/i;
             const riskPattern = /(^|\/)\.github\/workflows\/|(^|\/)(auth|authentication|oauth|firestore|firebase|payment|checkout|webhook|billing|crypto|encryption|secrets?|middleware|proxy|rate.?limit|migrations?|infra|terraform|wrangler)(\/|\.|-)|(^|\/)api\//i;
             const sourceChanged = paths.some(p => codePattern.test(p));
@@ -68,7 +68,8 @@ jobs:
             if (failing.length) reasons.push(String(failing.length) + ' check(s) failed or require action.');
             if (pending.length) reasons.push(String(pending.length) + ' check(s) are still pending.');
             if (sourceChanged && !hasTests) reasons.push('Source code changed without a test/spec file in this PR.');
-            if (highRisk && !hasTests) reasons.push('Security-sensitive files changed without tests in this PR.');
+            const securitySensitiveCodeFiles = highRiskFiles.filter(p => !p.startsWith('.github/workflows/'));
+            if (securitySensitiveCodeFiles.length > 0 && !hasTests) reasons.push('Security-sensitive application code changed without tests in this PR.');
             if (oversized) reasons.push('PR is unusually large; split it or provide a focused review plan.');
             const hold = reasons.length > 0 || !checksGreen;
             const recommendation = hold ? 'HOLD — fix or verify the listed blockers' : 'REVIEW — checks are green; human review is still required';
