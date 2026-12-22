@@ -1,0 +1,15 @@
+name: PR Audit
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review, edited]
+
+permissions:
+  contents: read
+  pull-requests: read
+
+jobs:
+  audit:
+    uses: ./.github/workflows/reusable-pr-audit.yml
+    with:
+      toolkit_ref: ${{ github.event.pull_request.head.sha }}
