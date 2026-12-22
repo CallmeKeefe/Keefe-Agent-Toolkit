@@ -31,6 +31,7 @@ on:
 
 permissions:
   contents: read
+  checks: read
   pull-requests: write
   issues: write
 
