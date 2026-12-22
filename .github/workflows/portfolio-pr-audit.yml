@@ -1,0 +1,148 @@
+name: Portfolio PR Audit
+
+on:
+  workflow_call:
+    inputs:
+      strict_mode:
+        description: "Fail the check when the advisory audit recommends HOLD."
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+  pull-requests: write
+  issues: write
+
+jobs:
+  audit:
+    name: PR risk and merge-readiness audit
+    if: github.event_name == 'pull_request' && github.event.pull_request != null
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Analyze PR metadata, changed files, and checks
+        uses: actions/github-script@v7
+        env:
+          STRICT_MODE: ${{ inputs.strict_mode }}
+        with:
+          script: |
+            const { owner, repo } = context.repo;
+            const pr = context.payload.pull_request;
+            if (!pr) {
+              core.setFailed('This reusable workflow must be called from a pull_request event.');
+              return;
+            }
+            const pull_number = pr.number;
+            const [files, checkRuns, combined, freshPr] = await Promise.all([
+              github.paginate(github.rest.pulls.listFiles, { owner, repo, pull_number, per_page: 100 }),
+              github.rest.checks.listForRef({ owner, repo, ref: pr.head.sha, per_page: 100 }),
+              github.rest.repos.getCombinedStatusForRef({ owner, repo, ref: pr.head.sha }),
+              github.rest.pulls.get({ owner, repo, pull_number })
+            ]);
+            const checkList = checkRuns.data.check_runs || [];
+            const statuses = combined.data.statuses || [];
+            const allChecks = [
+              ...checkList.map(c => ({ name: c.name, status: c.status, conclusion: c.conclusion })),
+              ...statuses.map(s => ({ name: s.context, status: 'completed', conclusion: s.state }))
+            ];
+            const hasChecks = allChecks.length > 0;
+            const failing = allChecks.filter(c => ['failure', 'error', 'timed_out', 'action_required'].includes(c.conclusion));
+            const pending = allChecks.filter(c => c.status !== 'completed' || c.conclusion === 'pending' || c.conclusion == null);
+            const checksGreen = hasChecks && failing.length === 0 && pending.length === 0 &&
+              allChecks.every(c => ['success', 'neutral', 'skipped'].includes(c.conclusion));
+            const paths = files.map(f => f.filename);
+            const codePattern = /\.(c|cc|cpp|cs|css|go|h|html|java|js|jsx|mjs|php|py|rb|rs|scss|sh|sql|swift|ts|tsx|vue|yaml|yml)$/i;
+            const testPattern = /(^|\/)(__tests__|tests?|specs?)(\/|$)|\.(test|spec)\.[^.]+$/i;
+            const riskPattern = /(^|\/)\.github\/workflows\/|(^|\/)(auth|authentication|oauth|firestore|firebase|payment|checkout|webhook|billing|crypto|encryption|secrets?|middleware|proxy|rate.?limit|migrations?|infra|terraform|wrangler)(\/|\.|-)|(^|\/)api\//i;
+            const sourceChanged = paths.some(p => codePattern.test(p));
+            const hasTests = paths.some(p => testPattern.test(p));
+            const highRiskFiles = paths.filter(p => riskPattern.test(p));
+            const highRisk = highRiskFiles.length > 0;
+            const additions = files.reduce((n, f) => n + (f.additions || 0), 0);
+            const deletions = files.reduce((n, f) => n + (f.deletions || 0), 0);
+            const oversized = files.length > 40 || additions + deletions > 1500;
+            const current = freshPr.data;
+            const reasons = [];
+            if (current.draft) reasons.push('PR is still a draft.');
+            if (current.mergeable !== true) reasons.push('GitHub mergeability is not confirmed or conflicts are present.');
+            if (!hasChecks) reasons.push('No CI/check evidence is available for this head commit.');
+            if (failing.length) reasons.push(String(failing.length) + ' check(s) failed or require action.');
+            if (pending.length) reasons.push(String(pending.length) + ' check(s) are still pending.');
+            if (sourceChanged && !hasTests) reasons.push('Source code changed without a test/spec file in this PR.');
+            if (highRisk && !hasTests) reasons.push('Security-sensitive files changed without tests in this PR.');
+            if (oversized) reasons.push('PR is unusually large; split it or provide a focused review plan.');
+            const hold = reasons.length > 0 || !checksGreen;
+            const recommendation = hold ? 'HOLD — fix or verify the listed blockers' : 'REVIEW — checks are green; human review is still required';
+            const labelSpecs = [
+              { name: 'audit:hold', color: 'b60205', description: 'Automated audit found a merge blocker or missing evidence' },
+              { name: 'audit:review', color: 'fbca04', description: 'Automated audit recommends additional human review' },
+              { name: 'audit:merge-candidate', color: '0e8a16', description: 'Automated checks are green; human review is still required' },
+              { name: 'audit:needs-tests', color: 'd93f0b', description: 'Source changes lack test files in this PR' },
+              { name: 'audit:high-risk', color: '5319e7', description: 'PR touches security-sensitive or deployment-critical paths' }
+            ];
+            try {
+              for (const label of labelSpecs) {
+              try {
+                await github.rest.issues.createLabel({ owner, repo, ...label });
+              } catch (error) {
+                if (error.status !== 422) throw error;
+              }
+            }
+            const { data: existingLabels } = await github.rest.issues.listLabelsOnIssue({ owner, repo, issue_number: pull_number, per_page: 100 });
+            for (const label of existingLabels.filter(l => l.name.startsWith('audit:'))) {
+              await github.rest.issues.removeLabel({ owner, repo, issue_number: pull_number, name: label.name }).catch(() => {});
+            }
+            const newLabels = [];
+            if (hold) newLabels.push('audit:hold', 'audit:review');
+            else newLabels.push('audit:merge-candidate', 'audit:review');
+            if (sourceChanged && !hasTests) newLabels.push('audit:needs-tests');
+            if (highRisk) newLabels.push('audit:high-risk');
+            await github.rest.issues.addLabels({ owner, repo, issue_number: pull_number, labels: newLabels });
+            const checkLines = allChecks.length
+              ? allChecks.map(c => '- ' + c.name + ': **' + (c.conclusion || c.status) + '**').join('\n')
+              : '- No checks reported for this commit.';
+            const reasonLines = reasons.length ? reasons.map(r => '- ' + r).join('\n') : '- No automated blockers detected.';
+            const riskLines = highRiskFiles.length ? highRiskFiles.map(p => '- ' + p).join('\n') : '- No high-risk paths detected.';
+            const body = [
+              '<!-- portfolio-pr-audit -->',
+              '## Portfolio PR audit (automated, advisory)',
+              '',
+              '**Recommendation:** ' + recommendation,
+              '**Audited head:** ' + pr.head.sha,
+              '**Change size:** ' + files.length + ' files · +' + additions + ' / −' + deletions,
+              '**Tests included:** ' + (hasTests ? 'yes' : 'no'),
+              '',
+              '### Checks',
+              checkLines,
+              '',
+              '### Risk-sensitive paths',
+              riskLines,
+              '',
+              '### Findings',
+              reasonLines,
+              '',
+              '> This bot does not approve or merge PRs. A human must review the diff, test behavior, security impact, and deployment evidence before merging.'
+            ].join('\n');
+            const { data: comments } = await github.rest.issues.listComments({ owner, repo, issue_number: pull_number, per_page: 100 });
+            const prior = comments.find(c => c.user?.type === 'Bot' && c.body?.includes('<!-- portfolio-pr-audit -->'));
+            if (prior) {
+              await github.rest.issues.updateComment({ owner, repo, comment_id: prior.id, body });
+            } else {
+              await github.rest.issues.createComment({ owner, repo, issue_number: pull_number, body });
+            }
+            } catch (error) {
+              core.warning('Repository write permissions are unavailable; audit findings were computed but labels/comments could not be updated: ' + error.message);
+            }
+            await core.summary
+              .addHeading('Portfolio PR audit')
+              .addTable([
+                [{ data: 'Recommendation', header: true }, { data: 'Files', header: true }, { data: 'Checks', header: true }, { data: 'Risk', header: true }],
+                [recommendation, String(files.length), checksGreen ? 'Green' : 'Not verified', highRisk ? 'High' : 'Standard']
+              ])
+              .addList(reasons.length ? reasons : ['No automated blockers detected.'])
+              .write();
+            core.setOutput('recommendation', hold ? 'hold' : 'review');
+            if (process.env.STRICT_MODE === 'true' && hold) {
+              core.setFailed('Strict mode: the PR audit recommends HOLD.');
+            }
