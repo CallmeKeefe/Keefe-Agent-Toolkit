@@ -1,0 +1,39 @@
+name: Reusable PR Audit
+
+on:
+  workflow_call:
+    inputs:
+      toolkit_ref:
+        description: "Toolkit ref containing the audit engine. External repositories should use main."
+        required: false
+        type: string
+        default: main
+
+permissions:
+  contents: read
+  pull-requests: read
+
+jobs:
+  audit:
+    name: Static PR risk triage
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pull-requests: read
+    steps:
+      - name: Check out the audit engine
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          repository: CallmeKeefe/Keefe-Agent-Toolkit
+          ref: ${{ inputs.toolkit_ref }}
+          path: toolkit
+          persist-credentials: false
+
+      - name: Test the audit engine
+        run: node --test toolkit/tests/pr-audit.test.mjs
+
+      - name: Audit pull request changes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node toolkit/scripts/pr-audit.mjs
