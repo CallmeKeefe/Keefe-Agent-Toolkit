@@ -35,17 +35,14 @@ jobs:
               return;
             }
             const pull_number = pr.number;
-            const [files, checkRuns, combined, freshPr] = await Promise.all([
+            const [files, checkRuns, freshPr] = await Promise.all([
               github.paginate(github.rest.pulls.listFiles, { owner, repo, pull_number, per_page: 100 }),
               github.rest.checks.listForRef({ owner, repo, ref: pr.head.sha, per_page: 100 }),
-              github.rest.repos.getCombinedStatusForRef({ owner, repo, ref: pr.head.sha }),
               github.rest.pulls.get({ owner, repo, pull_number })
             ]);
             const checkList = checkRuns.data.check_runs || [];
-            const statuses = combined.data.statuses || [];
             const allChecks = [
               ...checkList.map(c => ({ name: c.name, status: c.status, conclusion: c.conclusion })),
-              ...statuses.map(s => ({ name: s.context, status: 'completed', conclusion: s.state }))
             ];
             const hasChecks = allChecks.length > 0;
             const failing = allChecks.filter(c => ['failure', 'error', 'timed_out', 'action_required'].includes(c.conclusion));
