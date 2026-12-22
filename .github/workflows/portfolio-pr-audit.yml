@@ -56,6 +56,7 @@ jobs:
             const sourceChanged = paths.some(p => codePattern.test(p));
             const hasTests = paths.some(p => testPattern.test(p));
             const highRiskFiles = paths.filter(p => riskPattern.test(p));
+            const securitySensitiveFiles = highRiskFiles.filter(p => !p.startsWith('.github/workflows/'));
             const highRisk = highRiskFiles.length > 0;
             const additions = files.reduce((n, f) => n + (f.additions || 0), 0);
             const deletions = files.reduce((n, f) => n + (f.deletions || 0), 0);
