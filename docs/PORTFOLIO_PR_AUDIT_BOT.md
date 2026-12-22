@@ -6,7 +6,7 @@ A reusable, conservative GitHub Actions workflow for consistent PR triage across
 
 - Reads PR metadata, changed paths, line counts, commit checks, and combined commit status.
 - Flags security-sensitive changes such as authentication, Firebase/Firestore rules, payment/webhook handling, encryption, API routes, rate limits, infrastructure, deployment workflows, and migrations.
-- Detects source changes without test/spec files, failed or pending checks, draft PRs, merge conflicts, and unusually large changes.
+- Detects application source changes without test/spec files, security-sensitive application/configuration changes without tests, failed or pending checks, draft PRs, merge conflicts, and unusually large changes. Workflow-only PRs are evaluated using their CI/check evidence rather than being mislabeled as application source changes.
 - Applies \`audit:*\` labels and maintains one bot comment per PR with the audited head SHA and a clear HOLD/REVIEW recommendation.
 - Uses only the repository-scoped \`GITHUB_TOKEN\`; it does not read secrets or execute code from the PR.
 
