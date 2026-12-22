@@ -23,8 +23,9 @@ jobs:
     steps:
       - name: Analyze PR metadata, changed files, and checks
         uses: actions/github-script@v7
+        env:
+          STRICT_MODE: ${{ inputs.strict_mode }}
         with:
-          strict_mode: \${{ inputs.strict_mode }}
           script: |
             const { owner, repo } = context.repo;
             const pr = context.payload.pull_request;
