@@ -20,7 +20,7 @@ jobs:
     name: PR risk and merge-readiness audit
     if: github.event_name == 'pull_request' && github.event.pull_request != null
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
     steps:
       - name: Analyze PR metadata, changed files, and checks
         uses: actions/github-script@v7
@@ -35,20 +35,48 @@ jobs:
               return;
             }
             const pull_number = pr.number;
-            const [files, checkRuns, freshPr] = await Promise.all([
+            const [files, freshPr] = await Promise.all([
               github.paginate(github.rest.pulls.listFiles, { owner, repo, pull_number, per_page: 100 }),
-              github.rest.checks.listForRef({ owner, repo, ref: pr.head.sha, per_page: 100 }),
               github.rest.pulls.get({ owner, repo, pull_number })
             ]);
-            const checkList = checkRuns.data.check_runs || [];
-            const allChecks = [
-              ...checkList.map(c => ({ name: c.name, status: c.status, conclusion: c.conclusion })),
-            ];
-            const hasChecks = allChecks.length > 0;
-            const failing = allChecks.filter(c => ['failure', 'error', 'timed_out', 'action_required'].includes(c.conclusion));
-            const pending = allChecks.filter(c => c.status !== 'completed' || c.conclusion === 'pending' || c.conclusion == null);
-            const checksGreen = hasChecks && failing.length === 0 && pending.length === 0 &&
-              allChecks.every(c => ['success', 'neutral', 'skipped'].includes(c.conclusion));
+
+            // Wait for other PR checks to finish. Exclude this job's own check run
+            // so the audit cannot hold itself pending forever.
+            const auditCheckName = 'PR risk and merge-readiness audit';
+            const pollStartedAt = Date.now();
+            const pollTimeoutMs = 7 * 60 * 1000;
+            let allChecks = [];
+            let failing = [];
+            let pending = [];
+            let hasChecks = false;
+            let checksGreen = false;
+
+            do {
+              const { data: checkData } = await github.rest.checks.listForRef({
+                owner,
+                repo,
+                ref: pr.head.sha,
+                per_page: 100
+              });
+              const latestByName = new Map();
+              for (const check of (checkData.check_runs || [])) {
+                if (check.name.includes(auditCheckName)) continue;
+                const previous = latestByName.get(check.name);
+                const checkTime = Date.parse(check.started_at || check.completed_at || 0);
+                const previousTime = previous ? Date.parse(previous.started_at || previous.completed_at || 0) : -1;
+                if (!previous || checkTime >= previousTime) latestByName.set(check.name, check);
+              }
+              allChecks = [...latestByName.values()].map(c => ({ name: c.name, status: c.status, conclusion: c.conclusion }));
+              hasChecks = allChecks.length > 0;
+              failing = allChecks.filter(c => ['failure', 'error', 'timed_out', 'action_required'].includes(c.conclusion));
+              pending = allChecks.filter(c => c.status !== 'completed' || c.conclusion === 'pending' || c.conclusion == null);
+              checksGreen = hasChecks && failing.length === 0 && pending.length === 0 &&
+                allChecks.every(c => ['success', 'neutral', 'skipped'].includes(c.conclusion));
+
+              if (failing.length > 0 || pending.length === 0 || Date.now() - pollStartedAt >= pollTimeoutMs) break;
+              await new Promise(resolve => setTimeout(resolve, 15000));
+            } while (Date.now() - pollStartedAt < pollTimeoutMs);
+
             const paths = files.map(f => f.filename);
             const codePattern = /\.(c|cc|cpp|cs|go|h|java|js|jsx|mjs|php|py|rb|rs|sh|sql|swift|ts|tsx|vue)$/i;
             const testPattern = /(^|\/)(__tests__|tests?|specs?)(\/|$)|\.(test|spec)\.[^.]+$/i;
@@ -56,7 +84,6 @@ jobs:
             const sourceChanged = paths.some(p => codePattern.test(p));
             const hasTests = paths.some(p => testPattern.test(p));
             const highRiskFiles = paths.filter(p => riskPattern.test(p));
-            const securitySensitiveFiles = highRiskFiles.filter(p => !p.startsWith('.github/workflows/'));
             const highRisk = highRiskFiles.length > 0;
             const additions = files.reduce((n, f) => n + (f.additions || 0), 0);
             const deletions = files.reduce((n, f) => n + (f.deletions || 0), 0);
