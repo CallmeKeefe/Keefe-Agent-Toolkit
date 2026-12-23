@@ -94,3 +94,16 @@ No plugin is automatically installed by this toolkit.
 The current Claude Code documentation distinguishes persistent project context, skills, subagents, hooks, MCP connections, and plugins. Plugins package host-native components; MCP provides external tools/data; skills provide instructions and workflows. These are complementary layers, not interchangeable formats. See the [official extension overview](https://code.claude.com/docs/en/features-overview) and [plugin creation guide](https://code.claude.com/docs/en/plugins/create) for current manifests and lifecycle details.
 
 This toolkit keeps portable skills, role prompts, workflows, and prompt templates separate from host-native packages. Experimental Claude Code and Gemini CLI orchestrator packages are now included, but neither has completed an end-to-end install/update/uninstall smoke test on a target host. Codex is not yet packaged. A native package must pass the target host's manifest validation, lifecycle tests, and permissions review before it is labeled supported.
+
+
+## Browser and design verification stack
+
+For coding-agent workflows, compare the following rather than installing overlapping tools indiscriminately:
+
+- **Playwright CLI + skills:** https://playwright.dev/docs/getting-started-cli — official docs describe it as a token-efficient browser automation interface for coding agents. Install the CLI, then use its skill installer only after reviewing the current help and target scope.
+- **Playwright MCP:** https://playwright.dev/docs/getting-started-mcp — useful for stateful exploratory browser loops; optional network/storage/devtools/testing capabilities should be enabled only when needed.
+- **Chrome DevTools MCP/plugin:** https://github.com/ChromeDevTools/chrome-devtools-mcp — useful for computed CSS, console, network, screenshots, and performance traces. It can expose the connected browser's page data; use an isolated profile.
+- **Figma:** use the existing Figma connector/plugin only when the user has a real file or design system to inspect. Read the mandatory Figma-use skill before any Figma file operation.
+- **Vercel MCP:** https://vercel.com/docs/agent-resources/vercel-mcp — hosted deployment and runtime inspection; it does not provide local filesystem or localhost access.
+
+Recommended default for coding agents: Playwright CLI for routine repeatable browser tasks, Chrome DevTools MCP for deeper browser diagnostics, and Vercel MCP for authorized hosted deployment inspection. Do not configure two browser-control servers against the same persistent profile concurrently.

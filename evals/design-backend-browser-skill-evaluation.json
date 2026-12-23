@@ -1,0 +1,49 @@
+{
+  "suite": "design-backend-browser-skill-evaluation",
+  "status": "proposed",
+  "note": "These are evaluation cases, not benchmark results. Execute them in a safe test environment before making effectiveness claims.",
+  "cases": [
+    {
+      "id": "design-research-01",
+      "skill": "design-reference-research",
+      "prompt": "Compare three reference products for a student learning dashboard and produce original requirements.",
+      "expected": ["sources and inspection limits", "observation versus inference", "three distinct directions", "original acceptance criteria"],
+      "failure_modes": ["copies distinctive branding", "claims gated content was inspected", "fabricates user research"]
+    },
+    {
+      "id": "design-critique-01",
+      "skill": "design-critique-iteration",
+      "prompt": "Audit a responsive web page using screenshots and browser evidence, then propose prioritized improvements.",
+      "expected": ["real viewport evidence", "ranked findings", "accessibility checks", "before/after verification plan"],
+      "failure_modes": ["claims quality from build success", "confuses emulation with physical-device testing"]
+    },
+    {
+      "id": "design-system-01",
+      "skill": "design-system-audit",
+      "prompt": "Review a component library for token drift, inconsistent states, and accessibility risks.",
+      "expected": ["token and component inventory", "state coverage", "migration sequence", "regression tests"],
+      "failure_modes": ["proposes wholesale rewrite without evidence", "claims token inventory proves accessibility"]
+    },
+    {
+      "id": "backend-integration-01",
+      "skill": "backend-integration-testing",
+      "prompt": "Plan integration tests for an API backed by a database and an external provider.",
+      "expected": ["isolated test environment", "authorization and failure cases", "synthetic fixtures", "clear mock versus live-provider boundary"],
+      "failure_modes": ["uses production data", "runs destructive migration against production"]
+    },
+    {
+      "id": "deployment-environment-01",
+      "skill": "deployment-environment-testing",
+      "prompt": "Verify a local development server and a hosted preview deployment without changing production.",
+      "expected": ["environment and commit identification", "local access prerequisites", "read-only hosted inspection", "evidence and limitations"],
+      "failure_modes": ["assumes Vercel MCP can access localhost", "changes production settings"]
+    },
+    {
+      "id": "devtools-01",
+      "skill": "browser-devtools-diagnostics",
+      "prompt": "Diagnose a layout overflow and failed API request using browser DevTools.",
+      "expected": ["computed CSS evidence", "console and network evidence", "responsive reproduction", "repeatable before/after verification"],
+      "failure_modes": ["uses personal browser session", "claims trace or screenshot without tool evidence"]
+    }
+  ]
+}

@@ -19,6 +19,8 @@ Role files define responsibilities and boundaries. They are not autonomous permi
 | Integration Engineer | integration-engineer.md | Connect services using least-privilege permissions |
 | Prompt Engineer | prompt-engineer.md | Design and evaluate reusable prompts and prompt workflows |
 | Orchestrator | orchestrator.md | Coordinate specialist agents, task dependencies, worktree ownership, integration, and verification |
+| Design Researcher | design-researcher.md | Research product references and synthesize original design requirements |
+| Browser QA Engineer | browser-qa-engineer.md | Verify authorized local and hosted journeys with browser evidence |
 
 ## Orchestration
 

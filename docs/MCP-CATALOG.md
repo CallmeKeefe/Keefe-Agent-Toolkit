@@ -27,6 +27,7 @@ The registry is a discovery mechanism, not a security certification. Verify the 
 | [Docker MCP Toolkit](https://docs.docker.com/ai/mcp-catalog-and-toolkit/) | Discover and manage MCP servers | Containerization does not remove the need for source review |
 | [BrowserStack MCP](https://www.browserstack.com/docs/browserstack-mcp-server) | Remote browser/device testing | Check account plan, cost, and data-handling terms |
 | [Supabase MCP](https://github.com/supabase/mcp) | Supabase project, database, logs, and development tools | Scope to one project; prefer read-only mode and restrict feature groups; review all writes |
+| [Vercel MCP](https://vercel.com/docs/agent-resources/vercel-mcp) | Projects, deployments, preview URLs, runtime logs, and errors | Requires OAuth and team access; hosted deployment access does not grant localhost access |
 | [Firebase MCP](https://firebase.google.com/docs/ai-assistance/mcp-server) | Firebase project, Authentication, Firestore, SQL Connect, and rules context | Local stdio server with potentially broad project access; test in a non-production project |
 
 This is a shortlist, not a complete inventory. Use the official registry for current candidates and add a server to this file only after evaluating its concrete use case.
@@ -121,3 +122,16 @@ Before connecting any server:
 8. Disconnect it when no longer needed.
 
 Never add a random MCP server because an agent recommends it. Verify its source and permissions first.
+
+
+## Example: Vercel MCP
+
+Official docs: https://vercel.com/docs/agent-resources/vercel-mcp
+
+Vercel's official remote MCP supports project/deployment discovery, deployment inspection, URL fetching, runtime logs, and runtime errors. It requires a separate OAuth authorization and access to the relevant Vercel team. MCP and CLI authentication are separate. Begin with read-only inspection; deployment, domain, environment-variable, and production writes require explicit approval.
+
+Example global setup command from Vercel documentation (verify current options before running):
+
+    npx -y add-mcp https://mcp.vercel.com -g
+
+A Vercel connection is not a tunnel to the developer's local machine. For localhost testing, the coding agent needs authorized local terminal access plus a browser tool that can reach the local port.

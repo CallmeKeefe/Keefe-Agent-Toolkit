@@ -33,9 +33,9 @@ This repository provides a structured alternative:
 
 | Layer | Contents | Purpose |
 |---|---|---|
-| **Skills** | 63 first-party Agent Skills | Reusable procedures for product, UX, engineering, security, AI, and operations |
-| **Agents** | 15 specialist role prompts, including a lead orchestrator | Bounded planner, researcher, architect, implementer, UX, backend, integration, QA, and reviewer roles |
-| **Workflows** | 16 ordered playbooks | Repeatable paths from user request to verified delivery |
+| **Skills** | 69 first-party Agent Skills | Reusable procedures for product, UX, engineering, security, AI, and operations |
+| **Agents** | 17 specialist role prompts, including a lead orchestrator | Bounded planner, researcher, architect, implementer, UX, backend, integration, QA, and reviewer roles |
+| **Workflows** | 17 ordered playbooks | Repeatable paths from user request to verified delivery |
 | **Prompt library** | Copy-ready prompt templates | Consistent briefs, audits, reviews, and integration decisions |
 | **MCP catalog** | Curated MCP server references and examples | External tools and data, with permission and provenance guidance |
 | **Connector matrix** | Native connectors, APIs, MCP, and CLI | Select the right integration for the actual task |
@@ -63,14 +63,15 @@ Do not load the entire library into every session. Pick the smallest useful set.
 |---|---|
 | Understand an unclear request | `user-intent-and-requirements`, `product-discovery` |
 | Plan a new feature | `repo-reconnaissance`, `plan-before-build`, `architecture-decision-records` |
-| Improve UI/UX | `ux-research-usability`, `interaction-design`, `design-system-architecture`, `accessibility-audit` |
+| Research and improve UI/UX | `ux-research-usability`, `design-reference-research`, `design-critique-iteration`, `design-system-audit`, `interaction-design`, `design-system-architecture`, `accessibility-audit` |
 | Build frontend | `frontend-architecture`, `frontend-design-review`, `responsive-mobile-qa` |
-| Build backend/API | `backend-architecture`, `api-design-contracts`, `api-security-review` |
+| Build and test backend/API | `backend-architecture`, `backend-integration-testing`, `api-design-contracts`, `api-security-review` |
 | Connect a service | `connector-integration-engineering`, `tool-discovery-and-permissions` |
 | Develop an MCP server | `mcp-server-development`, `agent-harness-testing` |
 | Create or improve prompts | `prompt-engineering`, `prompt-library-curation`, `skill-evaluation` |
 | Review security | `threat-modeling`, `security-review`, `llm-application-security` |
 | Coordinate parallel work | `multi-agent-orchestration`, `orchestrator` role, multi-agent delivery workflow |
+| Test local/hosted apps | `deployment-environment-testing`, `browser-devtools-diagnostics`, `browser-automation-qa`, `test-strategy-design` |
 | Ship safely | `test-strategy-design`, `code-review`, `release-readiness` |
 
 ### 3. Install selectively

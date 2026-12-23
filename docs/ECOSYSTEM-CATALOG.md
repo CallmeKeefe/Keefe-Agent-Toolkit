@@ -1,6 +1,6 @@
 # Agent Ecosystem Catalog
 
-Last researched: 2026-12-20. This is a discovery and evaluation catalog, not an endorsement list and not a claim that every integration has been installed or tested.
+Last researched: 2026-12-23. This is a discovery and evaluation catalog, not an endorsement list and not a claim that every integration has been installed or tested.
 
 ## Status definitions
 
@@ -21,6 +21,7 @@ Last researched: 2026-12-20. This is a discovery and evaluation catalog, not an 
 | [Matt Pocock Skills](https://github.com/mattpocock/skills) | Practical engineering and workflow skills | Portable / host adapters | High-priority file-level evaluation; root MIT LICENSE checked |
 | [obra/superpowers](https://github.com/obra/superpowers) | Brainstorming, specification, planning, TDD, subagent workflows | Upstream plugin / skill methodology | Prefer upstream installation or separately attributed adaptation; root MIT LICENSE checked |
 | [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Design systems, visual direction, UI patterns | Portable skill | High-priority file-level evaluation; root MIT LICENSE checked |
+| [Design Skills for AI Agents](https://github.com/cuellarfr/design-skills) | UX research, critique, accessibility, journey mapping, and design methods | Portable skills collection | Discovery candidate only; review each skill's exact license, dependencies, and provenance before reuse |
 | [awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit) | Discovery of commands, agents, hooks, plugins, MCP | Claude Code ecosystem index | Discovery index only; inspect every referenced project separately |
 
 ### Future specialty areas to evaluate
