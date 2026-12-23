@@ -1,5 +1,17 @@
 # Changelog
 
+## Unreleased — adaptive agent routing and context integrity (2026-12-23)
+
+- Added `adaptive-agent-routing` to select workflows, models, tools, and the smallest effective team before dispatch.
+- Added `context-integrity-watchdog` to detect observable context loss, memory drift, contradictions, and unsupported completion claims, with evidence-based recovery.
+- Expanded `multi-agent-orchestration`, `context-and-memory`, and `model-routing` with adaptive concurrency and continuity checkpoints.
+- Added Task Router and Context Auditor specialist roles, an Adaptive Agent Delivery workflow, and a reusable context checkpoint template.
+- Added a cross-provider guide covering documented Claude Code, Codex, OpenCode, and Gemini CLI delegation and memory mechanisms, with official references.
+- Added proposed evaluation cases. They are not benchmark results; baseline/treatment runs remain pending.
+- Updated README and skill/agent/workflow indexes. No third-party code or skill text was copied.
+- Host runtime compatibility, automatic watchdog enforcement, and measured performance improvements remain unverified.
+
+
 ## Unreleased — design, backend, and browser verification expansion (2026-12-23)
 
 - Added six first-party skills: design reference research, design critique/iteration, design-system audit, backend integration testing, deployment/environment testing, and browser DevTools diagnostics (63 → 69 skills).
