@@ -1,11 +1,11 @@
 # Skills Index
 
-All **69 skills** in this directory are first-party procedures authored for this toolkit. They are concise playbooks, not executable tools and not guarantees of correctness.
+All **71 skills** in this directory are first-party procedures authored for this toolkit. They are concise playbooks, not executable tools and not guarantees of correctness.
 
 | Skill | Use it when |
 |---|---|
 | accessibility-audit | Reviewing keyboard, semantic, screen-reader, contrast, motion, and automated accessibility |
-| agent-harness-testing | Testing agent workflows, tools, approvals, state, and failure recovery |
+| adaptive-agent-routing | Choosing the best workflow, model, tools, and smallest effective agent team |\n| agent-harness-testing | Testing agent workflows, tools, approvals, state, and failure recovery |
 | agent-skill-security-review | Auditing skills and plugins for malicious instructions, unsafe execution, and supply-chain risk |
 | ai-system-evaluation | Evaluating AI behavior, model versions, safety, factuality, and task-specific quality |
 | api-design-contracts | Designing versioned API schemas, errors, compatibility, pagination, and contract tests |
@@ -22,7 +22,7 @@ All **69 skills** in this directory are first-party procedures authored for this
 | browser-devtools-diagnostics | Diagnosing DOM, CSS, console, network, performance, and responsive issues with DevTools |
 | code-review | Independently reviewing code changes for correctness, regressions, security, and maintainability |
 | connector-integration-engineering | Evaluating and integrating services through APIs, native connectors, OAuth, webhooks, and MCP |
-| context-and-memory | Managing long-running agent work, durable project memory, retrieval, and handoffs |
+| context-and-memory | Managing long-running agent work, durable project memory, retrieval, and handoffs |\n| context-integrity-watchdog | Detecting context loss, memory drift, unsupported claims, and recovering from evidence |
 | data-quality-analysis | Assessing freshness, completeness, validity, grain, duplicates, and bias in datasets |
 | database-design-review | Reviewing schemas, queries, access controls, migrations, retention, and backups |
 | debugging-root-cause | Reproducing defects, testing hypotheses, finding causes, and verifying minimal fixes |
