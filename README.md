@@ -63,14 +63,15 @@ Do not load the entire library into every session. Pick the smallest useful set.
 |---|---|
 | Understand an unclear request | `user-intent-and-requirements`, `product-discovery` |
 | Plan a new feature | `repo-reconnaissance`, `plan-before-build`, `architecture-decision-records` |
-| Improve UI/UX | `ux-research-usability`, `interaction-design`, `design-system-architecture`, `accessibility-audit` |
+| Research and improve UI/UX | `ux-research-usability`, `design-reference-research`, `design-critique-iteration`, `design-system-audit`, `interaction-design`, `design-system-architecture`, `accessibility-audit` |
 | Build frontend | `frontend-architecture`, `frontend-design-review`, `responsive-mobile-qa` |
-| Build backend/API | `backend-architecture`, `api-design-contracts`, `api-security-review` |
+| Build and test backend/API | `backend-architecture`, `backend-integration-testing`, `api-design-contracts`, `api-security-review` |
 | Connect a service | `connector-integration-engineering`, `tool-discovery-and-permissions` |
 | Develop an MCP server | `mcp-server-development`, `agent-harness-testing` |
 | Create or improve prompts | `prompt-engineering`, `prompt-library-curation`, `skill-evaluation` |
 | Review security | `threat-modeling`, `security-review`, `llm-application-security` |
 | Coordinate parallel work | `multi-agent-orchestration`, `orchestrator` role, multi-agent delivery workflow |
+| Test local/hosted apps | `deployment-environment-testing`, `browser-devtools-diagnostics`, `browser-automation-qa`, `test-strategy-design` |
 | Ship safely | `test-strategy-design`, `code-review`, `release-readiness` |
 
 ### 3. Install selectively
