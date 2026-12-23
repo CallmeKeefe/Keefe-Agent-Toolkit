@@ -56,7 +56,7 @@ class MultiAgentExtensionTests(unittest.TestCase):
 
     def test_gemini_agents_have_unique_names_and_restricted_tools(self):
         agent_files = sorted((GEMINI / "agents").glob("*.md"))
-        self.assertEqual(len(agent_files), 6)
+        self.assertEqual(len(agent_files), 8)
         names = []
         for path in agent_files:
             fields, body = frontmatter(path)
@@ -66,7 +66,7 @@ class MultiAgentExtensionTests(unittest.TestCase):
             self.assertIn("tools", fields, path)
             self.assertTrue(body.strip(), path)
         self.assertEqual(len(names), len(set(names)))
-        self.assertEqual(set(names), {"planner", "researcher", "implementer", "reviewer", "qa", "security-auditor"})
+        self.assertEqual(set(names), {"planner", "task-router", "researcher", "implementer", "reviewer", "qa", "security-auditor", "context-auditor"})
 
     def test_gemini_read_only_agents_do_not_receive_write_tools(self):
         read_only = {"planner", "task-router", "researcher", "reviewer", "security-auditor", "context-auditor"}
