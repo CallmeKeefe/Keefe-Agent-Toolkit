@@ -39,7 +39,7 @@ This repository provides a structured alternative:
 | **Prompt library** | Copy-ready prompt templates | Consistent briefs, audits, reviews, and integration decisions |
 | **MCP catalog** | Curated MCP server references and examples | External tools and data, with permission and provenance guidance |
 | **Connector matrix** | Native connectors, APIs, MCP, and CLI | Select the right integration for the actual task |
-| **Orchestration plugins** | Claude Code plugin + Gemini CLI extension | Main orchestrator, six specialists, task ownership, and worktree-safe parallel delivery |
+| **Orchestration plugins** | Claude Code plugin + Gemini CLI extension | Main orchestrator, eight specialists, task ownership, adaptive routing, and worktree-safe parallel delivery |
 | **Extension guidance** | Host-specific extension architecture | Skills, subagents, hooks, commands, plugins, and adapters |
 | **Security pipeline** | Metadata validation, static hygiene checks, SkillSpector, OSV scanning | Best-effort checks with explicit scope and limitations |
 | **Governance** | Contribution, provenance, licensing, evaluation, and security policies | Make the toolkit reviewable and community-friendly |
