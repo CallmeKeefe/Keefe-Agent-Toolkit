@@ -18,7 +18,7 @@ Role files define responsibilities and boundaries. They are not autonomous permi
 | Backend Engineer | backend-engineer.md | Implement secure APIs, data changes, and backend behavior |
 | Integration Engineer | integration-engineer.md | Connect services using least-privilege permissions |
 | Prompt Engineer | prompt-engineer.md | Design and evaluate reusable prompts and prompt workflows |
-| Orchestrator | orchestrator.md | Coordinate specialist agents, task dependencies, worktree ownership, integration, and verification |
+| Context Auditor | context-auditor.md | Audit continuity, memory consistency, worker claims, and evidence gaps (read-only) |\n| Orchestrator | orchestrator.md | Coordinate specialist agents, task dependencies, worktree ownership, integration, and verification |\n| Task Router | task-router.md | Select the best workflow, tools, provider, and smallest effective agent team (read-only) |
 | Design Researcher | design-researcher.md | Research product references and synthesize original design requirements |
 | Browser QA Engineer | browser-qa-engineer.md | Verify authorized local and hosted journeys with browser evidence |
 
