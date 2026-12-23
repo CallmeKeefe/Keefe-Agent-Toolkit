@@ -33,9 +33,9 @@ This repository provides a structured alternative:
 
 | Layer | Contents | Purpose |
 |---|---|---|
-| **Skills** | 63 first-party Agent Skills | Reusable procedures for product, UX, engineering, security, AI, and operations |
-| **Agents** | 15 specialist role prompts, including a lead orchestrator | Bounded planner, researcher, architect, implementer, UX, backend, integration, QA, and reviewer roles |
-| **Workflows** | 16 ordered playbooks | Repeatable paths from user request to verified delivery |
+| **Skills** | 65 first-party Agent Skills | Reusable procedures for product, UX, engineering, security, AI, and operations |
+| **Agents** | 18 specialist role prompts, including a lead orchestrator | Bounded planner, researcher, architect, implementer, UX, backend, integration, QA, and reviewer roles |
+| **Workflows** | 17 ordered playbooks | Repeatable paths from user request to verified delivery |
 | **Prompt library** | Copy-ready prompt templates | Consistent briefs, audits, reviews, and integration decisions |
 | **MCP catalog** | Curated MCP server references and examples | External tools and data, with permission and provenance guidance |
 | **Connector matrix** | Native connectors, APIs, MCP, and CLI | Select the right integration for the actual task |
@@ -44,7 +44,7 @@ This repository provides a structured alternative:
 | **Security pipeline** | Metadata validation, static hygiene checks, SkillSpector, OSV scanning | Best-effort checks with explicit scope and limitations |
 | **Governance** | Contribution, provenance, licensing, evaluation, and security policies | Make the toolkit reviewable and community-friendly |
 
-See [Skills](skills/README.md), [Agents](agents/README.md), [Workflows](workflows/README.md), and [Prompts](prompts/README.md) for the indexes.
+See [Skills](skills/README.md), [Agents](agents/README.md), [Workflows](workflows/README.md), and [Prompts](prompts/README.md) for the indexes. For design-reference research, expressive AI companion design, and REA/OpenAmika licensing notes, see [Design Reference and Companion Research](docs/DESIGN-REFERENCE-AND-COMPANION-RESEARCH.md).
 
 ## Quick start
 
