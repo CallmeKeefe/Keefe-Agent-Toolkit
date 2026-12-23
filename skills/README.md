@@ -14,16 +14,22 @@ All **69 skills** in this directory are first-party procedures authored for this
 | architecture-decision-records | Recording technical decisions, alternatives, status, consequences, and review triggers |
 | authentication-session-security | Reviewing login, password storage, MFA, account recovery, and session lifecycle |
 | authorization-access-control | Enforcing server-side permissions, ownership, tenant isolation, and least privilege |
-| backend-architecture | Designing reliable backend boundaries, data flows, resilience, security, and operations |\n| backend-integration-testing | Testing APIs, databases, auth, provider failures, and migrations in isolated environments |\n| deployment-environment-testing | Verifying local, preview, staging, and production environments with explicit access boundaries |
+| backend-architecture | Designing reliable backend boundaries, data flows, resilience, security, and operations |
+| backend-integration-testing | Testing APIs, databases, auth, provider failures, and migrations in isolated environments |
+| deployment-environment-testing | Verifying local, preview, staging, and production environments with explicit access boundaries |
 | blue-team-detection-response | Designing security monitoring, alert triage, incident response, and recovery |
-| browser-automation-qa | Testing browser journeys, responsive UI, accessibility, network, and regression behavior |\n| browser-devtools-diagnostics | Diagnosing DOM, CSS, console, network, performance, and responsive issues with DevTools |
+| browser-automation-qa | Testing browser journeys, responsive UI, accessibility, network, and regression behavior |
+| browser-devtools-diagnostics | Diagnosing DOM, CSS, console, network, performance, and responsive issues with DevTools |
 | code-review | Independently reviewing code changes for correctness, regressions, security, and maintainability |
 | connector-integration-engineering | Evaluating and integrating services through APIs, native connectors, OAuth, webhooks, and MCP |
 | context-and-memory | Managing long-running agent work, durable project memory, retrieval, and handoffs |
 | data-quality-analysis | Assessing freshness, completeness, validity, grain, duplicates, and bias in datasets |
 | database-design-review | Reviewing schemas, queries, access controls, migrations, retention, and backups |
 | debugging-root-cause | Reproducing defects, testing hypotheses, finding causes, and verifying minimal fixes |
-| design-critique-iteration | Iteratively critiquing real rendered interfaces with visual and accessibility evidence |\n| design-reference-research | Researching product interfaces and turning observed patterns into original requirements |\n| design-system-audit | Auditing tokens, components, states, accessibility, and system consistency |\n| design-system-architecture | Creating accessible tokens, reusable components, patterns, documentation, and governance |
+| design-critique-iteration | Iteratively critiquing real rendered interfaces with visual and accessibility evidence |
+| design-reference-research | Researching product interfaces and turning observed patterns into original requirements |
+| design-system-audit | Auditing tokens, components, states, accessibility, and system consistency |
+| design-system-architecture | Creating accessible tokens, reusable components, patterns, documentation, and governance |
 | dependency-supply-chain-review | Reviewing packages, lockfiles, vulnerabilities, licenses, and build-chain risk |
 | dependency-vulnerability-scanning | Scanning supported manifests, lockfiles, SBOMs, and containers for known vulnerabilities |
 | documentation-quality | Checking technical documentation against source code and supported versions |
