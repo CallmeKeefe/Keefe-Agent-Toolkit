@@ -20,5 +20,6 @@ Workflows are ordered procedures. Select one based on the task; do not run every
 | Prompt lifecycle | prompt-lifecycle.md | Version, test, evaluate, and improve prompts |
 | Extension release | extension-release.md | Validate host-specific extensions and their install/update lifecycle |
 | Multi-agent delivery | multi-agent-delivery.md | Coordinate bounded parallel workers, worktrees, independent review, and human-controlled integration |
+| Design reference to delivery | design-reference-to-delivery.md | Research real product patterns, select an original direction, implement a design system, and verify rendered screens |
 
 Every workflow must respect project-specific instructions, current repository state, least privilege, and explicit approval boundaries.
