@@ -1,6 +1,6 @@
 # Skills Index
 
-All **63 skills** in this directory are first-party procedures authored for this toolkit. They are concise playbooks, not executable tools and not guarantees of correctness.
+All **65 skills** in this directory are first-party procedures authored for this toolkit. They are concise playbooks, not executable tools and not guarantees of correctness.
 
 | Skill | Use it when |
 |---|---|
@@ -79,3 +79,11 @@ Initial proposed cases for the application-security pack are in `evals/applicati
 - Treat each skill as a process aid, not proof that the task is safe or correct.
 - Record commands, versions, evidence, and untested areas honestly.
 - Ask before destructive actions, deployments, publishing, or permission changes.
+
+
+## Design and companion additions
+
+| Skill | Use it when |
+|---|---|
+| design-reference-research | Research real products and turn observed patterns into original, source-backed design decisions |
+| metacognitive-companion-design | Design transparent AI coaching and expressive companion interactions that support independent reasoning and evidence literacy |
