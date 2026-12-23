@@ -138,3 +138,19 @@ The first-party Keefe Orchestrator packages are original implementations informe
 | [OWASP Secrets Management Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html) | Secrets lifecycle, centralized storage, runtime safeguards, and CI/CD/IaC handling | Linked only; no text copied |
 | [NIST SP 800-57 Part 1 Rev. 5](https://csrc.nist.gov/pubs/sp/800/57/pt1/r5/final) | Cryptographic key lifecycle, crypto-periods, and management practices | Linked only; no text copied |
 | [NIST SSDF](https://csrc.nist.gov/Projects/ssdf) | Secure software development framework context | Linked only; no text copied |
+
+| [morluto/rea](https://github.com/morluto/rea) | MIT; root LICENSE checked 2026-12-23; reviewed plugin manifest pins rea-agents 7.1.0 | Reverse-engineering MCP/plugin discovery and authorized application analysis | Linked only; no plugin code or skill files copied |
+| [zeekk0/OpenAmika](https://github.com/zeekk0/OpenAmika) | Root LICENSE is MIT; it explicitly identifies separate Live2D Cubism Core proprietary terms, character/brand rights, and model/voice terms | 2D companion architecture and interaction reference | Linked only; no code, character assets, model, or voice copied |
+| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | MIT; root LICENSE checked 2026-12-23 | Design-system research and UI guidance reference | Linked only; new toolkit skill is independently authored |
+| [julianoczkowski/designer-skills](https://github.com/julianoczkowski/designer-skills) | Apache-2.0; root LICENSE checked 2026-12-23 | Process-oriented design workflow reference | Linked only; no upstream skill text copied |
+| [Mobbin](https://mobbin.com/) | Service terms govern use; no code license applicable | Real-world interface research library | Linked only; do not redistribute screenshots or gated content without rights |
+| [Figma Claude Skills resource](https://www.figma.com/resource-library/claude-skills-for-design/) | Documentation/resource page; individual skill repositories retain their own licenses | Figma workflow and design-system skill discovery | Linked only |
+| [Snyk UI/UX skills article](https://snyk.io/articles/top-claude-skills-ui-ux-engineers/) | Editorial article; not a software license authority | Secondary skill discovery and comparative overview | Linked only |
+| [AITMPL Skills](https://www.aitmpl.com/skills/) | Aggregator; individual entries retain separate provenance and licenses | Skill discovery index | Linked only; review each upstream skill individually |
+| [Claude Cowork Design & Creative](https://claudecowork.im/resources/categories/design-and-creative) | Aggregator; individual entries retain separate provenance and licenses | Design skill discovery index | Linked only |
+| [Collective Brain Skills](https://collectivebrain.de/en/skills/) | Aggregator; individual entries retain separate provenance and licenses | Skill discovery index | Linked only |
+| [Julian Oczkowski design process article](https://medium.com/@julian.oczkowski/7-claude-code-design-skills-that-follow-a-real-design-process-b871b8673d05) | Editorial article; upstream repository is separately Apache-2.0 | Design process research | Linked only |
+
+## Review note — 2026-12-23
+
+The toolkit added original design-reference research and metacognitive-companion procedures plus role/workflow definitions. It did not vendor third-party skill files, code, avatar assets, fonts, or models. REA is documented as an optional upstream plugin; it has not been installed or runtime-tested by this repository update.
