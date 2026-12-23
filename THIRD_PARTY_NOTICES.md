@@ -1,6 +1,6 @@
 # Third-Party Notices
 
-The initial Keefe Agent Toolkit release contains **no copied third-party source files or skill folders**.
+The current Keefe Agent Toolkit release contains **no copied third-party source files or skill folders**. The 2026-12-23 design and companion additions are independently authored procedures and link to upstream resources; they do not redistribute upstream skills, REA code, OpenAmika code, screenshots, fonts, avatars, or models.
 
 It references independently maintained projects in [`SOURCES.md`](SOURCES.md). Those projects retain their own copyrights and licenses. The license checks recorded there do not grant permission to use any service, plugin, model, API, or hosted product outside its own terms.
 
