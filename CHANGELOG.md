@@ -1,5 +1,15 @@
 # Changelog
 
+## Unreleased — 2026-12-23
+
+- Added original `design-reference-research` and `metacognitive-companion-design` skills.
+- Added Design Researcher, Companion Experience Designer, and Visual Critic role definitions.
+- Added a design-reference-to-delivery workflow and a research register covering REA, OpenAmika, Mobbin, UI UX Pro Max, Designer Skills, and other requested design resources.
+- Documented REA 7.1.0 as an optional upstream Claude Code plugin/MCP candidate; installation and runtime verification remain separate actions.
+- Recorded OpenAmika's MIT root license alongside separate Live2D, character, voice, and model restrictions.
+
+# Changelog
+
 ## Unreleased — secrets management skill
 
 - Added the first-party `secrets-management` defensive skill (62 → 63 skills), covering secret metadata inventories, centralized storage, least privilege, runtime injection, client-bundle isolation, log redaction, rotation/revocation lifecycles, and secret-scanning limitations.
