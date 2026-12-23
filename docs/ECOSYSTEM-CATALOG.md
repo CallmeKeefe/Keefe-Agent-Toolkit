@@ -1,6 +1,6 @@
 # Agent Ecosystem Catalog
 
-Last researched: 2026-12-20. This is a discovery and evaluation catalog, not an endorsement list and not a claim that every integration has been installed or tested.
+Last researched: 2026-12-23. This is a discovery and evaluation catalog, not an endorsement list and not a claim that every integration has been installed or tested.
 
 ## Status definitions
 
