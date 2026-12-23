@@ -129,3 +129,6 @@ For a low-memory Windows computer, avoid running multiple browser automation ses
 This catalog records discovery and selected root-license checks. It does not mean every listed tool has been installed, every integration is compatible with every host, every server is secure or maintained, every skill is original to its aggregator, any external service is free, or any catalog entry is approved for redistribution.
 
 Before adoption, follow [UPSTREAM-ADOPTION.md](UPSTREAM-ADOPTION.md) and [INTEGRATION-DECISION-MATRIX.md](INTEGRATION-DECISION-MATRIX.md).
+
+
+See [Design Reference and Companion Research](DESIGN-REFERENCE-AND-COMPANION-RESEARCH.md) for a curated, date-stamped reference set and OpenAmika licensing notes.
