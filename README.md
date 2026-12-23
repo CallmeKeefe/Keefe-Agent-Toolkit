@@ -70,7 +70,9 @@ Do not load the entire library into every session. Pick the smallest useful set.
 | Develop an MCP server | `mcp-server-development`, `agent-harness-testing` |
 | Create or improve prompts | `prompt-engineering`, `prompt-library-curation`, `skill-evaluation` |
 | Review security | `threat-modeling`, `security-review`, `llm-application-security` |
-| Route work and select the right team | `adaptive-agent-routing`, `model-routing`, `task-router` role |\n| Preserve context and detect drift | `context-integrity-watchdog`, `context-and-memory`, `context-auditor` role |\n| Coordinate parallel work | `multi-agent-orchestration`, `orchestrator` role, adaptive agent delivery workflow |
+| Route work and select the right team | `adaptive-agent-routing`, `model-routing`, `task-router` role |
+| Preserve context and detect drift | `context-integrity-watchdog`, `context-and-memory`, `context-auditor` role |
+| Coordinate parallel work | `multi-agent-orchestration`, `orchestrator` role, adaptive agent delivery workflow |
 | Test local/hosted apps | `deployment-environment-testing`, `browser-devtools-diagnostics`, `browser-automation-qa`, `test-strategy-design` |
 | Ship safely | `test-strategy-design`, `code-review`, `release-readiness` |
 
@@ -130,7 +132,11 @@ The first-party orchestrator packages are in `extensions/claude-code/keefe-orche
 
 Catalog entries are discovery references, not claims that every service is installed, free, secure, or compatible with every host. Begin with read-only permissions and verify the publisher, data flow, pricing, license, and supported operations.
 
-## Adaptive routing and context reliability\n\nUse [Adaptive Agent Delivery](workflows/adaptive-agent-delivery.md) for substantial tasks. It selects a workflow first, uses the smallest effective team, preserves context checkpoints, and verifies agent claims. See [Agent Efficiency and Context Reliability](docs/AGENT-EFFICIENCY-AND-CONTEXT-RELIABILITY.md). A skill cannot guarantee hallucination detection or persistent memory; evidence and canonical project records remain authoritative.\n\n## Security and trust
+## Adaptive routing and context reliability
+
+Use [Adaptive Agent Delivery](workflows/adaptive-agent-delivery.md) for substantial tasks. It selects a workflow first, uses the smallest effective team, preserves context checkpoints, and verifies agent claims. See [Agent Efficiency and Context Reliability](docs/AGENT-EFFICIENCY-AND-CONTEXT-RELIABILITY.md). A skill cannot guarantee hallucination detection or persistent memory; evidence and canonical project records remain authoritative.
+
+## Security and trust
 
 Security is a process, not a badge.
 
