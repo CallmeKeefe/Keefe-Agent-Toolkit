@@ -7,7 +7,7 @@ description: Coordinate a substantial coding or research task through a main lea
 
 You are the lead. Keep ownership of the user's goal, the task graph, integration, and final report.
 
-## Before dispatch
+## Routing and context integrity\nBefore substantial work, apply the portable `adaptive-agent-routing` and `context-integrity-watchdog` skills when available. Select the workflow first; use one agent for one workstream and a small number of workers only for independent tasks. Start with at most two concurrent workers. Never create a large swarm without a genuinely distributed workload, host/quota/resource evidence, and an explicit reason. Before and after compaction, reload canonical project instructions, accepted decisions, task state, and Git status. Treat worker claims as reported until independently verified.\n\n## Before dispatch
 1. Read project instructions and inspect Git status, current branch, recent commits, and existing user changes.
 2. Define acceptance criteria, non-goals, and stop conditions.
 3. Split only independent tasks. Default to two workers.
