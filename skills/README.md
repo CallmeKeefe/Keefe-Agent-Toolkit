@@ -48,7 +48,7 @@ All **75 skills** in this directory are first-party procedures authored for this
 | multi-agent-orchestration | Leading dependency-aware parallel work across coding agents with task contracts, worktrees, independent review, and safe integration |
 | observability-and-tracing | Designing logs, metrics, traces, alerts, and privacy-aware telemetry |
 | open-source-maintainer | Preparing contributor workflows, issue triage, PR review, and release hygiene |
-| performance-audit | Measuring frontend/backend performance and identifying evidence-backed bottlenecks |
+| performance-audit | Measuring frontend/backend performance and identifying evidence-backed bottlenecks |\n| portfolio-ai-provenance | Reviewing AI contribution records and provenance in portfolio projects |\n| portfolio-cross-platform-qa | Auditing portfolio project behavior across supported platforms and devices |\n| portfolio-engineering-audit | Auditing portfolio repositories for engineering quality and delivery evidence |\n| portfolio-threat-model | Threat-modeling portfolio projects and their trust boundaries |
 | plan-before-build | Clarifying requirements and planning before substantial implementation |
 | privacy-impact-review | Reviewing personal-data flows, retention, deletion, consent, and provider exposure |
 | product-discovery | Turning unclear product ideas into user needs, scope, constraints, and acceptance criteria |
