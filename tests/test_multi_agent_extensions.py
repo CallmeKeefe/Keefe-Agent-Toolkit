@@ -34,7 +34,7 @@ class MultiAgentExtensionTests(unittest.TestCase):
 
     def test_claude_agents_have_unique_names_and_contracts(self):
         agent_files = sorted((CLAUDE / "agents").glob("*.md"))
-        self.assertEqual(len(agent_files), 6)
+        self.assertEqual(len(agent_files), 8)
         names = []
         for path in agent_files:
             fields, body = frontmatter(path)
@@ -43,7 +43,7 @@ class MultiAgentExtensionTests(unittest.TestCase):
             self.assertIn("model", fields)
             self.assertTrue(body.strip(), path)
         self.assertEqual(len(names), len(set(names)))
-        self.assertEqual(set(names), {"planner", "researcher", "implementer", "reviewer", "qa", "security-auditor"})
+        self.assertEqual(set(names), {"planner", "task-router", "researcher", "implementer", "reviewer", "qa", "security-auditor", "context-auditor"})
 
     def test_gemini_extension_manifest_and_command(self):
         manifest = json.loads((GEMINI / "gemini-extension.json").read_text(encoding="utf-8"))
@@ -69,7 +69,7 @@ class MultiAgentExtensionTests(unittest.TestCase):
         self.assertEqual(set(names), {"planner", "researcher", "implementer", "reviewer", "qa", "security-auditor"})
 
     def test_gemini_read_only_agents_do_not_receive_write_tools(self):
-        read_only = {"planner", "researcher", "reviewer", "security-auditor"}
+        read_only = {"planner", "task-router", "researcher", "reviewer", "security-auditor", "context-auditor"}
         for path in (GEMINI / "agents").glob("*.md"):
             fields, _ = frontmatter(path)
             if fields.get("name") in read_only:
