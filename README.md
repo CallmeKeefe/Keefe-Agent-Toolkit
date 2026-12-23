@@ -33,9 +33,9 @@ This repository provides a structured alternative:
 
 | Layer | Contents | Purpose |
 |---|---|---|
-| **Skills** | 63 first-party Agent Skills | Reusable procedures for product, UX, engineering, security, AI, and operations |
-| **Agents** | 15 specialist role prompts, including a lead orchestrator | Bounded planner, researcher, architect, implementer, UX, backend, integration, QA, and reviewer roles |
-| **Workflows** | 16 ordered playbooks | Repeatable paths from user request to verified delivery |
+| **Skills** | 69 first-party Agent Skills | Reusable procedures for product, UX, engineering, security, AI, and operations |
+| **Agents** | 17 specialist role prompts, including a lead orchestrator | Bounded planner, researcher, architect, implementer, UX, backend, integration, QA, and reviewer roles |
+| **Workflows** | 17 ordered playbooks | Repeatable paths from user request to verified delivery |
 | **Prompt library** | Copy-ready prompt templates | Consistent briefs, audits, reviews, and integration decisions |
 | **MCP catalog** | Curated MCP server references and examples | External tools and data, with permission and provenance guidance |
 | **Connector matrix** | Native connectors, APIs, MCP, and CLI | Select the right integration for the actual task |
