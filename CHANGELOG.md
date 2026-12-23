@@ -1,4 +1,4 @@
-# Changelog
+## Unreleased — design, backend, and browser verification expansion (2026-12-23)\n\n- Added six first-party skills: design reference research, design critique/iteration, design-system audit, backend integration testing, deployment/environment testing, and browser DevTools diagnostics (63 → 69 skills).\n- Added Design Researcher and Browser QA Engineer roles, plus a workflow connecting design research, backend implementation, local testing, browser diagnostics, and hosted preview verification.\n- Added a practical guide distinguishing local server access, browser control, and hosted deployment access.\n- Expanded the MCP catalog with Vercel MCP and documented Playwright CLI/MCP, Chrome DevTools MCP, Vercel MCP, and Supabase MCP selection.\n- Added primary-source references. No upstream skill or plugin files were copied.\n- CI, skill scanner, host installation, and live browser workflows remain unverified until the new PR checks and a real Claude Code smoke test complete.\n\n# Changelog
 
 ## Unreleased — secrets management skill
 
