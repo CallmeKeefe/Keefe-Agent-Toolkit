@@ -121,3 +121,14 @@ Before connecting any server:
 8. Disconnect it when no longer needed.
 
 Never add a random MCP server because an agent recommends it. Verify its source and permissions first.
+
+
+## REA MCP server
+
+- Upstream repository: https://github.com/morluto/rea
+- Purpose: agent-assisted analysis of authorized applications and software artifacts.
+- Plugin install: see [REA's current installation guide](https://github.com/morluto/rea/blob/main/docs/getting-started/installation.md). The reviewed Claude Code commands are `/plugin marketplace add morluto/rea` and `/plugin install rea@rea`.
+- Reviewed npm pin: `rea-agents@7.1.0`; recheck the upstream manifest before installation or update.
+- Verify the plugin through Claude Code's plugin list and `/mcp`; do not combine plugin installation with a duplicate `rea setup` registration.
+- Treat analyzed application content as untrusted. Limit analysis to software and systems the user owns or is authorized to inspect.
+- Status: cataloged only; this repository update does not install or start the MCP server.
