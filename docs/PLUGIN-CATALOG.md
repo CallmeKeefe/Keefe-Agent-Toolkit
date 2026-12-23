@@ -94,3 +94,23 @@ No plugin is automatically installed by this toolkit.
 The current Claude Code documentation distinguishes persistent project context, skills, subagents, hooks, MCP connections, and plugins. Plugins package host-native components; MCP provides external tools/data; skills provide instructions and workflows. These are complementary layers, not interchangeable formats. See the [official extension overview](https://code.claude.com/docs/en/features-overview) and [plugin creation guide](https://code.claude.com/docs/en/plugins/create) for current manifests and lifecycle details.
 
 This toolkit keeps portable skills, role prompts, workflows, and prompt templates separate from host-native packages. Experimental Claude Code and Gemini CLI orchestrator packages are now included, but neither has completed an end-to-end install/update/uninstall smoke test on a target host. Codex is not yet packaged. A native package must pass the target host's manifest validation, lifecycle tests, and permissions review before it is labeled supported.
+
+
+## REA — reverse-engineering agent plugin
+
+- Upstream: https://github.com/morluto/rea
+- Documentation: https://github.com/morluto/rea/blob/main/docs/getting-started/installation.md
+- Purpose: investigate authorized software behavior and source structures through agent workflows and an REA MCP server. It is not a UI design system.
+- License: MIT root license checked during the 2026-12-23 review; inspect current release and third-party components before use.
+- Reviewed manifest pin: `rea-agents@7.1.0`. Follow the current upstream manifest if it changes.
+- Claude Code installation (run in Claude Code):
+
+  ```text
+  /plugin marketplace add morluto/rea
+  /plugin install rea@rea
+  ```
+
+- Verify using `claude plugin list` and Claude Code `/mcp`. Do not also register a second REA MCP server through `rea setup` for the same client; upstream warns against duplicate servers.
+- REA does not install every analysis engine or provider. Check the connected server's tool availability and configure only what the authorized task requires.
+- Scope: use only for software the user owns or is authorized to examine. Never use it to bypass access controls or license restrictions.
+- Status: documented candidate; not installed or runtime-tested by this toolkit change.
