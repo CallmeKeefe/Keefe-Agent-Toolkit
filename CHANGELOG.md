@@ -1,3 +1,5 @@
+# Changelog
+
 ## Unreleased — design, backend, and browser verification expansion (2026-12-23)
 
 - Added six first-party skills: design reference research, design critique/iteration, design-system audit, backend integration testing, deployment/environment testing, and browser DevTools diagnostics (63 → 69 skills).
@@ -7,7 +9,6 @@
 - Added primary-source references. No upstream skill or plugin files were copied.
 - CI, skill scanner, host installation, and live browser workflows remain unverified until the new PR checks and a real Claude Code smoke test complete.
 
-# Changelog
 
 ## Unreleased — secrets management skill
 
