@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased — adaptive agent routing and context integrity (2026-12-23)
+## Unreleased — adaptive agent routing and context integrity (2026-12-23)\n\n- Expanded the first-party skill library from 73 to 75 skills.
 
 - Added `adaptive-agent-routing` to select workflows, models, tools, and the smallest effective team before dispatch.
 - Added `context-integrity-watchdog` to detect observable context loss, memory drift, contradictions, and unsupported completion claims, with evidence-based recovery.
