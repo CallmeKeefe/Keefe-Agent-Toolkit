@@ -33,13 +33,13 @@ This repository provides a structured alternative:
 
 | Layer | Contents | Purpose |
 |---|---|---|
-| **Skills** | 69 first-party Agent Skills | Reusable procedures for product, UX, engineering, security, AI, and operations |
-| **Agents** | 17 specialist role prompts, including a lead orchestrator | Bounded planner, researcher, architect, implementer, UX, backend, integration, QA, and reviewer roles |
-| **Workflows** | 17 ordered playbooks | Repeatable paths from user request to verified delivery |
+| **Skills** | 75 first-party Agent Skills | Reusable procedures for product, UX, engineering, security, AI, and operations |
+| **Agents** | 19 specialist role prompts, including a lead orchestrator | Bounded planner, researcher, architect, implementer, UX, backend, integration, QA, and reviewer roles |
+| **Workflows** | 18 ordered playbooks | Repeatable paths from user request to verified delivery |
 | **Prompt library** | Copy-ready prompt templates | Consistent briefs, audits, reviews, and integration decisions |
 | **MCP catalog** | Curated MCP server references and examples | External tools and data, with permission and provenance guidance |
 | **Connector matrix** | Native connectors, APIs, MCP, and CLI | Select the right integration for the actual task |
-| **Orchestration plugins** | Claude Code plugin + Gemini CLI extension | Main orchestrator, six specialists, task ownership, and worktree-safe parallel delivery |
+| **Orchestration plugins** | Claude Code plugin + Gemini CLI extension | Main orchestrator, eight specialists, task ownership, adaptive routing, and worktree-safe parallel delivery |
 | **Extension guidance** | Host-specific extension architecture | Skills, subagents, hooks, commands, plugins, and adapters |
 | **Security pipeline** | Metadata validation, static hygiene checks, SkillSpector, OSV scanning | Best-effort checks with explicit scope and limitations |
 | **Governance** | Contribution, provenance, licensing, evaluation, and security policies | Make the toolkit reviewable and community-friendly |
@@ -70,7 +70,9 @@ Do not load the entire library into every session. Pick the smallest useful set.
 | Develop an MCP server | `mcp-server-development`, `agent-harness-testing` |
 | Create or improve prompts | `prompt-engineering`, `prompt-library-curation`, `skill-evaluation` |
 | Review security | `threat-modeling`, `security-review`, `llm-application-security` |
-| Coordinate parallel work | `multi-agent-orchestration`, `orchestrator` role, multi-agent delivery workflow |
+| Route work and select the right team | `adaptive-agent-routing`, `model-routing`, `task-router` role |
+| Preserve context and detect drift | `context-integrity-watchdog`, `context-and-memory`, `context-auditor` role |
+| Coordinate parallel work | `multi-agent-orchestration`, `orchestrator` role, adaptive agent delivery workflow |
 | Test local/hosted apps | `deployment-environment-testing`, `browser-devtools-diagnostics`, `browser-automation-qa`, `test-strategy-design` |
 | Ship safely | `test-strategy-design`, `code-review`, `release-readiness` |
 
@@ -129,6 +131,10 @@ Browse [MCP Catalog](docs/MCP-CATALOG.md), [Plugin Catalog](docs/PLUGIN-CATALOG.
 The first-party orchestrator packages are in `extensions/claude-code/keefe-orchestrator` and `extensions/gemini-cli/keefe-orchestrator`. They provide host-native skills and specialist agents; install and test them locally using their READMEs. Host runtime compatibility is not yet certified.
 
 Catalog entries are discovery references, not claims that every service is installed, free, secure, or compatible with every host. Begin with read-only permissions and verify the publisher, data flow, pricing, license, and supported operations.
+
+## Adaptive routing and context reliability
+
+Use [Adaptive Agent Delivery](workflows/adaptive-agent-delivery.md) for substantial tasks. It selects a workflow first, uses the smallest effective team, preserves context checkpoints, and verifies agent claims. See [Agent Efficiency and Context Reliability](docs/AGENT-EFFICIENCY-AND-CONTEXT-RELIABILITY.md). A skill cannot guarantee hallucination detection or persistent memory; evidence and canonical project records remain authoritative.
 
 ## Security and trust
 

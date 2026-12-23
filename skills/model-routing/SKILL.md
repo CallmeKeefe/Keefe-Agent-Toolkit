@@ -40,6 +40,12 @@ For high-impact changes, use a separate reviewer/model where practical. A differ
 - Use deterministic scripts/tests for repeatable checks instead of spending model tokens.
 - Do not run many agents in parallel on low-memory machines or when tasks modify overlapping files.
 
+## 4a. Agent and workflow routing
+
+Use `adaptive-agent-routing` to select the workflow before selecting a team. A stronger model does not solve missing permissions, unavailable evidence, or shared-file conflicts. Use deterministic scripts for repeatable work and isolated read-only agents for independent research/review. Size concurrency conservatively; one worker per independent workstream, normally no more than two concurrent workers by default. More requires documented host/resource/quota capacity and a real dependency benefit.
+
+If context loss or unsupported claims appear, use `context-integrity-watchdog` and recover from project records and tool evidence before escalating model capability.
+
 ## 5. Output a routing note only when useful
 
 For non-trivial tasks, record: task class, selected model/effort, reason, fallback, and verification plan. Avoid narrating model selection for trivial requests.

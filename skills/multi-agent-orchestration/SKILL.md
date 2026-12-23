@@ -150,6 +150,14 @@ A worker's claim is not proof. The orchestrator checks the actual diff, commit, 
 - Cancel redundant or blocked workers instead of letting them consume quota.
 - Record provider/model, concurrency, and approximate usage only when the host exposes reliable data.
 
+## 10. Adaptive scale and context integrity
+
+Use `adaptive-agent-routing` before substantial delegation and `context-integrity-watchdog` for long-running, resumed, or compaction-prone tasks. Select a workflow before selecting agents. Compute a conservative cap from ready independent tasks, host limits, user cap, quota, local resources, and lead coordination capacity. One or two workers are usually enough; three is an ordinary upper bound unless a genuinely distributed workload and measured capacity justify more. Never create hundreds or thousands of agents for an ordinary repository task. Queue larger graphs in waves.
+
+At session start, before/after compaction, after delegation waves, before consequential actions, and before final reporting, compare the original request with canonical project instructions, accepted decisions, Git state, and test evidence. Pause when a claim cannot be verified. Mark worker claims as verified, corroborated, reported, assumed, or unknown. A confident summary is not evidence.
+
+Check the current host's official documentation and installed version before using subagents, background sessions, hooks, or concurrency settings. Host adapters are not interchangeable. If the capability is absent or uncertain, use the single-agent path.
+
 ## Final handoff
 
 Report the task graph, agents actually used, completed/failed tasks, changed files, commits, exact checks and results, review findings, unresolved risks, PR link, and merge status.

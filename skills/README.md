@@ -1,10 +1,11 @@
 # Skills Index
 
-All **69 skills** in this directory are first-party procedures authored for this toolkit. They are concise playbooks, not executable tools and not guarantees of correctness.
+All **75 skills** in this directory are first-party procedures authored for this toolkit. They are concise playbooks, not executable tools and not guarantees of correctness.
 
 | Skill | Use it when |
 |---|---|
 | accessibility-audit | Reviewing keyboard, semantic, screen-reader, contrast, motion, and automated accessibility |
+| adaptive-agent-routing | Choosing the best workflow, model, tools, and smallest effective agent team |
 | agent-harness-testing | Testing agent workflows, tools, approvals, state, and failure recovery |
 | agent-skill-security-review | Auditing skills and plugins for malicious instructions, unsafe execution, and supply-chain risk |
 | ai-system-evaluation | Evaluating AI behavior, model versions, safety, factuality, and task-specific quality |
@@ -23,6 +24,7 @@ All **69 skills** in this directory are first-party procedures authored for this
 | code-review | Independently reviewing code changes for correctness, regressions, security, and maintainability |
 | connector-integration-engineering | Evaluating and integrating services through APIs, native connectors, OAuth, webhooks, and MCP |
 | context-and-memory | Managing long-running agent work, durable project memory, retrieval, and handoffs |
+| context-integrity-watchdog | Detecting context loss, memory drift, unsupported claims, and recovering from evidence |
 | data-quality-analysis | Assessing freshness, completeness, validity, grain, duplicates, and bias in datasets |
 | database-design-review | Reviewing schemas, queries, access controls, migrations, retention, and backups |
 | debugging-root-cause | Reproducing defects, testing hypotheses, finding causes, and verifying minimal fixes |
@@ -49,6 +51,10 @@ All **69 skills** in this directory are first-party procedures authored for this
 | observability-and-tracing | Designing logs, metrics, traces, alerts, and privacy-aware telemetry |
 | open-source-maintainer | Preparing contributor workflows, issue triage, PR review, and release hygiene |
 | performance-audit | Measuring frontend/backend performance and identifying evidence-backed bottlenecks |
+| portfolio-ai-provenance | Reviewing AI contribution records and provenance in portfolio projects |
+| portfolio-cross-platform-qa | Auditing portfolio project behavior across supported platforms and devices |
+| portfolio-engineering-audit | Auditing portfolio repositories for engineering quality and delivery evidence |
+| portfolio-threat-model | Threat-modeling portfolio projects and their trust boundaries |
 | plan-before-build | Clarifying requirements and planning before substantial implementation |
 | privacy-impact-review | Reviewing personal-data flows, retention, deletion, consent, and provider exposure |
 | product-discovery | Turning unclear product ideas into user needs, scope, constraints, and acceptance criteria |

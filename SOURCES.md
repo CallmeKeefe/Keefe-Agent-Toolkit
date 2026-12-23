@@ -153,3 +153,29 @@ The first-party Keefe Orchestrator packages are original implementations informe
 | [Supabase MCP documentation](https://supabase.com/docs/guides/ai-tools/mcp) | Database, migration, log, and project-scoping guidance | Linked only |
 
 New first-party procedures in this change are independently authored. No third-party skill text, screenshots, code, brand assets, or plugin manifests are copied.
+
+
+## Agent routing and context reliability research (2026-12-23)
+
+| Source | Use | Redistribution |
+|---|---|---|
+| [Claude Code subagents](https://code.claude.com/docs/en/sub-agents) | Custom subagents, lifecycle, and context behavior | Linked only; no upstream files copied |
+| [Claude Code agent teams](https://code.claude.com/docs/en/agent-teams) | Team coordination, task assignment, and independent context windows | Linked only |
+| [Claude Code hooks](https://code.claude.com/docs/en/hooks) | Subagent lifecycle and task quality gates | Linked only |
+| [Claude Code hooks guide](https://code.claude.com/docs/en/hooks-guide) | Re-injecting critical context after compaction | Linked only |
+| [Codex subagents](https://learn.chatgpt.com/docs/agent-configuration/subagents) | Native subagent workflows, concurrency, and parent permission inheritance | Linked only |
+| [Codex configuration reference](https://developers.openai.com/codex/config-reference) | Context and concurrency configuration discovery | Linked only |
+| [Codex AGENTS.md guide](https://developers.openai.com/codex/guides/agents-md) | Project instruction discovery and precedence | Linked only |
+| [Codex memories](https://developers.openai.com/codex/memories) | Local memory controls and source-of-truth guidance | Linked only |
+| [OpenCode agents](https://opencode.ai/docs/agents) | Agent modes, child sessions, permissions, and model routing | Linked only |
+| [OpenCode tools](https://opencode.ai/docs/tools) | Subagent tool and background child-session behavior | Linked only |
+| [OpenCode instructions](https://opencode.ai/docs/instructions) | AGENTS.md discovery and instruction loading | Linked only |
+| [OpenCode configuration](https://opencode.ai/docs/config) | Subagent depth and host configuration | Linked only |
+| [Gemini CLI subagents](https://geminicli.com/docs/core/subagents/) | Gemini CLI agent registry and delegation | Linked only |
+| [Gemini CLI memory management](https://geminicli.com/docs/cli/tutorials/memory-management/) | GEMINI.md, memory inspection, and reload | Linked only |
+| [Agent Skills best practices](https://agentskills.io/skill-creation/best-practices) | Progressive disclosure and context-efficient skill authoring | Linked only |
+| [Anthropic effective context engineering](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) | Context curation and retrieval-first design | Linked only |
+| [OpenAI reliable agents with memory and compaction](https://developers.openai.com/cookbook/examples/agents_sdk/building_reliable_agents_memory_compaction) | Separate roles of compaction, memory, and evidence artifacts | Linked only |
+| [OpenAI Codex prompting guide](https://developers.openai.com/cookbook/examples/gpt-5/codex_prompting_guide) | Project instructions and compaction guidance | Linked only |
+
+These sources were reviewed for design patterns and linked only. No third-party skill text, agent definitions, source code, or plugin manifests were copied. Host-specific behavior must be rechecked against the installed version before use.
