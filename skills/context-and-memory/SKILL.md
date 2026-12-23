@@ -50,7 +50,13 @@ Use host-provided context indicators and documentation. When context is crowded,
 
 After compaction, verify the summary against durable files and current repository state before continuing. Recover missing information from source rather than guessing.
 
-## Integrity checkpoints\n\nUse `context-integrity-watchdog` when the agent repeats answered questions, forgets constraints, contradicts accepted decisions, reports unsupported tools/tests/commits, or resumes after compaction. Treat memory as a retrieval aid, not as the system of record. Before/after compaction and before consequential actions, verify current project instructions, decision records, task ledger, Git branch/commit/status, and exact test output. Label claims verified, corroborated, reported, assumed, or unknown. If a discrepancy appears, pause the dependent action and recover from the canonical source rather than reconstructing from a guess.\n\nKeep one checkpoint for the active task; do not duplicate the same facts across multiple memory files. Use `docs/AGENT-CONTEXT-CHECKPOINT-TEMPLATE.md` as an optional template.\n\n## Handoff template
+## Integrity checkpoints
+
+Use `context-integrity-watchdog` when the agent repeats answered questions, forgets constraints, contradicts accepted decisions, reports unsupported tools/tests/commits, or resumes after compaction. Treat memory as a retrieval aid, not as the system of record. Before/after compaction and before consequential actions, verify current project instructions, decision records, task ledger, Git branch/commit/status, and exact test output. Label claims verified, corroborated, reported, assumed, or unknown. If a discrepancy appears, pause the dependent action and recover from the canonical source rather than reconstructing from a guess.
+
+Keep one checkpoint for the active task; do not duplicate the same facts across multiple memory files. Use `docs/AGENT-CONTEXT-CHECKPOINT-TEMPLATE.md` as an optional template.
+
+## Handoff template
 
 # Handoff
 Goal:
