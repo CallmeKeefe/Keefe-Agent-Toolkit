@@ -1,5 +1,15 @@
 # Changelog
 
+## Unreleased — project readiness operating standard
+
+- Added the first-party `project-readiness` skill to orchestrate product discovery, Markdown PRDs, design systems, cross-platform testing, application security, privacy, operations, and release evidence (75 → 76 skills).
+- Added a project-readiness workflow and a copy-ready project launch/readiness prompt.
+- Documented adaptive multi-agent use: task IDs, dependencies, ownership, independent review, bounded concurrency, and worktree isolation; agent count is selected by need, not maximized.
+- Reused existing specialist skills rather than duplicating authentication, authorization, RLS, secrets, security headers, blue-team, accessibility, performance, and CI/CD procedures.
+- Security guidance favors vetted providers/libraries, server-side authorization, RLS where applicable, progressive abuse controls, and evidence-based verification; it does not promise zero vulnerabilities or legal compliance.
+- No credentials, third-party skill code, production resources, or deployment configuration were added.
+
+
 ## Unreleased — adaptive agent routing and context integrity (2026-12-23)
 
 - Expanded the first-party skill library from 73 to 75 skills.
