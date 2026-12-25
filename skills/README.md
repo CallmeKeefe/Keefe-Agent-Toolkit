@@ -1,6 +1,6 @@
 # Skills Index
 
-All **75 skills** in this directory are first-party procedures authored for this toolkit. They are concise playbooks, not executable tools and not guarantees of correctness.
+All **76 skills** in this directory are first-party procedures authored for this toolkit. They are concise playbooks, not executable tools and not guarantees of correctness.
 
 | Skill | Use it when |
 |---|---|
@@ -58,6 +58,7 @@ All **75 skills** in this directory are first-party procedures authored for this
 | plan-before-build | Clarifying requirements and planning before substantial implementation |
 | privacy-impact-review | Reviewing personal-data flows, retention, deletion, consent, and provider exposure |
 | product-discovery | Turning unclear product ideas into user needs, scope, constraints, and acceptance criteria |
+| project-readiness | Orchestrating end-to-end product, design, engineering, security, privacy, testing, and release readiness |
 | prompt-engineering | Designing, versioning, and evaluating prompts with explicit contracts and safety boundaries |
 | prompt-injection-defense | Keeping untrusted instructions in retrieved content and tool outputs inside data boundaries |
 | prompt-library-curation | Building reusable prompt templates with typed variables, safe defaults, and evaluation |
