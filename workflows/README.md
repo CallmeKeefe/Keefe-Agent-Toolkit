@@ -9,6 +9,7 @@ Workflows are ordered procedures. Select one based on the task; do not run every
 | Mobile UI audit | mobile-ui-audit.md | Review responsive layouts and mobile interaction |
 | Release readiness | release-readiness.md | Review scope, tests, dependencies, documentation, and rollback |
 | Product discovery | product-discovery.md | Define user problem, scope, non-goals, and acceptance criteria |
+| Project readiness | project-readiness.md | Coordinate PRD, design, cross-platform QA, security, privacy, operations, and release evidence |
 | Architecture decision | architecture-decision.md | Compare alternatives and document an approved technical direction |
 | AI feature evaluation | ai-feature-evaluation.md | Evaluate AI behavior, safety, data handling, and release criteria |
 | Release verification | release-verification.md | Verify a release without publishing or deploying |
