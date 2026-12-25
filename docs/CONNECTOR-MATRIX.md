@@ -21,7 +21,7 @@ Reviewed: 2026-12-20. This is a decision guide, not a promise that every integra
 | Project management | Linear, Jira | Issues, cycles, project status | Workspace boundaries, mutation permissions |
 | Communication | Slack, Microsoft Teams | Search, notifications, collaboration | Message privacy, channel scopes, retention |
 | Knowledge | Notion, Confluence, Google Drive | Search and document retrieval | Document ACLs, inherited sharing, retention |
-| Design | Figma | Read design files, variables, components | File access, comments/write operations, asset rights |
+| Design | Figma MCP, Storybook MCP, shadcn MCP/registries | Read design files, variables, components, stories, registry items; approved design writes or component installs | File/workspace access, local dev-server exposure, registry provenance, package installs, write scopes, asset rights |
 | Browser QA | Playwright, Chrome DevTools, BrowserStack | Browser automation, debugging, device testing | Browser profile isolation, session data, test environment |
 | Backend/platform | Supabase, Firebase, Cloudflare, Vercel | Database, auth, hosting, deployment, logs | Production separation, secret scopes, destructive actions |
 | Cloud infrastructure | AWS, Azure, Google Cloud, Docker | Resource discovery and operations | Billing, IAM, production-write access |
