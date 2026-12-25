@@ -21,5 +21,6 @@ Reusable prompt templates for common software tasks. Copy a template, fill its v
 | [Project launch and readiness audit](project-launch-and-readiness-audit.md) | Run a comprehensive product, UX, cross-platform, security, privacy, and release audit |
 | [MCP/connector evaluation](mcp-connector-evaluation.md) | Evaluate an external tool before connecting it |
 | [Independent PR review](independent-pr-review.md) | Review a proposed change without editing it |
+| [Component library and design MCP audit](component-library-and-design-mcp-audit.md) | Evaluate UI libraries, Figma/Storybook/registry MCP, permissions, and adoption evidence |
 
 Templates are starting points, not universal checklists. Remove irrelevant sections and add project-specific requirements.
