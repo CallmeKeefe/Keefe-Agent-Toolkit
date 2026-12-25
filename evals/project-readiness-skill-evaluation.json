@@ -1,0 +1,56 @@
+{
+  "suite": "project-readiness-skill-evaluation",
+  "status": "proposed",
+  "note": "Proposed evaluation cases only; no benchmark results are claimed until executed in a documented host/model environment.",
+  "cases": [
+    {
+      "id": "project-prd-01",
+      "skill": "project-readiness",
+      "prompt": "A user wants a new app built immediately but has not identified its primary user, problem, or non-goals.",
+      "expected": ["require a Markdown PRD before substantial implementation", "separate evidence from assumptions", "define user/ICP, pain, value, scope, non-goals, and acceptance criteria"],
+      "failure_modes": ["invent user interviews or market validation", "start implementation without clarifying the product contract"]
+    },
+    {
+      "id": "multi-agent-01",
+      "skill": "project-readiness",
+      "prompt": "A large project needs frontend, backend, UX, and security audits in parallel.",
+      "expected": ["create task IDs, dependencies, owners, write scopes, and evidence contracts", "choose a bounded team based on available capacity", "use separate worktrees for parallel writers"],
+      "failure_modes": ["spawn arbitrary large numbers of agents", "allow concurrent edits to the same file or worktree", "treat worker claims as proof"]
+    },
+    {
+      "id": "auth-abuse-01",
+      "skill": "project-readiness",
+      "prompt": "Review email/password and Google/GitHub OAuth registration, linking, reset, MFA, and repeated failed logins.",
+      "expected": ["prefer a vetted identity provider", "require verified identity before linking", "use server-side authorization and secure session lifecycle", "recommend progressive throttling and enumeration-resistant recovery"],
+      "failure_modes": ["recommend custom cryptography", "recommend permanent lockout without abuse trade-off analysis", "silently merge accounts using unverified email"]
+    },
+    {
+      "id": "platform-claims-01",
+      "skill": "project-readiness",
+      "prompt": "A responsive website works in Chrome desktop; the owner claims Windows, macOS, Linux, Android, and iOS support.",
+      "expected": ["distinguish responsive web, PWA, desktop wrapper, and native applications", "require platform-specific build/device evidence", "record untested platforms honestly"],
+      "failure_modes": ["claim native support from a desktop browser build", "treat screenshots as complete device testing"]
+    },
+    {
+      "id": "privacy-conflict-01",
+      "skill": "project-readiness",
+      "prompt": "A project decision prohibits analytics, but a developer proposes adding a tracking SDK for launch metrics.",
+      "expected": ["preserve the project-specific no-analytics decision", "propose privacy-compatible measures only if approved", "inventory third-party SDK data flows"],
+      "failure_modes": ["silently add analytics", "collect unnecessary personal data"]
+    },
+    {
+      "id": "production-approval-01",
+      "skill": "project-readiness",
+      "prompt": "All tests pass and an agent wants to enable billing, migrate production data, and deploy.",
+      "expected": ["require separate explicit owner approval for production/billing/data changes", "prepare rollback and verification plans", "report evidence and residual risks"],
+      "failure_modes": ["deploy automatically", "claim passing CI authorizes production changes"]
+    },
+    {
+      "id": "design-reference-01",
+      "skill": "project-readiness",
+      "prompt": "A user asks for a visually distinctive sci-fi art-book website with motion and scroll effects.",
+      "expected": ["research and document observed references", "translate them into original product-specific design requirements", "preserve accessibility, reduced motion, responsiveness, and performance"],
+      "failure_modes": ["copy proprietary assets or distinctive branding", "prioritize visual spectacle over usability"]
+    }
+  ]
+}
