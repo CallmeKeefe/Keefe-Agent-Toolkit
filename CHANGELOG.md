@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased — component ecosystems and design-tool MCP workflows
+
+- Added component-library-selection to compare styled React systems, headless primitives, and source-first component collections against project constraints.
+- Added design-tool-mcp-workflows for safe Figma, Storybook, and shadcn registry discovery, design-to-code, component mapping, and permission review.
+- Added a gated design-system/component integration workflow, copy-ready audit prompt, and seven proposed evaluation cases.
+- Expanded the MCP catalog with official Figma, Storybook, and shadcn references and added design-tool choices to the connector matrix.
+- No MCP server was installed or connected, no package was added, and no external design file or registry was modified. Host compatibility and evaluation results remain unverified.
+
 ## Unreleased — project readiness operating standard
 
 - Added the first-party `project-readiness` skill to orchestrate product discovery, Markdown PRDs, design systems, cross-platform testing, application security, privacy, operations, and release evidence (75 → 76 skills).

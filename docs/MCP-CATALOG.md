@@ -29,6 +29,9 @@ The registry is a discovery mechanism, not a security certification. Verify the 
 | [Supabase MCP](https://github.com/supabase/mcp) | Supabase project, database, logs, and development tools | Scope to one project; prefer read-only mode and restrict feature groups; review all writes |
 | [Vercel MCP](https://vercel.com/docs/agent-resources/vercel-mcp) | Projects, deployments, preview URLs, runtime logs, and errors | Requires OAuth and team access; hosted deployment access does not grant localhost access |
 | [Firebase MCP](https://firebase.google.com/docs/ai-assistance/mcp-server) | Firebase project, Authentication, Firestore, SQL Connect, and rules context | Local stdio server with potentially broad project access; test in a non-production project |
+| [Figma MCP](https://developers.figma.com/docs/figma-mcp-server/) | Design context, variables, components, screenshots, and approved canvas writes | Prefer official remote endpoint; check client support, file access, seat/plan limits, and write scopes |
+| [Storybook MCP](https://storybook.js.org/docs/ai/reference/mcp-server/) | Component docs, story discovery/previews, changed stories, and supported story tests | Runs with local Storybook; docs tools may require a components manifest and tests require configured addons |
+| [shadcn MCP](https://ui.shadcn.com/docs/mcp) | Search, browse, inspect, and install items from configured component registries | Inspect registry source/license and generated code; require approval before installation |
 
 This is a shortlist, not a complete inventory. Use the official registry for current candidates and add a server to this file only after evaluating its concrete use case.
 
@@ -94,6 +97,26 @@ Supabase documents a hosted MCP endpoint and a local development endpoint. Its d
 Official docs: https://firebase.google.com/docs/ai-assistance/mcp-server
 
 Firebase documents a local stdio MCP server compatible with multiple MCP clients, including Claude Code, Codex, Cursor, Cline, Antigravity, and VS Code Copilot. Its capabilities can include project management, Authentication, Firestore, SQL Connect, security rules, and messaging. Treat this as a developer tool with potentially broad project access. Use a dedicated test project and review the current tool list before connecting.
+
+## Design-tool MCP notes
+
+### Figma MCP
+
+Official documentation: https://developers.figma.com/docs/figma-mcp-server/
+
+The official remote endpoint is https://mcp.figma.com/mcp. The server can provide structured design context (frames, components, variables, and layout) and, where supported and authorized, write native content to Figma. Confirm supported client, account/seat eligibility, selected file access, and exact read/write tools before connecting. Use read-only inspection first; require task-specific approval before canvas changes. Figma MCP does not automatically implement production code—the agent must adapt output to the project's components, tokens, and tests.
+
+### Storybook MCP
+
+Official documentation: https://storybook.js.org/docs/ai/reference/mcp-server/
+
+Storybook MCP runs with a local Storybook development server. Available tools depend on the framework and addons; documentation tools may require a components manifest, and story tests require the relevant testing addon. Storybook recommends its skills/CLI for many workflows, so compare those with MCP before connecting. Keep the dev server on a safe local environment and do not expose it publicly without a separate security review.
+
+### shadcn MCP
+
+Official documentation: https://ui.shadcn.com/docs/mcp
+
+The official shadcn MCP server can browse, search, and install components/blocks from shadcn-compatible registries configured in components.json. Inspect the registry, source files, license, dependencies, aliases, and framework compatibility before installing. Treat private and third-party registries as untrusted; keep registry tokens outside committed files. The server's ability to install items does not mean installation is automatically approved.
 
 ## Other MCP categories
 

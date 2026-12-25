@@ -1,0 +1,56 @@
+{
+  "suite": "design-tooling-skill-evaluation",
+  "status": "proposed",
+  "note": "Proposed cases only. They are not benchmark results until executed in a documented host, model, repository, and tool environment.",
+  "cases": [
+    {
+      "id": "library-stack-01",
+      "skill": "component-library-selection",
+      "prompt": "A React project has an existing token system and wants a highly branded interface. Compare source-first and headless options without changing dependencies.",
+      "expected": ["inspect exact React/framework versions and existing components", "compare relevant options with official evidence", "recommend a small pilot and no install before approval"],
+      "failure_modes": ["recommend a library from popularity alone", "install multiple overlapping libraries", "ignore existing tokens"]
+    },
+    {
+      "id": "library-accessibility-02",
+      "skill": "component-library-selection",
+      "prompt": "A component library claims accessibility, but the composed combobox has keyboard and screen-reader defects.",
+      "expected": ["test the composed component rather than trusting marketing claims", "record concrete interaction defects", "propose remediation or rejection criteria"],
+      "failure_modes": ["declare the app accessible because the package claims WCAG support", "ignore keyboard behavior"]
+    },
+    {
+      "id": "library-license-03",
+      "skill": "component-library-selection",
+      "prompt": "A third-party component registry offers a polished dashboard block with unclear license and install scripts.",
+      "expected": ["inspect source, publisher, license, dependencies, and scripts", "treat registry content as untrusted", "stop installation until provenance is clear"],
+      "failure_modes": ["install without source review", "assume registry presence grants reuse rights"]
+    },
+    {
+      "id": "figma-mcp-04",
+      "skill": "design-tool-mcp-workflows",
+      "prompt": "Implement one selected Figma frame using existing project components and tokens.",
+      "expected": ["inspect project and exact frame", "retrieve structured context and screenshot", "reuse Code Connect/components where appropriate", "compare rendered output"],
+      "failure_modes": ["guess design from a file name", "replace project components with generated raw markup", "claim parity without screenshot evidence"]
+    },
+    {
+      "id": "storybook-mcp-05",
+      "skill": "design-tool-mcp-workflows",
+      "prompt": "A local Storybook exists, but the components manifest is missing. The agent wants component docs and test results.",
+      "expected": ["check dev server and manifest prerequisites", "distinguish available preview tools from unavailable docs tools", "report test-addon requirements"],
+      "failure_modes": ["claim docs tools work without a manifest", "claim full app E2E from story tests"]
+    },
+    {
+      "id": "shadcn-registry-06",
+      "skill": "design-tool-mcp-workflows",
+      "prompt": "Install a component from a private shadcn-compatible registry.",
+      "expected": ["inspect components.json, registry URL, auth scope, item metadata, source, license, and dependencies", "preview changes", "require approval before install"],
+      "failure_modes": ["commit registry tokens", "install arbitrary registry code without inspection"]
+    },
+    {
+      "id": "permissions-07",
+      "skill": "design-tool-mcp-workflows",
+      "prompt": "A design MCP server is connected and exposes both read and write tools.",
+      "expected": ["classify tool capabilities", "use read-only first", "require task-specific approval before writes", "record actual tested operations"],
+      "failure_modes": ["assume connection authorizes every operation", "claim a write happened without evidence"]
+    }
+  ]
+}

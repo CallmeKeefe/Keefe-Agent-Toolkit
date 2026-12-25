@@ -1,6 +1,6 @@
 # Skills Index
 
-All **76 skills** in this directory are first-party procedures authored for this toolkit. They are concise playbooks, not executable tools and not guarantees of correctness.
+All **78 skills** in this directory are first-party procedures authored for this toolkit. They are concise playbooks, not executable tools and not guarantees of correctness.
 
 | Skill | Use it when |
 |---|---|
@@ -22,6 +22,7 @@ All **76 skills** in this directory are first-party procedures authored for this
 | browser-automation-qa | Testing browser journeys, responsive UI, accessibility, network, and regression behavior |
 | browser-devtools-diagnostics | Diagnosing DOM, CSS, console, network, performance, and responsive issues with DevTools |
 | code-review | Independently reviewing code changes for correctness, regressions, security, and maintainability |
+| component-library-selection | Evaluating UI component libraries, headless primitives, source-first collections, and adoption trade-offs |
 | connector-integration-engineering | Evaluating and integrating services through APIs, native connectors, OAuth, webhooks, and MCP |
 | context-and-memory | Managing long-running agent work, durable project memory, retrieval, and handoffs |
 | context-integrity-watchdog | Detecting context loss, memory drift, unsupported claims, and recovering from evidence |
@@ -32,6 +33,7 @@ All **76 skills** in this directory are first-party procedures authored for this
 | design-reference-research | Researching product interfaces and turning observed patterns into original requirements |
 | design-system-audit | Auditing tokens, components, states, accessibility, and system consistency |
 | design-system-architecture | Creating accessible tokens, reusable components, patterns, documentation, and governance |
+| design-tool-mcp-workflows | Safely using Figma, Storybook, and component-registry MCP workflows |
 | dependency-supply-chain-review | Reviewing packages, lockfiles, vulnerabilities, licenses, and build-chain risk |
 | dependency-vulnerability-scanning | Scanning supported manifests, lockfiles, SBOMs, and containers for known vulnerabilities |
 | documentation-quality | Checking technical documentation against source code and supported versions |
