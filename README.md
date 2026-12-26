@@ -117,7 +117,7 @@ Frontend architecture, backend architecture, API contracts, database design, deb
 Prompt engineering, prompt libraries, role prompts, model routing, context/memory, harness engineering, multi-agent orchestration, MCP server development, connectors, and host extensions.
 
 ### Deliver and govern changes
-Autonomous task-to-PR delivery, independent SHA-pinned audits, merge policy evaluation, approval-aware automation, and post-merge verification.
+Autonomous task-to-PR delivery, independent SHA-pinned audits, merge policy evaluation, approval-aware automation, and post-merge verification. See the [Agent Merge Policy](docs/AGENT-MERGE-POLICY.md) and [example opt-in policy](examples/agent-merge-policy.example.yml); autonomous merging is not enabled by default.
 
 ### Protect users and systems
 Authentication, authorization, XSS, SQL injection, input validation, HTTP headers, API security, LLM application security, prompt injection, dependency scanning, CI/CD supply chain, privacy, and incident response.

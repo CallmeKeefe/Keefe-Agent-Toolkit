@@ -6,6 +6,7 @@
 - Added a stateful autonomous PR lifecycle workflow and a PR Maintainer specialist role (20 → 21 workflows; 19 → 20 agents).
 - Added evaluation cases for stale heads, failed checks, human approval requirements, policy tampering, high-risk changes, prompt injection, permission denial, and post-merge verification.
 - Defined guarded autonomy: default Manual; autonomous merge is allowed only by a valid policy already present on the target branch, and never overrides GitHub branch protection or required human approvals.
+- Added an opt-in merge-policy contract and example configuration; no active policy was installed in this repository.
 - No auto-merge GitHub Action, repository permission change, branch-protection change, or production integration was enabled. Evaluation runs and host compatibility tests remain pending.
 
 
