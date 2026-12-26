@@ -12,8 +12,8 @@ All **82 skills** in this directory are first-party procedures authored for this
 | api-design-contracts | Designing versioned API schemas, errors, compatibility, pagination, and contract tests |
 | api-integration-review | Reviewing external API authentication, schemas, privacy, reliability, and errors |
 | api-security-review | Reviewing REST, GraphQL, webhook, and service APIs for authentication, authorization, validation, rate limits, and data exposure |
-| autonomous-pr-delivery | Delivering an authorized task through isolated implementation, verification, independent review, and PR creation |
 | architecture-decision-records | Recording technical decisions, alternatives, status, consequences, and review triggers |
+| autonomous-pr-delivery | Delivering an authorized task through isolated implementation, verification, independent review, and PR creation |
 | authentication-session-security | Reviewing login, password storage, MFA, account recovery, and session lifecycle |
 | authorization-access-control | Enforcing server-side permissions, ownership, tenant isolation, and least privilege |
 | backend-architecture | Designing reliable backend boundaries, data flows, resilience, security, and operations |
