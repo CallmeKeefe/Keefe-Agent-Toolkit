@@ -1,6 +1,6 @@
 # Skills Index
 
-All **78 skills** in this directory are first-party procedures authored for this toolkit. They are concise playbooks, not executable tools and not guarantees of correctness.
+All **82 skills** in this directory are first-party procedures authored for this toolkit. They are concise playbooks, not executable tools and not guarantees of correctness.
 
 | Skill | Use it when |
 |---|---|
@@ -13,6 +13,7 @@ All **78 skills** in this directory are first-party procedures authored for this
 | api-integration-review | Reviewing external API authentication, schemas, privacy, reliability, and errors |
 | api-security-review | Reviewing REST, GraphQL, webhook, and service APIs for authentication, authorization, validation, rate limits, and data exposure |
 | architecture-decision-records | Recording technical decisions, alternatives, status, consequences, and review triggers |
+| autonomous-pr-delivery | Delivering an authorized task through isolated implementation, verification, independent review, and PR creation |
 | authentication-session-security | Reviewing login, password storage, MFA, account recovery, and session lifecycle |
 | authorization-access-control | Enforcing server-side permissions, ownership, tenant isolation, and least privilege |
 | backend-architecture | Designing reliable backend boundaries, data flows, resilience, security, and operations |
@@ -42,6 +43,7 @@ All **78 skills** in this directory are first-party procedures authored for this
 | factuality-and-citation-audit | Auditing AI outputs for unsupported claims, fabricated citations, source mismatch, and uncertainty gaps |
 | frontend-architecture | Designing maintainable frontend structure, rendering, state, routing, performance, and accessibility |
 | frontend-design-review | Reviewing visual hierarchy, interaction, consistency, responsiveness, and accessibility |
+| harness-engineering | Engineering agent context, tools, state, permissions, runtime, observability, recovery, and evaluation |
 | http-security-headers | Reviewing CSP, HSTS, cookies, CORS, caching, and HTTP response security headers |
 | implementation-and-tests | Implementing an approved change in small, testable steps |
 | input-validation-output-encoding | Defining server-side validation, safe file handling, size limits, and context-aware encoding |
@@ -53,6 +55,8 @@ All **78 skills** in this directory are first-party procedures authored for this
 | observability-and-tracing | Designing logs, metrics, traces, alerts, and privacy-aware telemetry |
 | open-source-maintainer | Preparing contributor workflows, issue triage, PR review, and release hygiene |
 | performance-audit | Measuring frontend/backend performance and identifying evidence-backed bottlenecks |
+| pull-request-audit | Independently auditing exact PR diffs, checks, reviews, and merge requirements |
+| pull-request-merge | Enforcing authorization, risk, exact-head, repository rules, and post-merge verification |
 | portfolio-ai-provenance | Reviewing AI contribution records and provenance in portfolio projects |
 | portfolio-cross-platform-qa | Auditing portfolio project behavior across supported platforms and devices |
 | portfolio-engineering-audit | Auditing portfolio repositories for engineering quality and delivery evidence |

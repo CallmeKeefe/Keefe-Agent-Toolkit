@@ -1,0 +1,58 @@
+# Example only. Copy to .github/agent-merge-policy.yml on the target branch
+# only after the repository owner explicitly chooses guarded autonomous merging.
+# This file is not active in the toolkit repository.
+schema_version: 1
+mode: guarded-autonomous
+
+target_branches:
+  - main
+
+# Start narrowly. Extend only after real evaluations and maintainer review.
+allowed_change_classes:
+  - documentation
+  - tests
+  - low-risk-code
+
+limits:
+  max_changed_files: 20
+  max_changed_lines: 500
+
+requirements:
+  checks_must_pass: true
+  checks_must_match_head_sha: true
+  independent_read_only_review: true
+  all_review_threads_resolved: true
+  no_blocking_findings: true
+  exact_head_sha_before_merge: true
+  branch_protection_must_be_satisfied: true
+
+merge:
+  method: squash
+
+# These paths/classes always require human maintainer approval.
+human_approval_required_for:
+  - authentication
+  - authorization
+  - secrets
+  - cryptography
+  - payments
+  - personal-data
+  - security-controls
+  - ci-workflows
+  - infrastructure
+  - deployment
+  - database-migrations
+  - destructive-data-changes
+  - branch-protection
+  - repository-permissions
+  - material-dependency-changes
+
+deny_paths:
+  - ".github/workflows/**"
+  - ".github/agent-merge-policy.yml"
+  - "infra/**"
+  - "terraform/**"
+  - "migrations/**"
+
+# GitHub branch protection, rulesets, required approvals, and merge queues
+# remain authoritative. This policy cannot override them.

@@ -23,6 +23,7 @@ Role files define responsibilities and boundaries. They are not autonomous permi
 | Task Router | task-router.md | Select the best workflow, tools, provider, and smallest effective agent team (read-only) |
 | Design Researcher | design-researcher.md | Research product references and synthesize original design requirements |
 | Browser QA Engineer | browser-qa-engineer.md | Verify authorized local and hosted journeys with browser evidence |
+| PR Maintainer | pr-maintainer.md | Coordinate evidence-based PR delivery, independent audit, policy-gated merge, and post-merge verification |
 
 ## Orchestration
 
