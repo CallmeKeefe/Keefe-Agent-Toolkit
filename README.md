@@ -33,9 +33,9 @@ This repository provides a structured alternative:
 
 | Layer | Contents | Purpose |
 |---|---|---|
-| **Skills** | 78 first-party Agent Skills | Reusable procedures for product, UX, engineering, security, AI, and operations |
-| **Agents** | 19 specialist role prompts, including a lead orchestrator | Bounded planner, researcher, architect, implementer, UX, backend, integration, QA, and reviewer roles |
-| **Workflows** | 20 ordered playbooks | Repeatable paths from user request to verified delivery |
+| **Skills** | 82 first-party Agent Skills | Reusable procedures for product, UX, engineering, security, AI, and operations |
+| **Agents** | 20 specialist role prompts, including a lead orchestrator | Bounded planner, researcher, architect, implementer, UX, backend, integration, QA, and reviewer roles |
+| **Workflows** | 21 ordered playbooks | Repeatable paths from user request to verified delivery |
 | **Prompt library** | Copy-ready prompt templates | Consistent briefs, audits, reviews, and integration decisions |
 | **MCP catalog** | Curated MCP server references and examples | External tools and data, with permission and provenance guidance |
 | **Connector matrix** | Native connectors, APIs, MCP, and CLI | Select the right integration for the actual task |
@@ -75,6 +75,8 @@ Do not load the entire library into every session. Pick the smallest useful set.
 | Preserve context and detect drift | `context-integrity-watchdog`, `context-and-memory`, `context-auditor` role |
 | Coordinate parallel work | `multi-agent-orchestration`, `orchestrator` role, adaptive agent delivery workflow |
 | Test local/hosted apps | `deployment-environment-testing`, `browser-devtools-diagnostics`, `browser-automation-qa`, `test-strategy-design` |
+| Deliver and audit PRs | `autonomous-pr-delivery`, `pull-request-audit`, `pull-request-merge`, PR Maintainer role |
+| Engineer agent runtimes | `harness-engineering`, `agent-harness-testing`, `ai-system-evaluation` |
 | Ship safely | `test-strategy-design`, `code-review`, `release-readiness` |
 
 ### 3. Install selectively
@@ -112,7 +114,10 @@ Information architecture, interaction states, design tokens, design systems, acc
 Frontend architecture, backend architecture, API contracts, database design, debugging, testing, release engineering, and documentation.
 
 ### Extend agent capability
-Prompt engineering, prompt libraries, role prompts, model routing, context/memory, multi-agent orchestration, MCP server development, connectors, and host extensions.
+Prompt engineering, prompt libraries, role prompts, model routing, context/memory, harness engineering, multi-agent orchestration, MCP server development, connectors, and host extensions.
+
+### Deliver and govern changes
+Autonomous task-to-PR delivery, independent SHA-pinned audits, merge policy evaluation, approval-aware automation, and post-merge verification.
 
 ### Protect users and systems
 Authentication, authorization, XSS, SQL injection, input validation, HTTP headers, API security, LLM application security, prompt injection, dependency scanning, CI/CD supply chain, privacy, and incident response.
