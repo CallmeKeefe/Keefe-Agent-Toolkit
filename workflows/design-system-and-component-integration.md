@@ -13,7 +13,8 @@ Use when selecting a component library, connecting a design tool, or implementin
 
 ## Phase 1 — Component ecosystem decision
 
-- Load `component-library-selection`, `design-system-architecture`, `design-system-audit`, and `accessibility-audit`.
+- Load `ui-library-research-and-selection`, `component-library-selection`, `design-system-architecture`, `design-system-audit`, and `accessibility-audit`.
+- Use the dated UI library catalogue as a discovery shortlist, then verify primary documentation and item-level licenses for the exact candidate.
 - Compare only relevant styled systems, headless primitives, and source-first collections.
 - Verify current documentation, version compatibility, license, maintenance, accessibility behavior, SSR/RSC support, theming, bundle impact, and migration cost.
 - Recommend one primary approach and a small pilot; avoid overlapping dependencies.

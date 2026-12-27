@@ -1,6 +1,6 @@
 # Skills Index
 
-All **89 skills** in this directory are first-party procedures authored for this toolkit. They are concise playbooks, not executable tools and not guarantees of correctness.
+All **91 skills** in this directory are first-party procedures authored for this toolkit. They are concise playbooks, not executable tools and not guarantees of correctness.
 
 | Skill | Use it when |
 |---|---|
@@ -53,6 +53,7 @@ All **89 skills** in this directory are first-party procedures authored for this
 | implementation-and-tests | Implementing an approved change in small, testable steps |
 | input-validation-output-encoding | Defining server-side validation, safe file handling, size limits, and context-aware encoding |
 | interaction-design | Designing accessible interaction patterns, states, feedback, navigation, and error recovery |
+| interface-craft-and-visual-quality | Applying consistent visual hierarchy, platform-aware UI craft, responsive layouts, and rendered-interface verification |
 | llm-application-security | Reviewing RAG and tool-using AI applications for prompt injection, data leakage, and excessive agency |
 | load-testing-and-capacity-planning | Modeling authorized workloads, performance tests, SLOs, and capacity limits |
 | mcp-server-development | Designing and testing MCP servers with safe tool contracts and least-privilege access |
@@ -90,6 +91,7 @@ All **89 skills** in this directory are first-party procedures authored for this
 | threat-modeling | Identifying assets, trust boundaries, abuse cases, mitigations, and residual risks |
 | token-budget-audit | Diagnosing and reducing token usage without sacrificing correctness |
 | tool-discovery-and-permissions | Evaluating tools, MCP servers, plugins, permissions, provenance, and privacy |
+| ui-library-research-and-selection | Researching and comparing current UI libraries, design systems, motion, effects, and chart components |
 | user-intent-and-requirements | Converting ambiguous requests into goals, constraints, acceptance criteria, and safe next steps |
 | ux-research-usability | Planning user research, usability tests, and evidence-based UX improvements |
 | xss-prevention | Preventing reflected, stored, and DOM-based XSS through safe rendering and encoding |

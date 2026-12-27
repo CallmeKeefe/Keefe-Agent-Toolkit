@@ -33,7 +33,7 @@ This repository provides a structured alternative:
 
 | Layer | Contents | Purpose |
 |---|---|---|
-| **Skills** | 89 first-party Agent Skills | Reusable procedures for product, UX, engineering, security, AI, and operations |
+| **Skills** | 91 first-party Agent Skills | Reusable procedures for product, UX, engineering, security, AI, and operations |
 | **Agents** | 20 specialist role prompts, including a lead orchestrator | Bounded planner, researcher, architect, implementer, UX, backend, integration, QA, and reviewer roles |
 | **Workflows** | 22 ordered playbooks | Repeatable paths from user request to verified delivery |
 | **Prompt library** | Copy-ready prompt templates | Consistent briefs, audits, reviews, and integration decisions |
@@ -44,7 +44,7 @@ This repository provides a structured alternative:
 | **Security pipeline** | Metadata validation, static hygiene checks, SkillSpector, OSV scanning | Best-effort checks with explicit scope and limitations |
 | **Governance** | Contribution, provenance, licensing, evaluation, and security policies | Make the toolkit reviewable and community-friendly |
 
-See [Skills](skills/README.md), [Agents](agents/README.md), [Workflows](workflows/README.md), and [Prompts](prompts/README.md) for the indexes. Start a new project or prepare an existing one for testing with the [Project Readiness skill](skills/project-readiness/SKILL.md), [workflow](workflows/project-readiness.md), and [copy-ready prompt](prompts/project-launch-and-readiness-audit.md). For UI library and design-tool choices, see [Component Library Selection](skills/component-library-selection/SKILL.md), [Design Tool MCP Workflows](skills/design-tool-mcp-workflows/SKILL.md), and the [design-system integration workflow](workflows/design-system-and-component-integration.md).
+See [Skills](skills/README.md), [Agents](agents/README.md), [Workflows](workflows/README.md), and [Prompts](prompts/README.md) for the indexes. Start a new project or prepare an existing one for testing with the [Project Readiness skill](skills/project-readiness/SKILL.md), [workflow](workflows/project-readiness.md), and [copy-ready prompt](prompts/project-launch-and-readiness-audit.md). For UI craft standards and UI library/design-tool choices, see [Interface Craft and Visual Quality](skills/interface-craft-and-visual-quality/SKILL.md), [Interface Craft Standards](docs/INTERFACE-CRAFT-STANDARDS.md), [UI Library Research and Selection](skills/ui-library-research-and-selection/SKILL.md), the [curated UI library catalogue](docs/UI-LIBRARY-CATALOG.md), [Component Library Selection](skills/component-library-selection/SKILL.md), [Design Tool MCP Workflows](skills/design-tool-mcp-workflows/SKILL.md), and the [design-system integration workflow](workflows/design-system-and-component-integration.md).
 
 ## Quick start
 
@@ -64,6 +64,7 @@ Do not load the entire library into every session. Pick the smallest useful set.
 | Understand an unclear request | `user-intent-and-requirements`, `product-discovery` |
 | Plan a new feature or launch | `project-readiness`, `repo-reconnaissance`, `plan-before-build`, `product-discovery` |
 | Research and improve UI/UX | `ux-research-usability`, `design-reference-research`, `design-critique-iteration`, `design-system-audit`, `interaction-design`, `design-system-architecture`, `accessibility-audit` |
+| Audit visual craft and responsive UI | `interface-craft-and-visual-quality`, `frontend-design-review`, `responsive-mobile-qa`, `accessibility-audit` |
 | Choose or integrate UI components | `component-library-selection`, `design-tool-mcp-workflows`, `design-system-and-component-integration` |
 | Build frontend | `frontend-architecture`, `frontend-design-review`, `responsive-mobile-qa` |
 | Build and test backend/API | `backend-architecture`, `backend-integration-testing`, `asynchronous-job-processing`, `api-design-contracts`, `api-security-review` |
