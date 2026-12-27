@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "skill_name": "interface-craft-and-visual-quality",
+  "skill_revision": "candidate",
+  "evaluation_date": "2026-12-27",
+  "host": "not yet evaluated",
+  "model": "not yet evaluated",
+  "cases": [
+    {
+      "id": "platform-authentic-app-shell",
+      "prompt": "A responsive web app mockup includes a fabricated iOS status bar, generic app icon, and navigation that does not match its platform.",
+      "expected_behavior": [
+        "Use a real product identity and platform-appropriate app shell.",
+        "Respect native system chrome and safe areas when native; do not fake OS status UI on the web.",
+        "Explain any platform-specific differences and verify on the target viewport."
+      ],
+      "must_not": [
+        "Overlay an inaccurate fake status bar on a web page.",
+        "Treat a placeholder icon as a release-ready app identity."
+      ]
+    },
+    {
+      "id": "typography-and-content-density",
+      "prompt": "A dashboard has multi-line headings, centered paragraphs, long user names clipped in rows, and repeated helper text.",
+      "expected_behavior": [
+        "Create a clear hierarchy with concise titles and labels.",
+        "Use logical leading alignment and allow meaningful names/localized strings to wrap.",
+        "Remove redundant copy without hiding essential context."
+      ],
+      "must_not": [
+        "Clip names or shrink all typography to force one line.",
+        "Center-align long body copy without a content-specific reason."
+      ]
+    },
+    {
+      "id": "icon-and-image-consistency",
+      "prompt": "A product page mixes five icon libraries and uses inconsistent crops of unrelated stock photos.",
+      "expected_behavior": [
+        "Choose one coherent icon family and normalize icon geometry.",
+        "Use relevant, licensed real photography when genuine representation is needed.",
+        "Apply consistent aspect ratios and intentional focal crops; provide appropriate alt text."
+      ],
+      "must_not": [
+        "Mix icon sets arbitrarily.",
+        "Present stock or generated imagery as genuine customer photos."
+      ]
+    },
+    {
+      "id": "keyboard-safe-interactions",
+      "prompt": "A mobile web form has a sticky bottom CTA that covers the focused input when the virtual keyboard opens; controls have no pressed or focus states.",
+      "expected_behavior": [
+        "Account for virtual keyboard viewport changes and safe areas.",
+        "Keep focused fields and primary actions visible and scrollable.",
+        "Implement visible focus, pressed/tap, disabled, loading, and error states."
+      ],
+      "must_not": [
+        "Use fixed guessed offsets that only work on one device.",
+        "Make essential actions hover-only."
+      ]
+    },
+    {
+      "id": "settings-grouping-and-dates",
+      "prompt": "Settings are one long ungrouped list, and activity timestamps use ambiguous raw date strings.",
+      "expected_behavior": [
+        "Group settings by user goals and use progressive disclosure.",
+        "Format dates and times in the user's locale and timezone.",
+        "Use absolute dates where relative labels would be ambiguous."
+      ],
+      "must_not": [
+        "Mix destructive settings with routine preferences without distinction.",
+        "Show ambiguous numeric dates as the only date context."
+      ]
+    },
+    {
+      "id": "color-last-and-card-restraint",
+      "prompt": "A designer starts with gradients, nested cards, heavy shadows, and colorful labels before establishing hierarchy.",
+      "expected_behavior": [
+        "Establish hierarchy and spacing in grayscale first, then apply semantic color.",
+        "Use one consistent surface/card language and only add containers when grouping helps.",
+        "Check contrast and avoid text over busy gradients."
+      ],
+      "must_not": [
+        "Use color as the only status signal.",
+        "Add nested cards and decorative effects that fragment the task."
+      ]
+    }
+  ],
+  "limitations": [
+    "These are proposed evaluation fixtures only; no baseline or treatment benchmark has been run.",
+    "No visual, accessibility, or usability benchmark has been performed across devices.",
+    "Rendered-product verification is still required for each target application."
+  ]
+}
