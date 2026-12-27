@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased — CLI-Anything agent-native CLI integration
+
+- Added the first-party `cli-anything-agent-native` skill to discover existing agent-native CLIs with CLI-Hub and build/refine/test harnesses with the CLI-Anything methodology when justified (78 → 79 skills).
+- Added an optional CLI-Anything integration workflow and proposed evaluation cases.
+- Updated the skill index, README, plugin catalog, connector matrix, and source register.
+- Kept the ecosystem opt-in: no upstream plugin, CLI-Hub package, generated harness, or external integration was installed. Provenance, license, permissions, cost, and host compatibility must be reviewed per candidate; evaluation cases are proposed and not yet run.
+
+
 ## Unreleased — component ecosystems and design-tool MCP workflows
 
 - Added component-library-selection to compare styled React systems, headless primitives, and source-first component collections against project constraints.
