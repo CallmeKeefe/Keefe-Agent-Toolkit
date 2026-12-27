@@ -7,7 +7,7 @@ description: Research, compare, select, and govern UI component libraries, motio
 
 ## Purpose
 
-Use when a project needs a UI library shortlist, design-resource research, a comparison of component ecosystems, or a recommendation for which UI resources an AI coding agent should use. This skill complements `component-library-selection`: use that skill for the project's technical decision and adoption plan; use this one to research named candidates and maintain a current, source-attributed catalogue.
+Use when a project needs a UI library shortlist, design-resource research, a comparison of component ecosystems, or a recommendation for which UI resources an AI coding agent should use. This skill complements `component-library-selection`: use that skill for the project's technical decision and adoption plan; use this one to research named candidates and maintain a current, source-attributed catalogue. Pair it with `interface-craft-and-visual-quality` to turn a selected resource into a coherent, platform-aware, accessible interface and verify the rendered result.
 
 ## 1. Establish the project constraints first
 
