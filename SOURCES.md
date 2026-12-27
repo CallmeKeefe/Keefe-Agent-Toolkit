@@ -179,3 +179,14 @@ New first-party procedures in this change are independently authored. No third-p
 | [OpenAI Codex prompting guide](https://developers.openai.com/cookbook/examples/gpt-5/codex_prompting_guide) | Project instructions and compaction guidance | Linked only |
 
 These sources were reviewed for design patterns and linked only. No third-party skill text, agent definitions, source code, or plugin manifests were copied. Host-specific behavior must be rechecked against the installed version before use.
+
+
+## Agent-native CLI integration research (2026-12-27)
+
+| Source | Use | Redistribution |
+|---|---|---|
+| [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | CLI-Hub discovery/package management, harness-generation lifecycle, and agent-native CLI design | Linked only; no upstream source or skill files copied |
+| [CLI-Anything plugin documentation](https://github.com/HKUDS/CLI-Anything/tree/main/cli-anything-plugin) | Current plugin workflow, build/refine/test/validate lifecycle, and host-specific installation references | Linked only; re-check commands and manifests before use |
+| [CLI-Anything upstream skills](https://github.com/HKUDS/CLI-Anything/tree/main/skills) | Generated harness skill patterns and usage documentation | Linked only; no skill text copied |
+
+The first-party skill and workflow are independently authored guidance. Upstream package licenses and individual generated harness licenses must be reviewed separately before adoption or redistribution. Host compatibility and evaluation results are not claimed until tested.
