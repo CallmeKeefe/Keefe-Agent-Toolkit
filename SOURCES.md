@@ -2,6 +2,19 @@
 
 Last reviewed: **2026-12-20**. The license revision SHAs below identify the exact root LICENSE blobs inspected through the GitHub repository integration. They are not immutable release pins for the whole project. Re-check the exact file, commit, nested licenses, and dependencies before redistributing any upstream material.
 
+## AI behavior, critical-thinking, and crisis-support references (checked 2026-12-28)
+
+| Source | Use | Evidence and limitations |
+|---|---|---|
+| [Sharma et al., Towards Understanding Sycophancy in Language Models, ICLR 2024](https://proceedings.iclr.cc/paper_files/paper/2024/file/0105f7972202c1d4fb817da9f21a9663-Paper-Conference.pdf) | Evidence for testing agreement-seeking behavior and preference-driven sycophancy | Peer-reviewed conference paper; findings apply to tested models/tasks and do not prove every persuasive model is inaccurate |
+| [Lee et al., The Impact of Generative AI on Critical Thinking, CHI 2025](https://doi.org/10.1145/3706598.3713778) | Cognitive offloading and human critical-thinking evaluation | Survey of 319 knowledge workers and 936 examples; self-reported/observational associations, not a causal result for all users or students |
+| [World Health Organization — Suicide Q&A](https://www.who.int/news-room/questions-and-answers/item/suicide) | Non-judgmental support, health-worker connection, and urgent safety guidance | Official public-health guidance; not a substitute for local clinical/emergency protocols |
+| [Indonesia Ministry of Health — Healing119 information](https://kemkes.go.id/id/wamenkes-dante-ajak-masyarakat-kenali-gejala-gangguan-jiwa) | Current Indonesian support route: 119 extension 8 and Healing119 | Official Kemenkes source checked 2026-12-28; describes free initial support and morning-to-evening operations, so do not claim 24/7 availability |
+| [Indonesia Directorate General of Primary and Community Health — Healing119 access](https://kesprimkom.kemkes.go.id/konten/146/151/0/cegah-bunuh-diri-dukung-kesehatan-jiwa-kenali-layanan-healing119-id) | Service scope, phone access, and web/WhatsApp channel | Official ministry directorate source; re-check live availability, hours, and channel before production use |
+| [Healing119 official website](https://healing119.id/) | Service entry point for current access details | Official service site; verify before each production release; availability can change |
+
+These sources inform original first-party guidance. No study text, WHO guidance passages, or government content is copied into the skill. Local hotline information is a time-sensitive reference, not a hardcoded universal escalation mechanism.
+
 ## How this toolkit uses sources
 
 The current release does **not** copy upstream skill folders, scripts, plugin manifests, MCP server code, or documentation passages. It contains original procedures informed by public standards and upstream project documentation. Links below identify discovery sources, standards, and installation guidance.
