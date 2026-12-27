@@ -33,7 +33,7 @@ This repository provides a structured alternative:
 
 | Layer | Contents | Purpose |
 |---|---|---|
-| **Skills** | 84 first-party Agent Skills | Reusable procedures for product, UX, engineering, security, AI, and operations |
+| **Skills** | 89 first-party Agent Skills | Reusable procedures for product, UX, engineering, security, AI, and operations |
 | **Agents** | 20 specialist role prompts, including a lead orchestrator | Bounded planner, researcher, architect, implementer, UX, backend, integration, QA, and reviewer roles |
 | **Workflows** | 22 ordered playbooks | Repeatable paths from user request to verified delivery |
 | **Prompt library** | Copy-ready prompt templates | Consistent briefs, audits, reviews, and integration decisions |
@@ -66,7 +66,8 @@ Do not load the entire library into every session. Pick the smallest useful set.
 | Research and improve UI/UX | `ux-research-usability`, `design-reference-research`, `design-critique-iteration`, `design-system-audit`, `interaction-design`, `design-system-architecture`, `accessibility-audit` |
 | Choose or integrate UI components | `component-library-selection`, `design-tool-mcp-workflows`, `design-system-and-component-integration` |
 | Build frontend | `frontend-architecture`, `frontend-design-review`, `responsive-mobile-qa` |
-| Build and test backend/API | `backend-architecture`, `backend-integration-testing`, `api-design-contracts`, `api-security-review` |
+| Build and test backend/API | `backend-architecture`, `backend-integration-testing`, `asynchronous-job-processing`, `api-design-contracts`, `api-security-review` |
+| Improve data and runtime performance | `caching-strategy-design`, `database-performance-optimization`, `performance-audit`, `load-testing-and-capacity-planning`, `horizontal-scaling-and-resilience` |
 | Connect a service | `connector-integration-engineering`, `tool-discovery-and-permissions` |
 | Develop an MCP server | `mcp-server-development`, `agent-harness-testing` |
 | Build agent-native CLI workflows | `cli-anything-agent-native`, CLI-Hub, CLI-Anything integration workflow |
@@ -112,7 +113,7 @@ Intent discovery, product discovery, requirements, scope control, user research,
 Information architecture, interaction states, design tokens, design systems, accessibility, responsive behavior, visual QA, and performance.
 
 ### Build the system
-Frontend architecture, backend architecture, API contracts, database design, debugging, testing, release engineering, and documentation.
+Frontend architecture, backend architecture, API contracts, database design and optimization, caching, asynchronous job processing, load testing, capacity planning, horizontal scaling, debugging, testing, release engineering, and documentation.
 
 ### Extend agent capability
 Prompt engineering, prompt libraries, role prompts, model routing, context/memory, harness engineering, multi-agent orchestration, agent-native CLI engineering, MCP server development, connectors, and host extensions.
