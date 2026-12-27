@@ -231,3 +231,24 @@ The `purple-team-security-engineering` skill is independently authored defensive
 | [AWS Builders' Library: Avoiding insurmountable queue backlogs](https://aws.amazon.com/builders-library/avoiding-insurmountable-queue-backlogs/) | Queue age, backpressure, and backlog management | Linked only; no text copied |
 
 These first-party skills summarize design practices in original wording. References are linked only; no upstream text, code, tools, or assets were copied. Re-check engine, framework, and provider documentation versions before applying implementation-specific advice.
+
+
+## UI library research references (2026-12-27)
+
+| Source | Use | License/provenance note |
+|---|---|---|
+| [affectUI documentation](https://www.affectui.com/docs/introduction) | React components, screens, blocks, illustrations, and motion for AI products | Site identifies a free MIT subset and paid Pro content; verify each item |
+| [Libraries.dev introduction](https://libraries.dev/introduction) and [terms](https://libraries.dev/terms) | Focused visual-effect libraries and on-device UI models | Published npm libraries are MIT; Pro content/models have separate terms |
+| [Bencho about](https://bencho.dev/about) | Interactive React blocks and micro-interactions | Free blocks are MIT; Pro source/MCP are separately gated |
+| [BoardUI getting started](https://www.boardui.com/getting-started) and [license](https://www.boardui.com/license) | React dashboard and agent-interface design system | CLI is MIT; installed source has separate terms |
+| [beUI about](https://beui.dev/about) | Animated React/Next.js and React Native components | Free component source is MIT; Pro assets have separate terms |
+| [Transitions.dev introduction](https://transitions.dev/detail.html?doc=introduction) | Motion library, builder, skill, and motion-agent workflow | Verify item-level license and free/Pro boundary before copying |
+| [Arc UI documentation](https://uiarc.dev/docs) and [license](https://uiarc.dev/license) | Agent-oriented React components, blocks, and screens | Free source is MIT; Pro source has separate restrictions |
+| [Kobra Systems](https://kobra.systems) and [pricing](https://kobra.systems/pricing) | React components, motion, and interface sound | Paid component collection; review current terms and exact component rights |
+| [Evil Charts documentation](https://evilcharts.com/docs) | React chart components using Recharts or Apache ECharts | Site describes the collection as open source; exact package/repository license must be verified before reuse |
+| [shadcn/ui documentation](https://ui.shadcn.com/docs) | Source-first registry and component ownership model | Check registry item and dependency licenses individually |
+| [Base UI](https://base-ui.com/), [Radix](https://www.radix-ui.com/primitives), and [React Aria](https://react-spectrum.adobe.com/react-aria/components.html) | Accessible headless primitives and interaction behavior | Verify package licenses and supported versions at adoption time |
+| [Motion for React](https://motion.dev/docs/react) and [Storybook](https://storybook.js.org/docs) | Animation and component development/documentation workflows | Verify current package licenses, versions, and project fit |
+| [W3C WCAG 2.2](https://www.w3.org/TR/WCAG22/) | Accessibility criteria for the composed application | Standard reference; test actual implementation |
+
+The toolkit links to official documentation only and contains original selection guidance. No third-party component source, assets, MCP server, or premium material was copied or installed. Marketing claims are not treated as verified accessibility or performance results.
