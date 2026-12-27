@@ -33,9 +33,9 @@ This repository provides a structured alternative:
 
 | Layer | Contents | Purpose |
 |---|---|---|
-| **Skills** | 82 first-party Agent Skills | Reusable procedures for product, UX, engineering, security, AI, and operations |
+| **Skills** | 83 first-party Agent Skills | Reusable procedures for product, UX, engineering, security, AI, and operations |
 | **Agents** | 20 specialist role prompts, including a lead orchestrator | Bounded planner, researcher, architect, implementer, UX, backend, integration, QA, and reviewer roles |
-| **Workflows** | 21 ordered playbooks | Repeatable paths from user request to verified delivery |
+| **Workflows** | 22 ordered playbooks | Repeatable paths from user request to verified delivery |
 | **Prompt library** | Copy-ready prompt templates | Consistent briefs, audits, reviews, and integration decisions |
 | **MCP catalog** | Curated MCP server references and examples | External tools and data, with permission and provenance guidance |
 | **Connector matrix** | Native connectors, APIs, MCP, and CLI | Select the right integration for the actual task |
@@ -69,14 +69,15 @@ Do not load the entire library into every session. Pick the smallest useful set.
 | Build and test backend/API | `backend-architecture`, `backend-integration-testing`, `api-design-contracts`, `api-security-review` |
 | Connect a service | `connector-integration-engineering`, `tool-discovery-and-permissions` |
 | Develop an MCP server | `mcp-server-development`, `agent-harness-testing` |
+| Build agent-native CLI workflows | `cli-anything-agent-native`, CLI-Hub, CLI-Anything integration workflow |
+| Deliver and audit PRs | `autonomous-pr-delivery`, `pull-request-audit`, `pull-request-merge`, PR Maintainer role |
+| Engineer agent runtimes | `harness-engineering`, `agent-harness-testing`, `ai-system-evaluation` |
 | Create or improve prompts | `prompt-engineering`, `prompt-library-curation`, `skill-evaluation` |
 | Review security | `threat-modeling`, `security-review`, `llm-application-security` |
 | Route work and select the right team | `adaptive-agent-routing`, `model-routing`, `task-router` role |
 | Preserve context and detect drift | `context-integrity-watchdog`, `context-and-memory`, `context-auditor` role |
 | Coordinate parallel work | `multi-agent-orchestration`, `orchestrator` role, adaptive agent delivery workflow |
 | Test local/hosted apps | `deployment-environment-testing`, `browser-devtools-diagnostics`, `browser-automation-qa`, `test-strategy-design` |
-| Deliver and audit PRs | `autonomous-pr-delivery`, `pull-request-audit`, `pull-request-merge`, PR Maintainer role |
-| Engineer agent runtimes | `harness-engineering`, `agent-harness-testing`, `ai-system-evaluation` |
 | Ship safely | `test-strategy-design`, `code-review`, `release-readiness` |
 
 ### 3. Install selectively
@@ -114,7 +115,7 @@ Information architecture, interaction states, design tokens, design systems, acc
 Frontend architecture, backend architecture, API contracts, database design, debugging, testing, release engineering, and documentation.
 
 ### Extend agent capability
-Prompt engineering, prompt libraries, role prompts, model routing, context/memory, harness engineering, multi-agent orchestration, MCP server development, connectors, and host extensions.
+Prompt engineering, prompt libraries, role prompts, model routing, context/memory, harness engineering, multi-agent orchestration, agent-native CLI engineering, MCP server development, connectors, and host extensions.
 
 ### Deliver and govern changes
 Autonomous task-to-PR delivery, independent SHA-pinned audits, merge policy evaluation, approval-aware automation, and post-merge verification. See the [Agent Merge Policy](docs/AGENT-MERGE-POLICY.md) and [example opt-in policy](examples/agent-merge-policy.example.yml); autonomous merging is not enabled by default.

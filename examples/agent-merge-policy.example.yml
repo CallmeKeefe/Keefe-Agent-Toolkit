@@ -7,6 +7,9 @@ mode: guarded-autonomous
 target_branches:
   - main
 
+# Guarded autonomous merging is limited to same-repository PRs by default.
+allow_fork_prs: false
+
 # Start narrowly. Extend only after real evaluations and maintainer review.
 allowed_change_classes:
   - documentation
@@ -49,7 +52,14 @@ human_approval_required_for:
 
 deny_paths:
   - ".github/workflows/**"
+  - ".github/actions/**"
   - ".github/agent-merge-policy.yml"
+  - "CODEOWNERS"
+  - ".github/CODEOWNERS"
+  - "docs/CODEOWNERS"
+  - "AGENTS.md"
+  - "CLAUDE.md"
+  - "SECURITY.md"
   - "infra/**"
   - "terraform/**"
   - "migrations/**"

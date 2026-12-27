@@ -2,12 +2,21 @@
 
 ## Unreleased — harness engineering and autonomous PR lifecycle
 
-- Added four first-party skills: `harness-engineering`, `autonomous-pr-delivery`, `pull-request-audit`, and `pull-request-merge` (78 → 82 skills).
-- Added a stateful autonomous PR lifecycle workflow and a PR Maintainer specialist role (20 → 21 workflows; 19 → 20 agents).
+- Added four first-party skills: `harness-engineering`, `autonomous-pr-delivery`, `pull-request-audit`, and `pull-request-merge` (79 → 83 skills).
+- Added a stateful autonomous PR lifecycle workflow and a PR Maintainer specialist role (21 → 22 workflows; 19 → 20 agents).
 - Added evaluation cases for stale heads, failed checks, human approval requirements, policy tampering, high-risk changes, prompt injection, permission denial, and post-merge verification.
 - Defined guarded autonomy: default Manual; autonomous merge is allowed only by a valid policy already present on the target branch, and never overrides GitHub branch protection or required human approvals.
 - Added an opt-in merge-policy contract and example configuration; no active policy was installed in this repository.
 - No auto-merge GitHub Action, repository permission change, branch-protection change, or production integration was enabled. Evaluation runs and host compatibility tests remain pending.
+
+## Unreleased — CLI-Anything agent-native CLI integration
+
+## Unreleased — CLI-Anything agent-native CLI integration
+
+- Added the first-party `cli-anything-agent-native` skill to discover existing agent-native CLIs with CLI-Hub and build/refine/test harnesses with the CLI-Anything methodology when justified (78 → 79 skills).
+- Added an optional CLI-Anything integration workflow and proposed evaluation cases.
+- Updated the skill index, README, plugin catalog, connector matrix, and source register.
+- Kept the ecosystem opt-in: no upstream plugin, CLI-Hub package, generated harness, or external integration was installed. Provenance, license, permissions, cost, and host compatibility must be reviewed per candidate; evaluation cases are proposed and not yet run.
 
 
 ## Unreleased — component ecosystems and design-tool MCP workflows

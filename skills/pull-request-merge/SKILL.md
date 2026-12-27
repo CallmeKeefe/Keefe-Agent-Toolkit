@@ -24,6 +24,8 @@ High-risk PRs require authorized human maintainer approval. AI review cannot sat
 ## 3. Revalidate immediately before merge
 Verify: PR open and not draft; allowed target branch; base/head SHAs recorded; head equals independently audited SHA; diff unchanged since review; no Critical/High or unresolved blocking Medium findings; required checks successful for current head; required approvals and code-owner/latest-push reviews present; required threads resolved; no conflicts; freshness/merge-queue requirements met; repository policy and GitHub rules permit this exact merge; merge method is allowed.
 
+Re-read the target-branch policy at merge time. Apply the most restrictive of the policy recorded when the PR was opened and the current policy. If it has been tightened, changed to Manual, deleted, or become invalid, stop and request manual authorization.
+
 If any item is unavailable or ambiguous, stop. Do not bypass, dismiss, weaken, or edit protections to make the PR merge.
 
 ## 4. Execute with a race guard
@@ -32,7 +34,7 @@ Use GitHub's native merge or merge-queue path. Supply the exact audited head SHA
 Do not retry a rejected merge blindly. Refresh state, classify the rejection, and stop on changed code, missing approval, failed checks, or policy denial.
 
 ## 5. Verify after merge
-Fetch the PR again and confirm merged state; record merge commit SHA, method, timestamp, and target branch; verify target branch contains the merge commit; inspect post-merge CI/deployment status if available and authorized; run/request authorized smoke tests. Report follow-up/rollback guidance without automatically performing destructive rollback.
+Fetch the PR again and confirm merged state; record merge commit SHA, method, timestamp, and target branch; verify target branch contains the merge commit; inspect post-merge CI/deployment status if available and authorized; run/request authorized smoke tests. Report follow-up/rollback guidance; leave rollback execution to explicit human approval.
 
 ## Required output
 Authorization mode/source · risk class · PR/base/head SHAs · audit reference · required checks/approvals · blockers · merge method · merge result/SHA · post-merge verification · remaining risks.

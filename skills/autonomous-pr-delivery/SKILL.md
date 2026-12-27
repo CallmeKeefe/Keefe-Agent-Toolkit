@@ -10,7 +10,7 @@ Complete a bounded engineering task and produce a reviewable pull request with t
 
 ## 1. Intake and authorization
 1. Restate the requested outcome, acceptance criteria, scope, and non-goals.
-2. Read repository instructions (for example `AGENTS.md`, `CLAUDE.md`, contribution and security policies).
+2. Read repository instructions, beginning with [`AGENTS.md`](../../AGENTS.md), plus any host-specific guidance file present in the repository.
 3. Inspect default branch, current branch, working tree, open PRs, recent history, and existing implementation.
 4. Identify required tools, permissions, checks, and external effects.
 5. Stop if the task requires unavailable credentials, unclear destructive action, or unapproved production changes.

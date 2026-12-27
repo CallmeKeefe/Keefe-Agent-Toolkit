@@ -4,11 +4,18 @@
 Deliver a user-authorized task through a reviewable PR, then merge only when the separate merge gate authorizes it. Combines `harness-engineering`, `autonomous-pr-delivery`, `pull-request-audit`, and `pull-request-merge`.
 
 ## State machine
-`requested → scoped → planned → implementing → verifying → independent_review → pr_open → audit → merge_ready → merged → post_merge_verified`
+`requested → scoped → planned → implementing → verifying → pr_open → independent_review → audit → merge_ready → merged → post_merge_verified`
 
 Exception states: `blocked`, `failed`, `cancelled`, `approval_required`.
 
-Every transition records task ID, actor/agent, timestamp, branch, base/head SHA, evidence, and reason. Do not skip states or infer completion from a model response.
+Every transition records task ID, actor/agent, timestamp, branch, base/head SHA, evidence, and reason. The draft PR is opened after initial implementation/verification and before independent review. Do not skip required states.
+
+### Allowed loopbacks
+- `audit → implementing`: a finding requires a code or documentation fix; re-run affected verification and repeat independent review.
+- `merge_ready → independent_review`: the PR head, base, or diff changes after audit; discard stale evidence and re-audit the new exact SHA.
+- `merge_ready → approval_required`: policy or repository rules require a human decision.
+- `any nonterminal state → blocked`: required evidence, permissions, policy, or checks are unavailable.
+- After any head change, no previous audit or check evidence may authorize a merge unless GitHub confirms it applies to the exact new SHA.
 
 ## Phase A — Task contract and harness
 1. Read repository instructions and current state.
@@ -24,7 +31,7 @@ Every transition records task ID, actor/agent, timestamp, branch, base/head SHA,
 4. Capture exact commands/results; mark unavailable checks Not run or Blocked.
 5. Reconcile the diff with the task contract and preserve AI-use/authorship disclosures.
 
-## Phase C — Independent PR audit
+## Phase C — Open PR and independently audit
 1. Open a draft PR with accurate scope and evidence.
 2. Fetch current metadata, full diff, base/head SHAs, checks, reviews, and review threads.
 3. Have an independent read-only reviewer inspect the complete change.
@@ -35,7 +42,7 @@ Every transition records task ID, actor/agent, timestamp, branch, base/head SHA,
 ## Phase D — Merge gate
 1. Read merge policy from the target branch, not PR head.
 2. Classify risk and select Manual, Guarded autonomous, or Blocked mode.
-3. Re-fetch PR metadata and confirm exact audited head SHA.
+3. Re-fetch PR metadata and policy; confirm the exact audited head SHA and apply the most restrictive current policy.
 4. Verify checks, approvals, code-owner rules, conversation resolution, branch protection, and merge queue.
 5. If manual approval is required, request it and stop.
 6. If guarded autonomous mode is explicitly configured and every gate passes, merge through GitHub's native path with an expected-head race guard.
@@ -45,7 +52,7 @@ Every transition records task ID, actor/agent, timestamp, branch, base/head SHA,
 1. Fetch PR and verify merged state and merge commit SHA.
 2. Verify target branch and post-merge CI.
 3. Run authorized smoke checks where applicable.
-4. Record outcome, evidence, remaining risks, and rollback guidance.
+4. Record outcome, evidence, remaining risks, and rollback guidance; leave rollback execution to explicit human approval.
 5. Close the task only when post-merge verification is complete; otherwise report merged with post-merge verification blocked.
 
 ## Mandatory stop conditions

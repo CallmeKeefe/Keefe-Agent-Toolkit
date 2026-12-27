@@ -10,6 +10,7 @@ Reviewed: 2026-12-20. This is a decision guide, not a promise that every integra
 | MCP server | Standardized external tools and resources across compatible clients | Server trust, scopes, auth, and host compatibility must be reviewed |
 | Official SDK/API | Application-owned integration and precise control | Requires implementation, secret management, and maintenance |
 | CLI | Repeatable developer operations and concise output | Local execution and environment permissions |
+| Agent-native CLI ecosystem (CLI-Hub / CLI-Anything) | Discover existing harnesses or build a tested CLI interface for an application | Package provenance, license, filesystem/network scope, host compatibility, and destructive command gates |
 | Webhook/event | Asynchronous notifications and event-driven automation | Signature verification, retries, replay protection, and delivery guarantees |
 | File import/export | Offline or one-time transfer | Manual freshness and validation |
 
@@ -28,6 +29,12 @@ Reviewed: 2026-12-20. This is a decision guide, not a promise that every integra
 | Data systems | PostgreSQL, SQLite, warehouses | Querying, schema inspection, analytics | Read-only roles, PII, query cost, tenant isolation |
 | Observability | Sentry and platform logs/metrics | Error and performance investigation | Secret scrubbing, user data, retention |
 | Research | Exa, Tavily, Context7 | Web search, extraction, current docs | Query logging, provider terms, source quality |
+
+## Agent-native CLI selection
+
+Use [CLI-Hub](https://github.com/HKUDS/CLI-Anything) to discover and inspect existing harness CLIs when a project has a concrete repeated operation. Use the CLI-Anything harness-generation methodology only when no suitable CLI/API/SDK/native connector/MCP integration exists and a maintainable command interface is justified. These are optional tools, not a default dependency.
+
+Follow the [CLI-Anything Agent-Native skill](../skills/cli-anything-agent-native/SKILL.md): verify upstream source and license, inspect exact capabilities and permissions, run preflight, install only the required capability, and test in an isolated environment. Never bulk-install or infer host compatibility from a marketplace listing.
 
 ## Connector readiness checklist
 

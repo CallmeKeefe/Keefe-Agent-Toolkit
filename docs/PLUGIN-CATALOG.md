@@ -107,3 +107,18 @@ For coding-agent workflows, compare the following rather than installing overlap
 - **Vercel MCP:** https://vercel.com/docs/agent-resources/vercel-mcp — hosted deployment and runtime inspection; it does not provide local filesystem or localhost access.
 
 Recommended default for coding agents: Playwright CLI for routine repeatable browser tasks, Chrome DevTools MCP for deeper browser diagnostics, and Vercel MCP for authorized hosted deployment inspection. Do not configure two browser-control servers against the same persistent profile concurrently.
+
+
+## CLI-Anything and CLI-Hub
+
+[HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) provides two related but distinct capabilities:
+
+- **CLI-Hub** discovers, inspects, and manages existing agent-native CLI packages and capability sets.
+- **CLI-Anything plugin / harness methodology** helps build, refine, test, validate, document, and package a CLI harness for an application.
+- **Generated harness CLIs** are individual tools with their own licenses, dependencies, permissions, and compatibility constraints.
+
+Use the first-party [CLI-Anything Agent-Native skill](../skills/cli-anything-agent-native/SKILL.md) and [integration workflow](../workflows/cli-anything-integration.md). The skill is a guide; it does not install CLI-Hub or any upstream plugin.
+
+Upstream documents CLI-Hub installation with `pip install cli-anything-hub` and discovery/capability commands such as `cli-hub list`, `search`, `info`, `matrix list`, `can`, `matrix preflight`, and `matrix doctor`. Confirm exact options with the installed version's `--help` and current upstream documentation before execution.
+
+Do not assume the plugin's placeholder marketplace command is universally valid. Inspect the current plugin manifest, release, license, and host-specific installation instructions. Prefer linking to upstream; do not copy upstream code or skill text without a separate provenance and license review. Install only the required capability after approval and preflight.
