@@ -13,7 +13,7 @@ All **89 skills** in this directory are first-party procedures authored for this
 | api-integration-review | Reviewing external API authentication, schemas, privacy, reliability, and errors |
 | api-security-review | Reviewing REST, GraphQL, webhook, and service APIs for authentication, authorization, validation, rate limits, and data exposure |
 | architecture-decision-records | Recording technical decisions, alternatives, status, consequences, and review triggers |
-| asynchronous-job-processing |
+| asynchronous-job-processing | Designing durable background jobs, queues, retries, idempotency, and worker recovery |
 | authentication-session-security | Reviewing login, password storage, MFA, account recovery, and session lifecycle |
 | authorization-access-control | Enforcing server-side permissions, ownership, tenant isolation, and least privilege |
 | autonomous-pr-delivery | Delivering an authorized task through isolated implementation, verification, independent review, and PR creation |
@@ -22,7 +22,7 @@ All **89 skills** in this directory are first-party procedures authored for this
 | blue-team-detection-response | Designing security monitoring, alert triage, incident response, and recovery |
 | browser-automation-qa | Testing browser journeys, responsive UI, accessibility, network, and regression behavior |
 | browser-devtools-diagnostics | Diagnosing DOM, CSS, console, network, performance, and responsive issues with DevTools |
-| caching-strategy-design |
+| caching-strategy-design | Designing workload-appropriate caches, freshness, invalidation, and failure behavior |
 | cli-anything-agent-native | Discover, adopt, build, test, and maintain agent-native CLIs with CLI-Hub and CLI-Anything |
 | code-review | Independently reviewing code changes for correctness, regressions, security, and maintainability |
 | component-library-selection | Evaluating UI component libraries, headless primitives, source-first collections, and adoption trade-offs |
@@ -31,7 +31,7 @@ All **89 skills** in this directory are first-party procedures authored for this
 | context-integrity-watchdog | Detecting context loss, memory drift, unsupported claims, and recovering from evidence |
 | data-quality-analysis | Assessing freshness, completeness, validity, grain, duplicates, and bias in datasets |
 | database-design-review | Reviewing schemas, queries, access controls, migrations, retention, and backups |
-| database-performance-optimization |
+| database-performance-optimization | Diagnosing query and database bottlenecks with plans, metrics, and safe benchmarks |
 | debugging-root-cause | Reproducing defects, testing hypotheses, finding causes, and verifying minimal fixes |
 | dependency-supply-chain-review | Reviewing packages, lockfiles, vulnerabilities, licenses, and build-chain risk |
 | dependency-vulnerability-scanning | Scanning supported manifests, lockfiles, SBOMs, and containers for known vulnerabilities |
@@ -48,13 +48,13 @@ All **89 skills** in this directory are first-party procedures authored for this
 | frontend-architecture | Designing maintainable frontend structure, rendering, state, routing, performance, and accessibility |
 | frontend-design-review | Reviewing visual hierarchy, interaction, consistency, responsiveness, and accessibility |
 | harness-engineering | Designing agent runtime harnesses with explicit state, permissions, tools, traces, and recovery |
-| horizontal-scaling-and-resilience |
+| horizontal-scaling-and-resilience | Evaluating stateless scaling, capacity, backpressure, and graceful degradation |
 | http-security-headers | Reviewing CSP, HSTS, cookies, CORS, caching, and HTTP response security headers |
 | implementation-and-tests | Implementing an approved change in small, testable steps |
 | input-validation-output-encoding | Defining server-side validation, safe file handling, size limits, and context-aware encoding |
 | interaction-design | Designing accessible interaction patterns, states, feedback, navigation, and error recovery |
 | llm-application-security | Reviewing RAG and tool-using AI applications for prompt injection, data leakage, and excessive agency |
-| load-testing-and-capacity-planning |
+| load-testing-and-capacity-planning | Modeling authorized workloads, performance tests, SLOs, and capacity limits |
 | mcp-server-development | Designing and testing MCP servers with safe tool contracts and least-privilege access |
 | model-routing | Selecting models and reasoning effort using capability, cost, privacy, and verification needs |
 | multi-agent-orchestration | Leading dependency-aware parallel work across coding agents with task contracts, worktrees, independent review, and safe integration |
