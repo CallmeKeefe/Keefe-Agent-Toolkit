@@ -33,7 +33,7 @@ This repository provides a structured alternative:
 
 | Layer | Contents | Purpose |
 |---|---|---|
-| **Skills** | 83 first-party Agent Skills | Reusable procedures for product, UX, engineering, security, AI, and operations |
+| **Skills** | 84 first-party Agent Skills | Reusable procedures for product, UX, engineering, security, AI, and operations |
 | **Agents** | 20 specialist role prompts, including a lead orchestrator | Bounded planner, researcher, architect, implementer, UX, backend, integration, QA, and reviewer roles |
 | **Workflows** | 22 ordered playbooks | Repeatable paths from user request to verified delivery |
 | **Prompt library** | Copy-ready prompt templates | Consistent briefs, audits, reviews, and integration decisions |
@@ -73,7 +73,7 @@ Do not load the entire library into every session. Pick the smallest useful set.
 | Deliver and audit PRs | `autonomous-pr-delivery`, `pull-request-audit`, `pull-request-merge`, PR Maintainer role |
 | Engineer agent runtimes | `harness-engineering`, `agent-harness-testing`, `ai-system-evaluation` |
 | Create or improve prompts | `prompt-engineering`, `prompt-library-curation`, `skill-evaluation` |
-| Review security | `threat-modeling`, `security-review`, `llm-application-security` |
+| Review security | `threat-modeling`, `security-review`, `purple-team-security-engineering`, `llm-application-security` |
 | Route work and select the right team | `adaptive-agent-routing`, `model-routing`, `task-router` role |
 | Preserve context and detect drift | `context-integrity-watchdog`, `context-and-memory`, `context-auditor` role |
 | Coordinate parallel work | `multi-agent-orchestration`, `orchestrator` role, adaptive agent delivery workflow |
