@@ -32,7 +32,7 @@ Before any active validation, record:
 - Data-handling requirements, emergency contact, stop conditions, and rollback owner.
 - Whether the work is documentation/configuration review, tabletop exercise, synthetic-event exercise, or controlled lab/staging validation.
 
-If authorization, ownership, scope, or test limits are missing or ambiguous, do not interact with target systems. Continue only with architecture review, threat modeling, or a tabletop exercise. Do not expand scope when discovering adjacent assets.
+If any prerequisite is missing or ambiguous, stop active validation. Limit further assistance to a read-only review of configuration or architecture material the user has supplied; do not contact, probe, scan, or otherwise interact with target systems.
 
 ## 2. Define a defensive hypothesis
 
