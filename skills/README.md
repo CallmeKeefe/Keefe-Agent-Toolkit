@@ -1,6 +1,6 @@
 # Skills Index
 
-All **83 skills** in this directory are first-party procedures authored for this toolkit. They are concise playbooks, not executable tools and not guarantees of correctness.
+All **84 skills** in this directory are first-party procedures authored for this toolkit. They are concise playbooks, not executable tools and not guarantees of correctness.
 
 | Skill | Use it when |
 |---|---|
@@ -69,6 +69,7 @@ All **83 skills** in this directory are first-party procedures authored for this
 | prompt-library-curation | Building reusable prompt templates with typed variables, safe defaults, and evaluation |
 | pull-request-audit | Independently auditing exact PR diffs, checks, reviews, and merge requirements |
 | pull-request-merge | Determining merge eligibility and executing policy-compliant merges with exact-head protection |
+| purple-team-security-engineering | Pair authorized, non-destructive red/blue validation with prevention, firewall policy, detection, response, and remediation |
 | red-team-assessment | Planning authorized, bounded, non-destructive security assessments in labs or approved environments |
 | release-engineering | Preparing traceable, reproducible, recoverable software releases |
 | repo-reconnaissance | Inspecting an unfamiliar repository before editing or reviewing |
