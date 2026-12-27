@@ -190,3 +190,17 @@ These sources were reviewed for design patterns and linked only. No third-party 
 | [CLI-Anything upstream skills](https://github.com/HKUDS/CLI-Anything/tree/main/skills) | Generated harness skill patterns and usage documentation | Linked only; no skill text copied |
 
 The first-party skill and workflow are independently authored guidance. Upstream package licenses and individual generated harness licenses must be reviewed separately before adoption or redistribution. Host compatibility and evaluation results are not claimed until tested.
+
+
+## Harness engineering and autonomous PR lifecycle research (2026-12-26)
+
+| Source | Use | Redistribution |
+|---|---|---|
+| [AI Harness Engineering: A Runtime Substrate for Foundation-Model Software Agents](https://arxiv.org/abs/2605.13357) | Harness responsibilities, auditable execution episodes, and verification layers | Linked only |
+| [Harness-Bench: Measuring Harness Effects across Models in Realistic Agent Workflows](https://arxiv.org/abs/2605.27922) | Evaluating model-harness pairings with traces, outcomes, and validators | Linked only |
+| [GitHub ruleset available rules](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/available-rules-for-rulesets) | Required approvals, status checks, and repository merge constraints | Linked only |
+| [GitHub protected branches](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches) | Review, status, conversation-resolution, and merge-queue requirements | Linked only |
+| [GitHub secure use of pull_request_target](https://docs.github.com/en/actions/reference/security/securely-using-pull_request_target) | Risks of privileged PR automation and fork-controlled code | Linked only |
+| [GitHub merge queue](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/configuring-pull-request-merges/managing-a-merge-queue) | Queue-based integration and required merge-group checks | Linked only |
+
+The four new procedures are first-party guidance informed by these references. No third-party code or skill text was copied. Evaluation fixtures are proposed; no benchmark or host-compatibility claim is made.

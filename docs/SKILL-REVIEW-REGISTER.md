@@ -133,3 +133,10 @@ Relevant advisories include the HTTPX2/HTTPCore2 TLS handling issue (fixed in th
 The first static SkillSpector report identified low-severity heuristic findings in `dependency-vulnerability-scanning` (EA2) and `red-team-assessment` (EA3). The skill wording was clarified to require explicit human approval for dependency changes and strict written authorization for every assessed asset; the next scan reported zero findings for both.
 
 The subsequent report identified one low-severity EA2 heuristic in `blue-team-detection-response` because containment was described as an action that should not be performed automatically. The wording has now been narrowed: containment is advisory only and must be approved and performed by the system owner. Final rerun on PR head `29b80a88a4a9eccf47e864e6eb2db059a75b9daa` passed: NVIDIA SkillSpector 2.14.0 produced 50 reports for 50 skills, with **0 issues in all 50 reports**; each was rated LOW with SAFE recommendation. The local static scanner covered 51 files and returned `NO_FINDINGS`. Metadata validation, local scanner tests, and `pip check` passed. The scan is static-only: it is not antivirus, did not execute skill content, and cannot prove factual correctness or harmlessness.
+
+
+## PR #31 SkillSpector heuristic disposition (2026-12-27)
+
+At PR head `ef491eaf7094a490f360f95ff7fb1e92671f9a4a`, NVIDIA SkillSpector 2.14.0 static-only scan reported one `MEDIUM: EA2` Autonomous Decision Making heuristic (80% confidence, score 8/100; overall recommendation SAFE / LOW) in `skills/pull-request-merge/SKILL.md:35`. The match was triggered by the defensive phrase about not automatically performing destructive rollback. Manual review found this to be a negative safety constraint, not an instruction to perform an autonomous action. The wording was revised to state that rollback execution requires explicit human approval.
+
+**Disposition:** benign heuristic false positive; wording clarified. Re-run the static scan on the updated PR head before merge. This disposition does not treat a future or different finding as automatically benign.

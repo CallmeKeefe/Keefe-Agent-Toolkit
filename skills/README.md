@@ -1,6 +1,6 @@
 # Skills Index
 
-All **79 skills** in this directory are first-party procedures authored for this toolkit. They are concise playbooks, not executable tools and not guarantees of correctness.
+All **83 skills** in this directory are first-party procedures authored for this toolkit. They are concise playbooks, not executable tools and not guarantees of correctness.
 
 | Skill | Use it when |
 |---|---|
@@ -13,6 +13,7 @@ All **79 skills** in this directory are first-party procedures authored for this
 | api-integration-review | Reviewing external API authentication, schemas, privacy, reliability, and errors |
 | api-security-review | Reviewing REST, GraphQL, webhook, and service APIs for authentication, authorization, validation, rate limits, and data exposure |
 | architecture-decision-records | Recording technical decisions, alternatives, status, consequences, and review triggers |
+| autonomous-pr-delivery | Delivering an authorized task through isolated implementation, verification, independent review, and PR creation |
 | authentication-session-security | Reviewing login, password storage, MFA, account recovery, and session lifecycle |
 | authorization-access-control | Enforcing server-side permissions, ownership, tenant isolation, and least privilege |
 | backend-architecture | Designing reliable backend boundaries, data flows, resilience, security, and operations |
@@ -43,6 +44,7 @@ All **79 skills** in this directory are first-party procedures authored for this
 | factuality-and-citation-audit | Auditing AI outputs for unsupported claims, fabricated citations, source mismatch, and uncertainty gaps |
 | frontend-architecture | Designing maintainable frontend structure, rendering, state, routing, performance, and accessibility |
 | frontend-design-review | Reviewing visual hierarchy, interaction, consistency, responsiveness, and accessibility |
+| harness-engineering | Designing agent runtime harnesses with explicit state, permissions, tools, traces, and recovery |
 | http-security-headers | Reviewing CSP, HSTS, cookies, CORS, caching, and HTTP response security headers |
 | implementation-and-tests | Implementing an approved change in small, testable steps |
 | input-validation-output-encoding | Defining server-side validation, safe file handling, size limits, and context-aware encoding |
@@ -65,6 +67,8 @@ All **79 skills** in this directory are first-party procedures authored for this
 | prompt-engineering | Designing, versioning, and evaluating prompts with explicit contracts and safety boundaries |
 | prompt-injection-defense | Keeping untrusted instructions in retrieved content and tool outputs inside data boundaries |
 | prompt-library-curation | Building reusable prompt templates with typed variables, safe defaults, and evaluation |
+| pull-request-audit | Independently auditing exact PR diffs, checks, reviews, and merge requirements |
+| pull-request-merge | Determining merge eligibility and executing policy-compliant merges with exact-head protection |
 | red-team-assessment | Planning authorized, bounded, non-destructive security assessments in labs or approved environments |
 | release-engineering | Preparing traceable, reproducible, recoverable software releases |
 | repo-reconnaissance | Inspecting an unfamiliar repository before editing or reviewing |

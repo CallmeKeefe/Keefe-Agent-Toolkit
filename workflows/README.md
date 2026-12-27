@@ -22,6 +22,7 @@ Workflows are ordered procedures. Select one based on the task; do not run every
 | Extension release | extension-release.md | Validate host-specific extensions and their install/update lifecycle |
 | Adaptive agent delivery | adaptive-agent-delivery.md | Route tasks, size the team, preserve context, and verify multi-agent work |
 | Multi-agent delivery | multi-agent-delivery.md | Coordinate bounded parallel workers, worktrees, independent review, and human-controlled integration |
+| Autonomous PR lifecycle | autonomous-pr-lifecycle.md | Deliver, independently audit, and policy-gate a PR through post-merge verification |
 | Design/backend/browser-verified delivery | design-backend-browser-verified-delivery.md | Research, implement, and verify design/backend work in local and hosted environments |
 | Design-system and component integration | design-system-and-component-integration.md | Select UI libraries, connect design tools safely, map tokens/components, and verify implementation |
 
