@@ -9,6 +9,10 @@ description: Evaluate, select, adopt, and govern UI component libraries and prim
 
 Use when a project needs a UI component library, headless primitives, a source-first component collection, a design-system foundation, or a review of its existing component dependencies. Do not assume React or a specific library until repository reconnaissance confirms the stack.
 
+## Research handoff
+
+For a current, source-backed shortlist of named component, motion, visual-effect, and chart resources, load `ui-library-research-and-selection` and consult [the curated UI library catalogue](../../docs/UI-LIBRARY-CATALOG.md). Treat it as discovery input; re-verify current versions, licenses, and project compatibility before recommending or adopting anything.
+
 ## 1. Inspect before recommending
 
 1. Read project instructions, PRD, ADRs, package manifests, lockfiles, framework/runtime versions, styling approach, existing tokens, and component folders.
