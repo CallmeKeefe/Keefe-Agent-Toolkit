@@ -1,6 +1,6 @@
 # Skills Index
 
-All **78 skills** in this directory are first-party procedures authored for this toolkit. They are concise playbooks, not executable tools and not guarantees of correctness.
+All **79 skills** in this directory are first-party procedures authored for this toolkit. They are concise playbooks, not executable tools and not guarantees of correctness.
 
 | Skill | Use it when |
 |---|---|
@@ -22,6 +22,7 @@ All **78 skills** in this directory are first-party procedures authored for this
 | browser-automation-qa | Testing browser journeys, responsive UI, accessibility, network, and regression behavior |
 | browser-devtools-diagnostics | Diagnosing DOM, CSS, console, network, performance, and responsive issues with DevTools |
 | code-review | Independently reviewing code changes for correctness, regressions, security, and maintainability |
+| cli-anything-agent-native | Discover, adopt, build, test, and maintain agent-native CLIs with CLI-Hub and CLI-Anything |
 | component-library-selection | Evaluating UI component libraries, headless primitives, source-first collections, and adoption trade-offs |
 | connector-integration-engineering | Evaluating and integrating services through APIs, native connectors, OAuth, webhooks, and MCP |
 | context-and-memory | Managing long-running agent work, durable project memory, retrieval, and handoffs |
