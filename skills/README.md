@@ -43,8 +43,8 @@ All **93 skills** in this directory are first-party procedures authored for this
 | design-system-audit | Auditing tokens, components, states, accessibility, and system consistency |
 | design-tool-mcp-workflows | Safely using Figma, Storybook, and component-registry MCP workflows |
 | documentation-quality | Checking technical documentation against source code and supported versions |
-| evidence-first-research | Researching tools, libraries, APIs, repositories, licenses, and current factual questions |
 | epistemic-integrity-and-anti-sycophancy | Preventing reflexive agreement and supporting evidence-based independent judgment |
+| evidence-first-research | Researching tools, libraries, APIs, repositories, licenses, and current factual questions |
 | extension-authoring | Building host-specific extensions with correct manifests, permissions, lifecycle, and releases |
 | factuality-and-citation-audit | Auditing AI outputs for unsupported claims, fabricated citations, source mismatch, and uncertainty gaps |
 | frontend-architecture | Designing maintainable frontend structure, rendering, state, routing, performance, and accessibility |
