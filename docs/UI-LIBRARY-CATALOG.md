@@ -28,6 +28,10 @@ These are broader foundations and tooling, not direct substitutes for the catalo
 - [Storybook](https://storybook.js.org/docs) — component development, documentation, and visual/test workflows.
 - [W3C WCAG 2.2](https://www.w3.org/TR/WCAG22/) — accessibility success criteria; validate the composed product, not only library claims.
 
+## Apply the selected library with consistent product craft
+
+Use the [Interface Craft Standards](INTERFACE-CRAFT-STANDARDS.md) and the `interface-craft-and-visual-quality` skill after choosing a library. A component collection does not define the whole product: establish the app shell, typography, icon family, spacing, image treatment, color semantics, complete interaction states, responsive behavior, and keyboard safety as one coherent system. Verify the rendered application rather than assuming library demos prove product quality.
+
 ## Selection notes
 
 1. Start with the project's existing framework, tokens, and component inventory.
