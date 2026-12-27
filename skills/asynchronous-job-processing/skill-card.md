@@ -1,0 +1,22 @@
+# Skill Card — asynchronous-job-processing
+
+- Name: asynchronous-job-processing
+- Owner / maintainer: Keefe Agent Toolkit maintainers
+- Version / revision: candidate
+- License: MIT (first-party repository content)
+- Purpose: Design reliable background jobs with idempotency, bounded retries, backpressure, and recovery.
+- Intended users and hosts: Backend developers and compatible AI coding agents; host compatibility unverified.
+- Trigger examples: Long-running report generation; background media processing; queue/worker design; duplicate job or retry failures.
+- Non-trigger examples: Short work that safely fits the request lifecycle; using a queue to hide an unmeasured bottleneck; requests for unbounded retries or worker fan-out.
+- Inputs and outputs: Job requirements and platform constraints → lifecycle/state model, queue/worker contract, idempotency/retry policy, observability and runbook.
+- Required tools: None; provider documentation and staging telemetry may inform recommendations.
+- Declared permissions: none required by the skill.
+- Data accessed or transmitted: No data is transmitted by the skill itself; job payloads and status APIs must enforce owner/tenant authorization and retention.
+- Supporting files: none
+- Sources and provenance: Original guidance; linked AWS SQS, RabbitMQ reliability, and transactional outbox references in SOURCES.md.
+- Known limitations: Delivery guarantees and operational features vary by queue provider; exactly-once execution must not be assumed.
+- Security scan: Pending CI SkillSpector/static scan for this PR; no independent scan result claimed here.
+- Human review: Pending.
+- Evaluation: Proposed case in evals/scalable-systems-engineering.json; not run.
+- Compatibility: Documented; host runtime unverified.
+- Approval: Pending maintainer review.
