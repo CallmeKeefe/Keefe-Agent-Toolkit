@@ -1,6 +1,6 @@
 # Skills Index
 
-All **84 skills** in this directory are first-party procedures authored for this toolkit. They are concise playbooks, not executable tools and not guarantees of correctness.
+All **89 skills** in this directory are first-party procedures authored for this toolkit. They are concise playbooks, not executable tools and not guarantees of correctness.
 
 | Skill | Use it when |
 |---|---|
@@ -13,31 +13,34 @@ All **84 skills** in this directory are first-party procedures authored for this
 | api-integration-review | Reviewing external API authentication, schemas, privacy, reliability, and errors |
 | api-security-review | Reviewing REST, GraphQL, webhook, and service APIs for authentication, authorization, validation, rate limits, and data exposure |
 | architecture-decision-records | Recording technical decisions, alternatives, status, consequences, and review triggers |
-| autonomous-pr-delivery | Delivering an authorized task through isolated implementation, verification, independent review, and PR creation |
+| asynchronous-job-processing | Designing durable background jobs, queues, retries, idempotency, and worker recovery |
 | authentication-session-security | Reviewing login, password storage, MFA, account recovery, and session lifecycle |
 | authorization-access-control | Enforcing server-side permissions, ownership, tenant isolation, and least privilege |
+| autonomous-pr-delivery | Delivering an authorized task through isolated implementation, verification, independent review, and PR creation |
 | backend-architecture | Designing reliable backend boundaries, data flows, resilience, security, and operations |
 | backend-integration-testing | Testing APIs, databases, auth, provider failures, and migrations in isolated environments |
-| deployment-environment-testing | Verifying local, preview, staging, and production environments with explicit access boundaries |
 | blue-team-detection-response | Designing security monitoring, alert triage, incident response, and recovery |
 | browser-automation-qa | Testing browser journeys, responsive UI, accessibility, network, and regression behavior |
 | browser-devtools-diagnostics | Diagnosing DOM, CSS, console, network, performance, and responsive issues with DevTools |
-| code-review | Independently reviewing code changes for correctness, regressions, security, and maintainability |
+| caching-strategy-design | Designing workload-appropriate caches, freshness, invalidation, and failure behavior |
 | cli-anything-agent-native | Discover, adopt, build, test, and maintain agent-native CLIs with CLI-Hub and CLI-Anything |
+| code-review | Independently reviewing code changes for correctness, regressions, security, and maintainability |
 | component-library-selection | Evaluating UI component libraries, headless primitives, source-first collections, and adoption trade-offs |
 | connector-integration-engineering | Evaluating and integrating services through APIs, native connectors, OAuth, webhooks, and MCP |
 | context-and-memory | Managing long-running agent work, durable project memory, retrieval, and handoffs |
 | context-integrity-watchdog | Detecting context loss, memory drift, unsupported claims, and recovering from evidence |
 | data-quality-analysis | Assessing freshness, completeness, validity, grain, duplicates, and bias in datasets |
 | database-design-review | Reviewing schemas, queries, access controls, migrations, retention, and backups |
+| database-performance-optimization | Diagnosing query and database bottlenecks with plans, metrics, and safe benchmarks |
 | debugging-root-cause | Reproducing defects, testing hypotheses, finding causes, and verifying minimal fixes |
-| design-critique-iteration | Iteratively critiquing real rendered interfaces with visual and accessibility evidence |
-| design-reference-research | Researching product interfaces and turning observed patterns into original requirements |
-| design-system-audit | Auditing tokens, components, states, accessibility, and system consistency |
-| design-system-architecture | Creating accessible tokens, reusable components, patterns, documentation, and governance |
-| design-tool-mcp-workflows | Safely using Figma, Storybook, and component-registry MCP workflows |
 | dependency-supply-chain-review | Reviewing packages, lockfiles, vulnerabilities, licenses, and build-chain risk |
 | dependency-vulnerability-scanning | Scanning supported manifests, lockfiles, SBOMs, and containers for known vulnerabilities |
+| deployment-environment-testing | Verifying local, preview, staging, and production environments with explicit access boundaries |
+| design-critique-iteration | Iteratively critiquing real rendered interfaces with visual and accessibility evidence |
+| design-reference-research | Researching product interfaces and turning observed patterns into original requirements |
+| design-system-architecture | Creating accessible tokens, reusable components, patterns, documentation, and governance |
+| design-system-audit | Auditing tokens, components, states, accessibility, and system consistency |
+| design-tool-mcp-workflows | Safely using Figma, Storybook, and component-registry MCP workflows |
 | documentation-quality | Checking technical documentation against source code and supported versions |
 | evidence-first-research | Researching tools, libraries, APIs, repositories, licenses, and current factual questions |
 | extension-authoring | Building host-specific extensions with correct manifests, permissions, lifecycle, and releases |
@@ -45,22 +48,24 @@ All **84 skills** in this directory are first-party procedures authored for this
 | frontend-architecture | Designing maintainable frontend structure, rendering, state, routing, performance, and accessibility |
 | frontend-design-review | Reviewing visual hierarchy, interaction, consistency, responsiveness, and accessibility |
 | harness-engineering | Designing agent runtime harnesses with explicit state, permissions, tools, traces, and recovery |
+| horizontal-scaling-and-resilience | Evaluating stateless scaling, capacity, backpressure, and graceful degradation |
 | http-security-headers | Reviewing CSP, HSTS, cookies, CORS, caching, and HTTP response security headers |
 | implementation-and-tests | Implementing an approved change in small, testable steps |
 | input-validation-output-encoding | Defining server-side validation, safe file handling, size limits, and context-aware encoding |
 | interaction-design | Designing accessible interaction patterns, states, feedback, navigation, and error recovery |
 | llm-application-security | Reviewing RAG and tool-using AI applications for prompt injection, data leakage, and excessive agency |
+| load-testing-and-capacity-planning | Modeling authorized workloads, performance tests, SLOs, and capacity limits |
 | mcp-server-development | Designing and testing MCP servers with safe tool contracts and least-privilege access |
 | model-routing | Selecting models and reasoning effort using capability, cost, privacy, and verification needs |
 | multi-agent-orchestration | Leading dependency-aware parallel work across coding agents with task contracts, worktrees, independent review, and safe integration |
 | observability-and-tracing | Designing logs, metrics, traces, alerts, and privacy-aware telemetry |
 | open-source-maintainer | Preparing contributor workflows, issue triage, PR review, and release hygiene |
 | performance-audit | Measuring frontend/backend performance and identifying evidence-backed bottlenecks |
+| plan-before-build | Clarifying requirements and planning before substantial implementation |
 | portfolio-ai-provenance | Reviewing AI contribution records and provenance in portfolio projects |
 | portfolio-cross-platform-qa | Auditing portfolio project behavior across supported platforms and devices |
 | portfolio-engineering-audit | Auditing portfolio repositories for engineering quality and delivery evidence |
 | portfolio-threat-model | Threat-modeling portfolio projects and their trust boundaries |
-| plan-before-build | Clarifying requirements and planning before substantial implementation |
 | privacy-impact-review | Reviewing personal-data flows, retention, deletion, consent, and provider exposure |
 | product-discovery | Turning unclear product ideas into user needs, scope, constraints, and acceptance criteria |
 | project-readiness | Orchestrating end-to-end product, design, engineering, security, privacy, testing, and release readiness |

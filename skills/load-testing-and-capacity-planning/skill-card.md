@@ -1,0 +1,22 @@
+# Skill Card — load-testing-and-capacity-planning
+
+- Name: load-testing-and-capacity-planning
+- Owner / maintainer: Keefe Agent Toolkit maintainers
+- Version / revision: candidate
+- License: MIT (first-party repository content)
+- Purpose: Model realistic workloads, run authorized bounded tests, identify capacity limits, and estimate headroom.
+- Intended users and hosts: Developers, SREs, and compatible AI coding agents; host compatibility unverified.
+- Trigger examples: Establishing p95/p99 targets; validating a release under expected traffic; diagnosing saturation; planning capacity.
+- Non-trigger examples: Stress-testing third-party/public targets without written authorization; uncontrolled traffic generation; tests without stop conditions.
+- Inputs and outputs: Authorization, workload model, environment and SLOs → bounded test plan, observed metrics, bottleneck evidence, capacity assumptions, and remediation.
+- Required tools: None; optional load-testing tools must be reviewed and configured within approved limits.
+- Declared permissions: none required by the skill; active tests require explicit environment authorization.
+- Data accessed or transmitted: Use synthetic data and test credentials; do not export production records.
+- Supporting files: none
+- Sources and provenance: Original guidance; linked Grafana k6, k6 test types, and Google SRE references in SOURCES.md.
+- Known limitations: Test results cover only the tested build, environment, workload, and duration; no test scripts or load generators are bundled.
+- Security scan: Pending CI SkillSpector/static scan for this PR; no independent scan result claimed here.
+- Human review: Pending.
+- Evaluation: Proposed case in evals/scalable-systems-engineering.json; not run.
+- Compatibility: Documented; host runtime unverified.
+- Approval: Pending maintainer review.

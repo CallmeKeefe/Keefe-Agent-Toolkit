@@ -1,0 +1,22 @@
+# Skill Card — caching-strategy-design
+
+- Name: caching-strategy-design
+- Owner / maintainer: Keefe Agent Toolkit maintainers
+- Version / revision: candidate
+- License: MIT (first-party repository content)
+- Purpose: Design cache layers and correctness contracts using measured workload evidence.
+- Intended users and hosts: Software developers and compatible AI coding agents; host compatibility unverified.
+- Trigger examples: Repeated expensive reads; CDN/browser/application cache decisions; stale-data bugs; cache invalidation or stampede review.
+- Non-trigger examples: Workload already served adequately without caching; request to add Redis without evidence; sensitive data caching without an approved security design.
+- Inputs and outputs: Workload/freshness constraints → cache-layer recommendation, key/TTL/invalidation contract, failure plan, metrics and tests.
+- Required tools: None; use project telemetry and platform documentation when available.
+- Declared permissions: none required by the skill.
+- Data accessed or transmitted: No data is transmitted by the skill itself; project telemetry must be minimized and redacted.
+- Supporting files: none
+- Sources and provenance: Original guidance; linked MDN HTTP caching, Redis patterns, and AWS Builders' Library references in SOURCES.md.
+- Known limitations: No cache implementation or host integration is bundled; cache correctness is workload- and platform-specific.
+- Security scan: Pending CI SkillSpector/static scan for this PR; no independent scan result claimed here.
+- Human review: Pending.
+- Evaluation: Proposed case in evals/scalable-systems-engineering.json; not run.
+- Compatibility: Documented; host runtime unverified.
+- Approval: Pending maintainer review.

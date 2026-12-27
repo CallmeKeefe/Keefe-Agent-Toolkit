@@ -1,0 +1,22 @@
+# Skill Card — horizontal-scaling-and-resilience
+
+- Name: horizontal-scaling-and-resilience
+- Owner / maintainer: Keefe Agent Toolkit maintainers
+- Version / revision: candidate
+- License: MIT (first-party repository content)
+- Purpose: Evaluate and design horizontal scaling, autoscaling, distributed coordination, and graceful degradation.
+- Intended users and hosts: Software architects, backend/SRE developers, and compatible AI coding agents; host compatibility unverified.
+- Trigger examples: Measured instance saturation; capacity planning; statelessness review; autoscaling and graceful-shutdown design.
+- Non-trigger examples: Adding Kubernetes or microservices by default; scaling before profiling; adding replicas to a saturated shared dependency without addressing it.
+- Inputs and outputs: Architecture, workload, SLO, telemetry and budget → scaling decision, state strategy, bounded scaling signals, failure tests, cost and rollback plan.
+- Required tools: None; optional platform telemetry and load-test results.
+- Declared permissions: none required by the skill.
+- Data accessed or transmitted: No data is transmitted by the skill itself; shared state and telemetry must follow least-privilege and data-minimization principles.
+- Supporting files: none
+- Sources and provenance: Original guidance; linked Kubernetes HPA, Google SRE overload, and AWS queue-backlog references in SOURCES.md.
+- Known limitations: Distributed-system complexity and platform behavior vary; no infrastructure manifests or deployment changes are bundled.
+- Security scan: Pending CI SkillSpector/static scan for this PR; no independent scan result claimed here.
+- Human review: Pending.
+- Evaluation: Proposed case in evals/scalable-systems-engineering.json; not run.
+- Compatibility: Documented; host runtime unverified.
+- Approval: Pending maintainer review.

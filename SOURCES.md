@@ -208,3 +208,26 @@ The four new procedures are first-party guidance informed by these references. N
 
 
 The `purple-team-security-engineering` skill is independently authored defensive guidance. Decepticon is a linked research reference only; its upstream README describes the current OSS project primarily as an autonomous Red Team agent, and its Blue Cell documentation records implementation and coverage limitations. No Decepticon CLI, MCP server, plugin, or offensive capability is installed or invoked by this toolkit.
+
+
+## Scalable systems engineering references (2026-12-27)
+
+| Source | Use | Redistribution |
+|---|---|---|
+| [MDN HTTP caching](https://developer.mozilla.org/en-US/docs/Web/HTTP/Caching) | HTTP cache semantics, freshness, validation, and cache directives | Linked only; no text copied |
+| [Redis developer patterns](https://redis.io/docs/latest/develop/use/patterns/) | Cache and distributed coordination design considerations | Linked only; no text copied |
+| [AWS Builders' Library: Caching challenges and strategies](https://aws.amazon.com/builders-library/caching-challenges-and-strategies/) | Cache correctness, invalidation, and operational trade-offs | Linked only; no text copied |
+| [Amazon SQS best practices](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-best-practices.html) | Queue design, visibility, retries, and dead-letter handling | Linked only; no text copied |
+| [RabbitMQ reliability](https://www.rabbitmq.com/docs/reliability) | Acknowledgements, publisher confirms, and delivery reliability | Linked only; no text copied |
+| [Transactional Outbox pattern](https://microservices.io/patterns/data/transactional-outbox.html) | Reliable coordination of database writes and message publication | Linked only; no text copied |
+| [PostgreSQL EXPLAIN](https://www.postgresql.org/docs/current/using-explain.html) | Query-plan inspection and evidence-based optimization | Linked only; no text copied |
+| [PostgreSQL indexes](https://www.postgresql.org/docs/current/indexes.html) | Index selection, behavior, and write/storage trade-offs | Linked only; no text copied |
+| [MySQL optimization](https://dev.mysql.com/doc/refman/8.4/en/optimization.html) | Query and database optimization concepts | Linked only; no text copied |
+| [Grafana k6 testing guides](https://grafana.com/docs/k6/latest/testing-guides/) | Workload modeling and performance test design | Linked only; no text copied |
+| [k6 test types](https://k6.io/docs/test-types/) | Smoke, load, stress, spike, and soak testing distinctions | Linked only; no text copied |
+| [Google SRE: Monitoring Distributed Systems](https://sre.google/sre-book/monitoring-distributed-systems/) | Latency, traffic, errors, saturation, and service monitoring | Linked only; no text copied |
+| [Kubernetes Horizontal Pod Autoscaling](https://kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale/) | Autoscaling signals, targets, and scaling behavior | Linked only; no text copied |
+| [Google SRE: Handling Overload](https://sre.google/sre-book/handling-overload/) | Load shedding, graceful degradation, and overload resilience | Linked only; no text copied |
+| [AWS Builders' Library: Avoiding insurmountable queue backlogs](https://aws.amazon.com/builders-library/avoiding-insurmountable-queue-backlogs/) | Queue age, backpressure, and backlog management | Linked only; no text copied |
+
+These first-party skills summarize design practices in original wording. References are linked only; no upstream text, code, tools, or assets were copied. Re-check engine, framework, and provider documentation versions before applying implementation-specific advice.

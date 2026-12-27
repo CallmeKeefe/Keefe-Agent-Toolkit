@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased — scalable systems engineering skill pack
+
+- Expanded the first-party library from 84 to 89 skills with `caching-strategy-design`, `asynchronous-job-processing`, `database-performance-optimization`, `load-testing-and-capacity-planning`, and `horizontal-scaling-and-resilience`.
+- Added evaluation fixtures for cache correctness, idempotent jobs, query-plan-based optimization, authorization-gated load testing, and scaling trade-offs. These are proposed cases only; no benchmark or production capacity test has been run.
+- Updated the skills index, README, and source register with primary technical documentation references.
+- Guidance emphasizes measured bottlenecks, workload-appropriate simplicity, bounded retries/concurrency/traffic, privacy, rollback, and explicit approval for production-impacting changes. No infrastructure, services, or dependencies were installed.
+
 ## Unreleased — purple-team security engineering
 
 - Added the 84th first-party skill, `purple-team-security-engineering`, to coordinate authorized, non-destructive red/blue validation and improve firewall policy, segmentation, prevention, telemetry, detection, response, and remediation.

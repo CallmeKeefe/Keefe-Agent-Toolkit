@@ -1,0 +1,22 @@
+# Skill Card — database-performance-optimization
+
+- Name: database-performance-optimization
+- Owner / maintainer: Keefe Agent Toolkit maintainers
+- Version / revision: candidate
+- License: MIT (first-party repository content)
+- Purpose: Improve database latency and throughput using execution plans, workload measurements, and safe change practices.
+- Intended users and hosts: Database/backend developers and compatible AI coding agents; host compatibility unverified.
+- Trigger examples: Slow query investigation; index review; connection pool saturation; N+1 query or lock contention diagnosis.
+- Non-trigger examples: Destructive production SQL without approval; speculative index creation; optimization claims based on a single noisy run.
+- Inputs and outputs: Engine/version, workload, plans, and baseline → prioritized query/index/pool changes, trade-offs, migration/rollback risks, and retest plan.
+- Required tools: None; use engine-native explain tools and representative non-production data when available.
+- Declared permissions: none required by the skill.
+- Data accessed or transmitted: No data is transmitted by the skill itself; avoid exposing real customer records or sensitive query parameters in evidence.
+- Supporting files: none
+- Sources and provenance: Original guidance; linked PostgreSQL EXPLAIN/index and MySQL optimization documentation in SOURCES.md.
+- Known limitations: Engine-specific behavior varies; recommendations require validation against the target database and representative data.
+- Security scan: Pending CI SkillSpector/static scan for this PR; no independent scan result claimed here.
+- Human review: Pending.
+- Evaluation: Proposed case in evals/scalable-systems-engineering.json; not run.
+- Compatibility: Documented; host runtime unverified.
+- Approval: Pending maintainer review.
