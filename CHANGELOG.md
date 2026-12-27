@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased — purple-team security engineering
+
+- Added the 84th first-party skill, `purple-team-security-engineering`, to coordinate authorized, non-destructive red/blue validation and improve firewall policy, segmentation, prevention, telemetry, detection, response, and remediation.
+- Added a focused evaluation fixture covering authorization boundaries, firewall change safety, detection coverage, and defensive-only tool behavior. Cases are proposed and have not been run as a benchmark.
+- Added Decepticon as a linked research reference only. No upstream code, skill text, offensive tooling, or integration was copied or installed; its Apache-2.0 root license was inspected.
+
 ## Unreleased — harness engineering and autonomous PR lifecycle
 
 - Added four first-party skills: `harness-engineering`, `autonomous-pr-delivery`, `pull-request-audit`, and `pull-request-merge` (79 → 83 skills).

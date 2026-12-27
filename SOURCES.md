@@ -17,6 +17,7 @@ A link or attribution is not a claim of endorsement. Upstream projects remain in
 | [VoltAgent Claude Code Skills](https://github.com/VoltAgent/claude-code-skills) | MIT; root LICENSE blob SHA a0d0a9bbe350d5c6f22a61ca408364e1c36c964d | Discovery index for vendor and community skills | No upstream files copied; individual skill provenance still requires review |
 | [Awesome MCP Servers](https://github.com/punkpeye/awesome-mcp-servers) | MIT; root LICENSE blob SHA 7f5a6e30ea24860b1528cfb7a54cf777650fd46a | MCP server discovery index | No upstream files copied; listed servers have separate licenses and terms |
 | [Microsoft Playwright MCP](https://github.com/microsoft/playwright-mcp) | Apache-2.0; root LICENSE blob SHA cefe596afef12e19a8e5e923f1a04c7da3188760 | Browser automation and MCP configuration reference | No upstream files copied |
+| [BitterSecurity Decepticon](https://github.com/BitterSecurity/Decepticon) | Apache-2.0; root LICENSE blob SHA bc9eae9544ed9be1b0a721cbb35323de37847cf5 (checked 2026-12-27) | Research context for agent-coordinated security assessment and evolving Red/Blue architecture; source README and Blue Cell documentation reviewed | Linked only; no code, skill text, tools, or assets copied |
 | [GitHub MCP Server](https://github.com/github/github-mcp-server) | MIT; root LICENSE blob SHA 9a9cc50d37ea399f7ccc2f14b6c6d4cc4de02efc | GitHub API integration reference and permission guidance | No upstream files copied |
 | [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | MIT; root LICENSE blob SHA 1e71cbf26660f31903807d099fe902c098fc7e4c | Design-system and UI quality inspiration | No upstream files copied |
 | [MCP reference servers](https://github.com/modelcontextprotocol/servers) | Mixed licensing transition; inspect exact files and revision | Protocol reference and implementation examples | No upstream files copied |
@@ -204,3 +205,6 @@ The first-party skill and workflow are independently authored guidance. Upstream
 | [GitHub merge queue](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/configuring-pull-request-merges/managing-a-merge-queue) | Queue-based integration and required merge-group checks | Linked only |
 
 The four new procedures are first-party guidance informed by these references. No third-party code or skill text was copied. Evaluation fixtures are proposed; no benchmark or host-compatibility claim is made.
+
+
+The `purple-team-security-engineering` skill is independently authored defensive guidance. Decepticon is a linked research reference only; its upstream README describes the current OSS project primarily as an autonomous Red Team agent, and its Blue Cell documentation records implementation and coverage limitations. No Decepticon CLI, MCP server, plugin, or offensive capability is installed or invoked by this toolkit.
