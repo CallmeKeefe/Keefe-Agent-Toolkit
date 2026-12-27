@@ -1,6 +1,6 @@
 # Skills Index
 
-All **90 skills** in this directory are first-party procedures authored for this toolkit. They are concise playbooks, not executable tools and not guarantees of correctness.
+All **91 skills** in this directory are first-party procedures authored for this toolkit. They are concise playbooks, not executable tools and not guarantees of correctness.
 
 | Skill | Use it when |
 |---|---|
@@ -53,6 +53,7 @@ All **90 skills** in this directory are first-party procedures authored for this
 | implementation-and-tests | Implementing an approved change in small, testable steps |
 | input-validation-output-encoding | Defining server-side validation, safe file handling, size limits, and context-aware encoding |
 | interaction-design | Designing accessible interaction patterns, states, feedback, navigation, and error recovery |
+| interface-craft-and-visual-quality | Applying consistent visual hierarchy, platform-aware UI craft, responsive layouts, and rendered-interface verification |
 | llm-application-security | Reviewing RAG and tool-using AI applications for prompt injection, data leakage, and excessive agency |
 | load-testing-and-capacity-planning | Modeling authorized workloads, performance tests, SLOs, and capacity limits |
 | mcp-server-development | Designing and testing MCP servers with safe tool contracts and least-privilege access |
