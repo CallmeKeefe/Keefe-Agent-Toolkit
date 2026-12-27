@@ -21,6 +21,7 @@ Use the project's existing canonical records. Prefer:
 - latest task-specific handoff.
 
 Do not create duplicate memory files if an equivalent canonical record exists. Memory summaries are indexes, not proof. The current repository and primary sources outrank stale conversation summaries.
+A longer conversation is not model training or fine-tuning. More context can improve continuity, but it can also become stale, contradictory, or incomplete. Preserve the source of truth and re-verify consequential details regardless of conversation length.
 
 ## 2. Watch for observable warning signals
 

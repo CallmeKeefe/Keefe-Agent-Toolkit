@@ -33,7 +33,7 @@ This repository provides a structured alternative:
 
 | Layer | Contents | Purpose |
 |---|---|---|
-| **Skills** | 91 first-party Agent Skills | Reusable procedures for product, UX, engineering, security, AI, and operations |
+| **Skills** | 93 first-party Agent Skills | Reusable procedures for product, UX, engineering, security, AI, and operations |
 | **Agents** | 20 specialist role prompts, including a lead orchestrator | Bounded planner, researcher, architect, implementer, UX, backend, integration, QA, and reviewer roles |
 | **Workflows** | 22 ordered playbooks | Repeatable paths from user request to verified delivery |
 | **Prompt library** | Copy-ready prompt templates | Consistent briefs, audits, reviews, and integration decisions |
@@ -78,6 +78,8 @@ Do not load the entire library into every session. Pick the smallest useful set.
 | Review security | `threat-modeling`, `security-review`, `purple-team-security-engineering`, `llm-application-security` |
 | Route work and select the right team | `adaptive-agent-routing`, `model-routing`, `task-router` role |
 | Preserve context and detect drift | `context-integrity-watchdog`, `context-and-memory`, `context-auditor` role |
+| Critique claims and reduce AI sycophancy | `epistemic-integrity-and-anti-sycophancy`, `evidence-first-research`, `factuality-and-citation-audit` |
+| Design crisis-safe AI behavior | `crisis-support-and-harm-prevention`, `ai-system-evaluation`, `privacy-impact-review` |
 | Coordinate parallel work | `multi-agent-orchestration`, `orchestrator` role, adaptive agent delivery workflow |
 | Test local/hosted apps | `deployment-environment-testing`, `browser-devtools-diagnostics`, `browser-automation-qa`, `test-strategy-design` |
 | Ship safely | `test-strategy-design`, `code-review`, `release-readiness` |
@@ -123,6 +125,8 @@ Prompt engineering, prompt libraries, role prompts, model routing, context/memor
 Autonomous task-to-PR delivery, independent SHA-pinned audits, merge policy evaluation, approval-aware automation, and post-merge verification. See the [Agent Merge Policy](docs/AGENT-MERGE-POLICY.md) and [example opt-in policy](examples/agent-merge-policy.example.yml); autonomous merging is not enabled by default.
 
 ### Protect users and systems
+Crisis-support guidance, age-appropriate safeguards, verified local human-support resources, anti-sycophancy, evidence-first critique, and cognitive-autonomy evaluation.
+
 Authentication, authorization, XSS, SQL injection, input validation, HTTP headers, API security, LLM application security, prompt injection, dependency scanning, CI/CD supply chain, privacy, and incident response.
 
 ## Integrations: choose deliberately

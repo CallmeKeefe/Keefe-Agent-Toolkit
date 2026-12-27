@@ -1,6 +1,6 @@
 # Skills Index
 
-All **91 skills** in this directory are first-party procedures authored for this toolkit. They are concise playbooks, not executable tools and not guarantees of correctness.
+All **93 skills** in this directory are first-party procedures authored for this toolkit. They are concise playbooks, not executable tools and not guarantees of correctness.
 
 | Skill | Use it when |
 |---|---|
@@ -29,6 +29,7 @@ All **91 skills** in this directory are first-party procedures authored for this
 | connector-integration-engineering | Evaluating and integrating services through APIs, native connectors, OAuth, webhooks, and MCP |
 | context-and-memory | Managing long-running agent work, durable project memory, retrieval, and handoffs |
 | context-integrity-watchdog | Detecting context loss, memory drift, unsupported claims, and recovering from evidence |
+| crisis-support-and-harm-prevention | Responding safely to crisis and imminent harm with verified human-support resources |
 | data-quality-analysis | Assessing freshness, completeness, validity, grain, duplicates, and bias in datasets |
 | database-design-review | Reviewing schemas, queries, access controls, migrations, retention, and backups |
 | database-performance-optimization | Diagnosing query and database bottlenecks with plans, metrics, and safe benchmarks |
@@ -42,6 +43,7 @@ All **91 skills** in this directory are first-party procedures authored for this
 | design-system-audit | Auditing tokens, components, states, accessibility, and system consistency |
 | design-tool-mcp-workflows | Safely using Figma, Storybook, and component-registry MCP workflows |
 | documentation-quality | Checking technical documentation against source code and supported versions |
+| epistemic-integrity-and-anti-sycophancy | Preventing reflexive agreement and supporting evidence-based independent judgment |
 | evidence-first-research | Researching tools, libraries, APIs, repositories, licenses, and current factual questions |
 | extension-authoring | Building host-specific extensions with correct manifests, permissions, lifecycle, and releases |
 | factuality-and-citation-audit | Auditing AI outputs for unsupported claims, fabricated citations, source mismatch, and uncertainty gaps |
