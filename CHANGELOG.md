@@ -2,7 +2,7 @@
 
 ## Unreleased — scalable systems engineering skill pack
 
-- Expanded the first-party library from 84 to 89 skills with five original procedures for caching strategy, asynchronous job processing, database performance optimization, authorized load testing/capacity planning, and horizontal scaling/resilience.
+- Expanded the first-party library from 84 to 89 skills with `caching-strategy-design`, `asynchronous-job-processing`, `database-performance-optimization`, `load-testing-and-capacity-planning`, and `horizontal-scaling-and-resilience`.
 - Added evaluation fixtures for cache correctness, idempotent jobs, query-plan-based optimization, authorization-gated load testing, and scaling trade-offs. These are proposed cases only; no benchmark or production capacity test has been run.
 - Updated the skills index, README, and source register with primary technical documentation references.
 - Guidance emphasizes measured bottlenecks, workload-appropriate simplicity, bounded retries/concurrency/traffic, privacy, rollback, and explicit approval for production-impacting changes. No infrastructure, services, or dependencies were installed.
