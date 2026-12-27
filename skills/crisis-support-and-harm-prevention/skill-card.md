@@ -4,9 +4,9 @@
 
 **Inputs:** User's immediate safety context, reliably known country/region, age context when available, and current official support resources.
 
-**Procedure:** Respond without judgment; clarify immediate danger briefly when needed; prioritize emergency services and real-world human support; involve a trusted adult for minors; verify local resources, hours, and eligibility; preserve privacy; never provide harmful instructions or claim an unperformed escalation.
+**Procedure:** Use calm, nonjudgmental language; clarify immediate danger briefly when needed; prioritize emergency services and real-world human support; involve a trusted adult for minors; verify local resources, hours, and eligibility; preserve privacy; keep guidance non-operational and describe only actions actually completed.
 
-**Permissions:** Do not contact others or disclose user data unless an explicitly authorized, supported emergency workflow exists. The skill itself does not grant escalation capability.
+**Execution boundary:** This skill is guidance only; it cannot contact people, disclose user data, or perform emergency escalation.
 
 **Output:** Immediate safe next step, appropriate human-support route, verified local resources with checked date, and limitations.
 
