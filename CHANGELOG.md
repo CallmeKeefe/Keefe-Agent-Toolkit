@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased — epistemic integrity and crisis safety
+
+- Added epistemic-integrity-and-anti-sycophancy to prevent reflexive agreement, reflexive disagreement, flattery, unsupported persuasion, hidden commercial influence, and cognitive offloading.
+- Added crisis-support-and-harm-prevention with age-appropriate crisis handling, human-support escalation guidance, local resource verification, and safeguards against harmful instructions or engagement incentives.
+- Added a reusable AI assistant behavior and safety standard, seven epistemic evaluation fixtures, and six synthetic crisis-safety fixtures. These are proposed cases only; no benchmark or clinical effectiveness claim is made.
+- Expanded AI system evaluation and context-integrity guidance. Documented ICLR 2024 sycophancy research, CHI 2025 cognitive offloading research, WHO crisis guidance, and current Indonesian Ministry of Health Healing119 information.
+- Local support contacts must be re-verified before production display; Healing119 availability must not be described as 24/7 based on the checked ministry guidance.
+
 ## Unreleased — interface craft and visual quality
 
 - Added `interface-craft-and-visual-quality` with practical standards for authentic app shells, hierarchy, typography, consistent iconography, real/licensed imagery, spacing, restrained cards, interaction states, keyboard-safe layouts, settings grouping, localized dates, and color-last design.
