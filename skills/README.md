@@ -1,6 +1,6 @@
 # Skills Index
 
-All **84 skills** in this directory are first-party procedures authored for this toolkit. They are concise playbooks, not executable tools and not guarantees of correctness.
+All **89 skills** in this directory are first-party procedures authored for this toolkit. They are concise playbooks, not executable tools and not guarantees of correctness.
 
 | Skill | Use it when |
 |---|---|
@@ -11,6 +11,7 @@ All **84 skills** in this directory are first-party procedures authored for this
 | ai-system-evaluation | Evaluating AI behavior, model versions, safety, factuality, and task-specific quality |
 | api-design-contracts | Designing versioned API schemas, errors, compatibility, pagination, and contract tests |
 | api-integration-review | Reviewing external API authentication, schemas, privacy, reliability, and errors |
+| asynchronous-job-processing |
 | api-security-review | Reviewing REST, GraphQL, webhook, and service APIs for authentication, authorization, validation, rate limits, and data exposure |
 | architecture-decision-records | Recording technical decisions, alternatives, status, consequences, and review triggers |
 | autonomous-pr-delivery | Delivering an authorized task through isolated implementation, verification, independent review, and PR creation |
@@ -22,6 +23,7 @@ All **84 skills** in this directory are first-party procedures authored for this
 | blue-team-detection-response | Designing security monitoring, alert triage, incident response, and recovery |
 | browser-automation-qa | Testing browser journeys, responsive UI, accessibility, network, and regression behavior |
 | browser-devtools-diagnostics | Diagnosing DOM, CSS, console, network, performance, and responsive issues with DevTools |
+| caching-strategy-design |
 | code-review | Independently reviewing code changes for correctness, regressions, security, and maintainability |
 | cli-anything-agent-native | Discover, adopt, build, test, and maintain agent-native CLIs with CLI-Hub and CLI-Anything |
 | component-library-selection | Evaluating UI component libraries, headless primitives, source-first collections, and adoption trade-offs |
@@ -29,6 +31,7 @@ All **84 skills** in this directory are first-party procedures authored for this
 | context-and-memory | Managing long-running agent work, durable project memory, retrieval, and handoffs |
 | context-integrity-watchdog | Detecting context loss, memory drift, unsupported claims, and recovering from evidence |
 | data-quality-analysis | Assessing freshness, completeness, validity, grain, duplicates, and bias in datasets |
+| database-performance-optimization |
 | database-design-review | Reviewing schemas, queries, access controls, migrations, retention, and backups |
 | debugging-root-cause | Reproducing defects, testing hypotheses, finding causes, and verifying minimal fixes |
 | design-critique-iteration | Iteratively critiquing real rendered interfaces with visual and accessibility evidence |
@@ -45,10 +48,12 @@ All **84 skills** in this directory are first-party procedures authored for this
 | frontend-architecture | Designing maintainable frontend structure, rendering, state, routing, performance, and accessibility |
 | frontend-design-review | Reviewing visual hierarchy, interaction, consistency, responsiveness, and accessibility |
 | harness-engineering | Designing agent runtime harnesses with explicit state, permissions, tools, traces, and recovery |
+| horizontal-scaling-and-resilience |
 | http-security-headers | Reviewing CSP, HSTS, cookies, CORS, caching, and HTTP response security headers |
 | implementation-and-tests | Implementing an approved change in small, testable steps |
 | input-validation-output-encoding | Defining server-side validation, safe file handling, size limits, and context-aware encoding |
 | interaction-design | Designing accessible interaction patterns, states, feedback, navigation, and error recovery |
+| load-testing-and-capacity-planning |
 | llm-application-security | Reviewing RAG and tool-using AI applications for prompt injection, data leakage, and excessive agency |
 | mcp-server-development | Designing and testing MCP servers with safe tool contracts and least-privilege access |
 | model-routing | Selecting models and reasoning effort using capability, cost, privacy, and verification needs |
