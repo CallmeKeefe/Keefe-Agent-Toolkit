@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased — UI library research and selection
+
+- Added `ui-library-research-and-selection` and a dated UI library catalogue covering agent-oriented components, dashboards, motion, visual effects, chart resources, and accessible foundations.
+- Added five proposed evaluation cases for dependency restraint, item-level licensing, motion accessibility/performance, chart renderer choice, and untrusted registries.
+- Connected the research skill to component-library selection and the design-system integration workflow; increased the catalogue to 90 skills.
+- No packages were installed, MCP servers connected, design files modified, premium assets copied, or benchmark results claimed.
+
 ## Unreleased — scalable systems engineering skill pack
 
 - Expanded the first-party library from 84 to 89 skills with `caching-strategy-design`, `asynchronous-job-processing`, `database-performance-optimization`, `load-testing-and-capacity-planning`, and `horizontal-scaling-and-resilience`.
