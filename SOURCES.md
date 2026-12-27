@@ -233,6 +233,21 @@ The `purple-team-security-engineering` skill is independently authored defensive
 These first-party skills summarize design practices in original wording. References are linked only; no upstream text, code, tools, or assets were copied. Re-check engine, framework, and provider documentation versions before applying implementation-specific advice.
 
 
+## Interface craft and platform design references (2026-12-27)
+
+| Source | Use | Provenance note |
+|---|---|---|
+| [Apple Human Interface Guidelines — Design Principles](https://developer.apple.com/design/human-interface-guidelines/design-principles) | Focus, simplicity, consistency, feedback, platform-aware craft | Linked official guidance only; validate actual product behavior |
+| [Apple Human Interface Guidelines — Layout](https://developer.apple.com/design/human-interface-guidelines/layout) | Hierarchy, grouping, adaptive layout, safe areas, status-bar/system UI | Linked official guidance only; apply to Apple platforms where relevant |
+| [Apple Human Interface Guidelines — Typography](https://developer.apple.com/design/human-interface-guidelines/typography) | Legibility, text scaling, hierarchy, truncation, contrast | Linked official guidance only |
+| [Apple Human Interface Guidelines — Accessibility](https://developer.apple.com/design/human-interface-guidelines/accessibility) | Inclusive interaction, adaptable text and input methods | Linked official guidance only |
+| [W3C WCAG 2.2](https://www.w3.org/TR/WCAG22/) | Web accessibility success criteria | Standard reference; test the composed application |
+| [WAI-ARIA Authoring Practices Guide](https://www.w3.org/WAI/ARIA/apg/) | Keyboard interaction patterns and accessible widgets | Pattern reference; use native semantic HTML where possible |
+| [Material Design 3](https://m3.material.io/) | Cross-platform layout, color, typography, components, and interaction | Linked official guidance only; do not mix systems without a reason |
+| [MDN Responsive Design](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Responsive_Design) | Responsive layout fundamentals and viewport adaptation | Linked documentation only |
+
+These references inform original first-party guidance. They are not copied into the skill, and their inclusion does not establish that a project conforms to the referenced platform or accessibility standards.
+
 ## UI library research references (2026-12-27)
 
 | Source | Use | License/provenance note |
