@@ -1,10 +1,16 @@
 # Changelog
 
+## Unreleased — interface craft and visual quality
+
+- Added `interface-craft-and-visual-quality` with practical standards for authentic app shells, hierarchy, typography, consistent iconography, real/licensed imagery, spacing, restrained cards, interaction states, keyboard-safe layouts, settings grouping, localized dates, and color-last design.
+- Added a standalone interface craft standards guide and six proposed evaluation cases covering platform authenticity, content hierarchy, imagery, keyboard/tap states, dates/settings, and visual consistency.
+- Connected UI library research to the new interface craft skill and added primary platform/accessibility references. No packages or assets were installed or copied; no benchmark is claimed.
+
 ## Unreleased — UI library research and selection
 
 - Added `ui-library-research-and-selection` and a dated UI library catalogue covering agent-oriented components, dashboards, motion, visual effects, chart resources, and accessible foundations.
 - Added five proposed evaluation cases for dependency restraint, item-level licensing, motion accessibility/performance, chart renderer choice, and untrusted registries.
-- Connected the research skill to component-library selection and the design-system integration workflow; increased the catalogue to 90 skills.
+- Connected the research skill to component-library selection and the design-system integration workflow; increased the catalogue to 90 skills; the new interface craft skill brings it to 91.
 - No packages were installed, MCP servers connected, design files modified, premium assets copied, or benchmark results claimed.
 
 ## Unreleased — scalable systems engineering skill pack
