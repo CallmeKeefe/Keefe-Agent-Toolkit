@@ -1,0 +1,22 @@
+# Skill Card — free-llm-api-provider-setup
+
+- **Name:** free-llm-api-provider-setup
+- **Owner / maintainer:** Keefe Agent Toolkit maintainers
+- **Version / revision:** Initial first-party edition; revision is the containing toolkit commit.
+- **License:** MIT, as part of Keefe Agent Toolkit.
+- **Purpose:** Discover, evaluate, and safely configure free-tier LLM APIs for coding agents without overstating tier availability, privacy, or protocol compatibility.
+- **Intended users and hosts:** Developers using Claude Code, Codex, OpenCode, Cline, Cursor, Gemini CLI, or another compatible agent-skill host.
+- **Trigger examples:** Selecting a free API provider; connecting an OpenAI-compatible endpoint to a coding agent; comparing free-tier quotas/privacy; diagnosing Anthropic/OpenAI protocol mismatch; configuring a reviewed local gateway.
+- **Non-trigger examples:** Local-only Ollama/LM Studio setup; generic model choice without hosted API configuration; general API architecture review unrelated to free-tier adoption.
+- **Inputs and outputs:** Agent/host, current redacted provider configuration, model needs, region/account eligibility, and constraints → evidence-backed provider shortlist, protocol plan, safe setup/verification steps, and rollback record.
+- **Required tools:** Current official provider documentation and repository source review; optional browser/terminal only when available and authorized.
+- **Declared permissions:** None. This is static Markdown and requests no tools or execution.
+- **Data accessed or transmitted:** May handle provider names, model IDs, quotas, terms, and redacted configuration. A configured provider receives prompts and context sent by the coding agent. Secrets remain in an approved local secret store and are never requested in chat.
+- **Supporting files:** `references/provider-catalogs.md`; no scripts, binaries, hooks, dependencies, or MCP server.
+- **Sources and provenance:** Original procedure informed by the Manifest Free LLM API catalog (CC0-1.0), Open Free LLM API catalog (MIT), and OpenLapwing documentation (MIT). Exact revisions and license evidence are recorded in SOURCES.md. No upstream skill text, code, scripts, hooks, or assets are copied.
+- **Known limitations:** Catalog data and free tiers change frequently; successful probes do not establish privacy, tool calling, quality, or availability for every account/region. Protocol bridges may not preserve every coding-agent feature.
+- **Security scan:** GitHub Actions run on PR head `8513a24130ef2892a4dcbd0ed98193da7fc5425a`: metadata validation passed for 85 skills; local static scanner returned `NO_FINDINGS` across 89 files; 14 scanner unit tests passed; NVIDIA SkillSpector v2.14.0 static-only inspection covered 85/85 skills. This skill scored 4/100 (LOW risk, SAFE recommendation) with one low `PE1` heuristic at this card's permission declaration; disposition is documented in `docs/SKILL-REVIEW-REGISTER.md`. No skill content was executed; static analysis is not an antivirus or security guarantee.
+- **Human review:** Required before adoption of a provider, gateway, account integration, or persistent configuration change.
+- **Evaluation:** Case set authored in `evals/free-llm-api-provider-setup-evaluation.json`; baseline/treatment and host discovery not yet run.
+- **Compatibility:** Portable Markdown format; host discovery/configuration remains unverified per agent and version.
+- **Approval:** First-party skill proposal; merge subject to repository review and required checks.

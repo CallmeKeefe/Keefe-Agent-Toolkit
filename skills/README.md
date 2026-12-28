@@ -1,6 +1,6 @@
 # Skills Index
 
-All **84 skills** in this directory are first-party procedures authored for this toolkit. They are concise playbooks, not executable tools and not guarantees of correctness.
+All **85 skills** in this directory are first-party procedures authored for this toolkit. They are concise playbooks, not executable tools and not guarantees of correctness.
 
 | Skill | Use it when |
 |---|---|
@@ -42,6 +42,7 @@ All **84 skills** in this directory are first-party procedures authored for this
 | evidence-first-research | Researching tools, libraries, APIs, repositories, licenses, and current factual questions |
 | extension-authoring | Building host-specific extensions with correct manifests, permissions, lifecycle, and releases |
 | factuality-and-citation-audit | Auditing AI outputs for unsupported claims, fabricated citations, source mismatch, and uncertainty gaps |
+| free-llm-api-provider-setup | Discover, verify, and configure hosted free-tier LLM APIs for coding agents |
 | frontend-architecture | Designing maintainable frontend structure, rendering, state, routing, performance, and accessibility |
 | frontend-design-review | Reviewing visual hierarchy, interaction, consistency, responsiveness, and accessibility |
 | harness-engineering | Designing agent runtime harnesses with explicit state, permissions, tools, traces, and recovery |

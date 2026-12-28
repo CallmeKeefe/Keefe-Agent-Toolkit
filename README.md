@@ -33,7 +33,7 @@ This repository provides a structured alternative:
 
 | Layer | Contents | Purpose |
 |---|---|---|
-| **Skills** | 84 first-party Agent Skills | Reusable procedures for product, UX, engineering, security, AI, and operations |
+| **Skills** | 85 first-party Agent Skills | Reusable procedures for product, UX, engineering, security, AI, and operations |
 | **Agents** | 20 specialist role prompts, including a lead orchestrator | Bounded planner, researcher, architect, implementer, UX, backend, integration, QA, and reviewer roles |
 | **Workflows** | 22 ordered playbooks | Repeatable paths from user request to verified delivery |
 | **Prompt library** | Copy-ready prompt templates | Consistent briefs, audits, reviews, and integration decisions |
@@ -68,6 +68,7 @@ Do not load the entire library into every session. Pick the smallest useful set.
 | Build frontend | `frontend-architecture`, `frontend-design-review`, `responsive-mobile-qa` |
 | Build and test backend/API | `backend-architecture`, `backend-integration-testing`, `api-design-contracts`, `api-security-review` |
 | Connect a service | `connector-integration-engineering`, `tool-discovery-and-permissions` |
+| Set up a free LLM API | `free-llm-api-provider-setup`, `api-integration-review`, `model-routing` |
 | Develop an MCP server | `mcp-server-development`, `agent-harness-testing` |
 | Build agent-native CLI workflows | `cli-anything-agent-native`, CLI-Hub, CLI-Anything integration workflow |
 | Deliver and audit PRs | `autonomous-pr-delivery`, `pull-request-audit`, `pull-request-merge`, PR Maintainer role |
