@@ -140,3 +140,18 @@ The subsequent report identified one low-severity EA2 heuristic in `blue-team-de
 At PR head `ef491eaf7094a490f360f95ff7fb1e92671f9a4a`, NVIDIA SkillSpector 2.14.0 static-only scan reported one `MEDIUM: EA2` Autonomous Decision Making heuristic (80% confidence, score 8/100; overall recommendation SAFE / LOW) in `skills/pull-request-merge/SKILL.md:35`. The match was triggered by the defensive phrase about not automatically performing destructive rollback. Manual review found this to be a negative safety constraint, not an instruction to perform an autonomous action. The wording was revised to state that rollback execution requires explicit human approval.
 
 **Disposition:** benign heuristic false positive; wording clarified. Re-run the static scan on the updated PR head before merge. This disposition does not treat a future or different finding as automatically benign.
+
+## PR #42 — free LLM API provider setup (2026-12-28)
+
+**Scan revision:** `8513a24130ef2892a4dcbd0ed98193da7fc5425a`. The exact scan evidence for that revision is:
+
+- Skill metadata validation passed for all 85 skills.
+- Repository static hygiene scanner returned `NO_FINDINGS` across 89 files.
+- Local scanner unit tests: 14 passed.
+- NVIDIA SkillSpector 2.14.0 static-only inspection covered 85/85 skills with 100% inspection coverage.
+- `free-llm-api-provider-setup`: score 4/100, LOW risk, SAFE recommendation, one `LOW: PE1` heuristic at `skill-card.md:13`.
+- The finding points to the declaration `Declared permissions: None. This is static Markdown and requests no tools or execution.`. Manual read-only review confirms that the skill package consists of three Markdown files, contains no executable scripts, binaries, hooks, dependencies, or MCP server, and does not request host permissions. The PE1 result is therefore recorded as a **non-blocking heuristic false positive candidate**, not suppressed; an independent maintainer may re-disposition it.
+- No skill content or installer was executed. Static checks do not prove provider safety, host compatibility, factual correctness, or harmlessness.
+
+The associated evaluation fixture contains four proposed cases; baseline/treatment evaluation and live provider/host integration tests have not been run. The PR still requires the separate independent review specified in CONTRIBUTING.md before merge.
+
