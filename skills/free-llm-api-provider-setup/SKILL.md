@@ -73,7 +73,7 @@ A local gateway such as OpenLapwing is one example documented for Anthropic Mess
 
 ### 6. Protect keys and provider-bound data
 
-- Never ask the user to paste an API key into chat, a skill file, a prompt, source control, an issue, or a log.
+- Keep provider credentials only in an operating-system secret store or an approved secrets manager. Credential values must not appear in prompts, transcripts, repository files, issue reports, or logs.
 - Use the operating system's secret store, an approved secrets manager, or the provider/gateway's documented local credential store. Environment variables are acceptable for local development when their exposure and persistence are understood.
 - Use a narrowly scoped key; support rotation and revocation.
 - Do not place credentials in shell command arguments or URLs where history, process listings, or logs may capture them.
