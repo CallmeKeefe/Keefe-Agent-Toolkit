@@ -9,4 +9,4 @@ For each new or materially changed skill:
 4. Record raw outputs, versions, dates, limitations, and reviewer.
 5. Do not publish scores until the evaluation is complete.
 
-Start with skill-evaluation-template.json and read docs/SKILL-EVALUATION.md.
+Start with skill-evaluation-template.json and read docs/SKILL-EVALUATION.md. See `free-llm-api-provider-setup-evaluation.json` for the free-tier provider setup skill's proposed cases; no baseline/treatment run is claimed.
