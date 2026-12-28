@@ -84,7 +84,7 @@ If the user already has a FreeLLM Vault or equivalent account integration, inspe
 
 ### 7. Configure incrementally and verify
 
-Make one provider/configuration change at a time. Keep a copy of the original configuration and use the host's documented restore path. Test with a harmless synthetic prompt and verify:
+Make one provider/configuration change at a time. Before writing persistent agent or provider configuration, show the exact files and changes and obtain the user's confirmation for those specific edits. Never silently apply persistent changes. Keep a copy of the original configuration and use the host's documented restore path. Test with a harmless synthetic prompt and verify:
 1. authentication and the exact model ID;
 2. streaming and expected response format;
 3. coding-agent tool/function calls across more than one turn;
