@@ -10,6 +10,7 @@ Role files define responsibilities and boundaries. They are not autonomous permi
 | Reviewer | reviewer.md | Independently audit architecture, security, correctness, UX, and AI evidence without editing |
 | QA | qa.md | Run approved checks and capture reproducible evidence |
 | Architect | architect.md | Design system boundaries, data flows, NFRs, security and operational trade-offs before implementation |
+| Security Architect / Auditor | security-architect.md | Threat-model systems and independently review security controls, code, dependencies, and release evidence |
 | Test Engineer | test-engineer.md | Design and implement bounded tests |
 | Product Discovery | product-discovery.md | Clarify users, problems, scope, and acceptance criteria |
 | Release Manager | release-manager.md | Verify release readiness without publishing or deploying |

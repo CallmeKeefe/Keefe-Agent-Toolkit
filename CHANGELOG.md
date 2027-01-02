@@ -8,7 +8,7 @@
 - Expanded `ai-system-evaluation` to evaluate routing quality, effort settings, task success, escalation, latency, cost, and severe failures under comparable conditions.
 - Strengthened `security-review` with baseline/design, implementation, independent diff-review, post-fix re-review, and release passes.
 - Expanded UX guidance with cognitive load, recognition over recall, information scent, Gestalt grouping, Hick-Hyman choice complexity, Fitts' target reachability, feedback/mapping, progressive disclosure, and ethical guardrails.
-- Updated agent roles, repository instructions, indexes, and source register so substantial AI-assisted work follows system design and security gates before coding.
+- Added a portable Security Architect/Auditor role and updated agent roles, repository instructions, indexes, and source register so substantial AI-assisted work follows system design and security gates before coding.
 - Added proposed evaluation fixtures; no baseline/treatment evaluation has been run and no benchmark or quality improvement is claimed.
 - No third-party skill text, code, or plugin was copied or installed. Host compatibility and runtime enforcement remain unverified.
 
