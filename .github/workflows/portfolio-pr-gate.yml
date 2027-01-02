@@ -1,0 +1,17 @@
+name: Portfolio PR Gate
+
+on:
+  pull_request:
+    types: [opened, reopened, synchronize, ready_for_review]
+
+permissions:
+  contents: read
+  checks: read
+  pull-requests: write
+  issues: write
+
+jobs:
+  audit:
+    uses: CallmeKeefe/Keefe-Agent-Toolkit/.github/workflows/portfolio-pr-audit.yml@ddb4ead987f9b294b247a492e399dd87b868cf6d
+    with:
+      strict_mode: true
