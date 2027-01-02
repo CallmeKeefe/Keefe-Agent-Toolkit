@@ -10,7 +10,8 @@ Workflows are ordered procedures. Select one based on the task; do not run every
 | Release readiness | release-readiness.md | Review scope, tests, dependencies, documentation, and rollback |
 | Product discovery | product-discovery.md | Define user problem, scope, non-goals, and acceptance criteria |
 | Project readiness | project-readiness.md | Coordinate PRD, design, cross-platform QA, security, privacy, operations, and release evidence |
-| Architecture decision | architecture-decision.md | Compare alternatives and document an approved technical direction |\n| System-design-first secure delivery | system-design-first-secure-delivery.md | Plan requirements, architecture, security, UX, model routing, implementation, repeated audits, PR, and release gates before and during substantial coding |
+| Architecture decision | architecture-decision.md | Compare alternatives and document an approved technical direction |
+| System-design-first secure delivery | system-design-first-secure-delivery.md | Plan requirements, architecture, security, UX, model routing, implementation, repeated audits, PR, and release gates before and during substantial coding |
 | AI feature evaluation | ai-feature-evaluation.md | Evaluate AI behavior, safety, data handling, and release criteria |
 | Release verification | release-verification.md | Verify a release without publishing or deploying |
 | User request to delivery | user-request-to-delivery.md | Convert intent into verified work with clear approval boundaries |
