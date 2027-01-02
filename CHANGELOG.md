@@ -1,5 +1,18 @@
 # Changelog
 
+## Unreleased — system-design-first, secure engineering, and calibrated AI routing
+
+- Added the 85th first-party skill, `system-design-architecture`, for proportional system design before substantial implementation.
+- Added the 23rd workflow, `system-design-first-secure-delivery`, connecting requirements, architecture, threat modeling, UX, model/agent routing, evaluation, implementation, multi-pass verification, PR audit, and release gates.
+- Expanded `model-routing` to separate model identity, reasoning effort, agent role, tools, and workflow, with low/medium/high/max effort guidance tied to task difficulty, risk, provider support, and evidence.
+- Expanded `ai-system-evaluation` to evaluate routing quality, effort settings, task success, escalation, latency, cost, and severe failures under comparable conditions.
+- Strengthened `security-review` with baseline/design, implementation, independent diff-review, post-fix re-review, and release passes.
+- Expanded UX guidance with cognitive load, recognition over recall, information scent, Gestalt grouping, Hick-Hyman choice complexity, Fitts' target reachability, feedback/mapping, progressive disclosure, and ethical guardrails.
+- Updated agent roles, repository instructions, indexes, and source register so substantial AI-assisted work follows system design and security gates before coding.
+- Added proposed evaluation fixtures; no baseline/treatment evaluation has been run and no benchmark or quality improvement is claimed.
+- No third-party skill text, code, or plugin was copied or installed. Host compatibility and runtime enforcement remain unverified.
+
+
 ## Unreleased — purple-team security engineering
 
 - Added the 84th first-party skill, `purple-team-security-engineering`, to coordinate authorized, non-destructive red/blue validation and improve firewall policy, segmentation, prevention, telemetry, detection, response, and remediation.

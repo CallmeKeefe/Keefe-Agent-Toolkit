@@ -1,6 +1,6 @@
 # Skills Index
 
-All **84 skills** in this directory are first-party procedures authored for this toolkit. They are concise playbooks, not executable tools and not guarantees of correctness.
+All **85 skills** in this directory are first-party procedures authored for this toolkit. They are concise playbooks, not executable tools and not guarantees of correctness.
 
 | Skill | Use it when |
 |---|---|
@@ -80,7 +80,7 @@ All **84 skills** in this directory are first-party procedures authored for this
 | secure-ci-cd-supply-chain | Auditing CI permissions, action pinning, secrets, artifact integrity, and deployment gates |
 | security-review | Reviewing application code, dependencies, credentials, permissions, and deployment security |
 | skill-evaluation | Measuring whether a skill improves quality, reliability, safety, and efficiency |
-| sql-injection-prevention | Reviewing SQL construction, parameterized queries, stored procedures, and database privileges |
+| sql-injection-prevention | Reviewing SQL construction, parameterized queries, stored procedures, and database privileges |\n| system-design-architecture | Designing system boundaries, data flows, non-functional requirements, security, reliability, and trade-offs before substantial implementation |
 | test-strategy-design | Designing proportionate unit, integration, contract, E2E, accessibility, and manual tests |
 | threat-modeling | Identifying assets, trust boundaries, abuse cases, mitigations, and residual risks |
 | token-budget-audit | Diagnosing and reducing token usage without sacrificing correctness |

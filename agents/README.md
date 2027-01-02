@@ -7,9 +7,9 @@ Role files define responsibilities and boundaries. They are not autonomous permi
 | Planner | planner.md | Convert a request into requirements, non-goals, and an approved plan |
 | Researcher | researcher.md | Find primary sources and maintain claim-to-source evidence |
 | Implementer | implementer.md | Make bounded changes within explicitly approved files |
-| Reviewer | reviewer.md | Independently inspect changes and report findings without editing |
+| Reviewer | reviewer.md | Independently audit architecture, security, correctness, UX, and AI evidence without editing |
 | QA | qa.md | Run approved checks and capture reproducible evidence |
-| Architect | architect.md | Compare architectural options and draft decision records |
+| Architect | architect.md | Design system boundaries, data flows, NFRs, security and operational trade-offs before implementation |
 | Test Engineer | test-engineer.md | Design and implement bounded tests |
 | Product Discovery | product-discovery.md | Clarify users, problems, scope, and acceptance criteria |
 | Release Manager | release-manager.md | Verify release readiness without publishing or deploying |
@@ -20,7 +20,7 @@ Role files define responsibilities and boundaries. They are not autonomous permi
 | Prompt Engineer | prompt-engineer.md | Design and evaluate reusable prompts and prompt workflows |
 | Context Auditor | context-auditor.md | Audit continuity, memory consistency, worker claims, and evidence gaps (read-only) |
 | Orchestrator | orchestrator.md | Coordinate specialist agents, task dependencies, worktree ownership, integration, and verification |
-| Task Router | task-router.md | Select the best workflow, tools, provider, and smallest effective agent team (read-only) |
+| Task Router | task-router.md | Select workflows, model/effort tiers, tools, and the smallest effective agent team (read-only) |
 | Design Researcher | design-researcher.md | Research product references and synthesize original design requirements |
 | Browser QA Engineer | browser-qa-engineer.md | Verify authorized local and hosted journeys with browser evidence |
 | PR Maintainer | pr-maintainer.md | Coordinate evidence-based PR delivery, independent audit, policy-gated merge, and post-merge verification |

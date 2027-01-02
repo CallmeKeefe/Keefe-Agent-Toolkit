@@ -1,0 +1,22 @@
+# Skill Card — system-design-architecture
+
+- Name: system-design-architecture
+- Owner / maintainer: Keefe Agent Toolkit maintainers
+- Version / revision: Proposed in feat/system-design-security-ai-routing
+- License: MIT (repository first-party content)
+- Purpose: Create a proportional architecture package before substantial implementation, including domain boundaries, data flows, non-functional requirements, threat model, operations, alternatives, and verification.
+- Intended users and hosts: Software developers and AI coding agents; portable guidance for Claude Code, Cline, Codex, Cursor, Gemini CLI, OpenCode, and compatible hosts. Runtime discovery must be verified per host.
+- Trigger examples: New product architecture; multi-module feature; database or API redesign; new AI integration; major authentication change; scale or reliability work.
+- Non-trigger examples: Isolated typo fix; one-line deterministic formatting change; routine copy edit with no architecture impact.
+- Inputs and outputs: Requirements and repository context in; architecture diagrams, data-flow and boundary notes, NFRs, threat model, alternatives/ADR, risk-to-test matrix, and approval gates out.
+- Required tools: Repository/file inspection and diagramming where useful; no mandatory MCP or external service.
+- Declared permissions: Local read; local write only for explicitly approved architecture artifacts; network read for current documentation when requested; no default shell, deployment, credential, or external-write permission.
+- Data accessed or transmitted: Project requirements, architecture metadata, and relevant source/configuration excerpts; do not include secrets or unnecessary personal data.
+- Supporting files: SKILL.md; system-design-first-secure-delivery workflow; proposed evaluation fixture.
+- Sources and provenance: C4 model (https://c4model.com/); NIST SP 800-218 (https://csrc.nist.gov/Pubs/sp/800/218/Final); OWASP ASVS (https://asvs.owasp.org/); NIST AI RMF Generative AI Profile (https://doi.org/10.6028/NIST.AI.600-1).
+- Known limitations: A design procedure does not establish correctness or runtime security; diagrams and assumptions require validation against implementation and operations.
+- Security scan: Not yet run for this proposed revision; repository CI and static review required.
+- Human review: Pending independent maintainer review.
+- Evaluation: Proposed cases in evals/system-design-and-model-routing-evaluation.json; baseline/treatment evaluation not run.
+- Compatibility: Documentation is portable; actual host skill discovery remains unverified.
+- Approval: Proposed; not merged.
