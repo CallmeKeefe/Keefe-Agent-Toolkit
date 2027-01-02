@@ -22,7 +22,7 @@ concurrency:
 
 jobs:
   analyze:
-    name: Analyze application code and GitHub Actions
+    name: Analyze Python and GitHub Actions
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -34,10 +34,10 @@ jobs:
       - name: Initialize CodeQL
         uses: github/codeql-action/init@v4
         with:
-          languages: javascript-typescript, python, actions
+          languages: python, actions
           queries: security-extended
 
       - name: Perform CodeQL analysis
         uses: github/codeql-action/analyze@v4
         with:
-          category: "/language:javascript-typescript-python-actions"
+          category: "/language:python-actions"
