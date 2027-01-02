@@ -16,7 +16,7 @@ A metadata check is not a security review. A clean scan is not proof of quality.
 
 ## Automated checks
 
-CI runs skill metadata validation, repository-specific static hygiene checks, scanner unit tests, and NVIDIA SkillSpector in static-only mode across the skill tree. The recursive scan limit is raised to 50 (the upstream default is 32) and incomplete scans fail, so all 38 skills must be included.
+CI runs skill metadata validation, repository-specific static hygiene checks, scanner unit tests, and NVIDIA SkillSpector in static-only mode across the skill tree. The recursive scan limit is configured to 100 and incomplete scans fail. Compare the scanner's reported count with the current `skills/*/SKILL.md` inventory on every run; do not hard-code an old skill count into the security report.
 
 The local scanner never executes scanned files. It is a transparent heuristic layer, not antivirus and not a replacement for SkillSpector.
 

@@ -33,9 +33,9 @@ This repository provides a structured alternative:
 
 | Layer | Contents | Purpose |
 |---|---|---|
-| **Skills** | 84 first-party Agent Skills | Reusable procedures for product, UX, engineering, security, AI, and operations |
-| **Agents** | 20 specialist role prompts, including a lead orchestrator | Bounded planner, researcher, architect, implementer, UX, backend, integration, QA, and reviewer roles |
-| **Workflows** | 22 ordered playbooks | Repeatable paths from user request to verified delivery |
+| **Skills** | 85 first-party Agent Skills | Reusable procedures for product, UX, engineering, security, AI, and operations |
+| **Agents** | 21 specialist role prompts, including a lead orchestrator | Bounded planner, researcher, architect, implementer, UX, backend, integration, QA, and reviewer roles |
+| **Workflows** | 23 ordered playbooks | Repeatable paths from user request to verified delivery |
 | **Prompt library** | Copy-ready prompt templates | Consistent briefs, audits, reviews, and integration decisions |
 | **MCP catalog** | Curated MCP server references and examples | External tools and data, with permission and provenance guidance |
 | **Connector matrix** | Native connectors, APIs, MCP, and CLI | Select the right integration for the actual task |
@@ -63,6 +63,8 @@ Do not load the entire library into every session. Pick the smallest useful set.
 |---|---|
 | Understand an unclear request | `user-intent-and-requirements`, `product-discovery` |
 | Plan a new feature or launch | `project-readiness`, `repo-reconnaissance`, `plan-before-build`, `product-discovery` |
+| Design a new system before coding | `system-design-architecture`, `system-design-first-secure-delivery`, `architecture-decision-records` |
+| Deliver substantial work securely | `threat-modeling`, `security-review`, `model-routing`, `ai-system-evaluation`, `pull-request-audit` as applicable |
 | Research and improve UI/UX | `ux-research-usability`, `design-reference-research`, `design-critique-iteration`, `design-system-audit`, `interaction-design`, `design-system-architecture`, `accessibility-audit` |
 | Choose or integrate UI components | `component-library-selection`, `design-tool-mcp-workflows`, `design-system-and-component-integration` |
 | Build frontend | `frontend-architecture`, `frontend-design-review`, `responsive-mobile-qa` |
@@ -111,8 +113,8 @@ Intent discovery, product discovery, requirements, scope control, user research,
 ### Design the experience
 Information architecture, interaction states, design tokens, design systems, accessibility, responsive behavior, visual QA, and performance.
 
-### Build the system
-Frontend architecture, backend architecture, API contracts, database design, debugging, testing, release engineering, and documentation.
+### Design and build the system
+System design, domain and service boundaries, data flows, API contracts, database design, non-functional requirements, resilience, threat modeling, security controls, debugging, testing, release engineering, and documentation.
 
 ### Extend agent capability
 Prompt engineering, prompt libraries, role prompts, model routing, context/memory, harness engineering, multi-agent orchestration, agent-native CLI engineering, MCP server development, connectors, and host extensions.

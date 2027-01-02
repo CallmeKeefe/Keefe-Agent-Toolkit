@@ -28,6 +28,7 @@ Inspect repository instructions, current branch/status, existing changes, and re
 | Small, deterministic, one/few files | Single-agent implementation and focused tests |
 | Unclear goal or missing acceptance criteria | User-intent → product discovery → plan |
 | Unknown codebase or unfamiliar dependency | Repo reconnaissance → evidence-first research → architecture decision |
+| New system, multi-module feature, AI feature, or consequential change | System-design-first secure delivery → threat model → UX/AI design as relevant → implementation and independent audits |
 | Independent research questions | Parallel read-only researchers, then lead synthesis |
 | Multi-module feature with stable interfaces | Plan → bounded implementation slices → integration tests → independent review |
 | Bug with uncertain cause | Reproduce → root-cause investigation → minimal fix → regression test |
@@ -36,7 +37,7 @@ Inspect repository instructions, current branch/status, existing changes, and re
 | Visual or browser task | Design research/critique → implementation → browser QA with screenshots and runtime evidence |
 | Release/deployment | Release verification; external action only with explicit approval |
 
-Do not load every skill. Load the smallest useful skill set and fetch reference files only when a trigger in those files applies.
+Do not load every skill. Load the smallest useful skill set and fetch reference files only when a trigger in those files applies. For substantial software changes, use system-design-architecture before implementation; for security-sensitive work, threat-model before code changes; for AI behavior, define evaluations before release; and for user-facing flows, include UX and accessibility evidence.
 
 ## 3. Decide if agents add value
 

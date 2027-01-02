@@ -208,3 +208,21 @@ The four new procedures are first-party guidance informed by these references. N
 
 
 The `purple-team-security-engineering` skill is independently authored defensive guidance. Decepticon is a linked research reference only; its upstream README describes the current OSS project primarily as an autonomous Red Team agent, and its Blue Cell documentation records implementation and coverage limitations. No Decepticon CLI, MCP server, plugin, or offensive capability is installed or invoked by this toolkit.
+
+
+## Architecture, security, AI risk, and UX references (checked 2027-01-02)
+
+The procedures added in this revision are original first-party guidance informed by the following standards and research. These links are references, not copied source material or claims of compliance.
+
+| Source | Use in this toolkit | Redistribution |
+|---|---|---|
+| [C4 model](https://c4model.com/) | System context, container, component, code, dynamic, and deployment views for architecture communication | Linked only; no source copied |
+| [NIST SP 800-218 — Secure Software Development Framework (SSDF) v1.1](https://csrc.nist.gov/Pubs/sp/800/218/Final) | Secure software development practices across planning, implementation, verification, and release | Linked only; no source copied; check NIST publication page for revision status |
+| [OWASP Application Security Verification Standard (ASVS)](https://asvs.owasp.org/) | Risk-proportionate requirements for design, development, and application security verification; current site identifies ASVS 5.0.0 as stable | Linked only; no source copied |
+| [NIST AI RMF Generative AI Profile (AI 600-1)](https://doi.org/10.6028/NIST.AI.600-1) | AI risk identification, management, and evaluation across the generative-AI lifecycle | Linked only; no source copied |
+| [W3C Web Content Accessibility Guidelines (WCAG) 2.2](https://www.w3.org/TR/WCAG22/) | Testable accessibility requirements for web content and interactions | Linked only; no source copied |
+| [Sweller (1988), Cognitive Load During Problem Solving: Effects on Learning](https://doi.org/10.1207/s15516709cog1202_4) | Research reference for cognitive load as a design and learning consideration | Linked only; no source copied |
+| [Hick (1952), On the Rate of Gain of Information](https://doi.org/10.1080/17470215208416600) | Research reference for the relationship between choice uncertainty and response time | Linked only; no source copied |
+| [Fitts (1954), The Information Capacity of the Human Motor System in Controlling the Amplitude of Movement](https://pubmed.ncbi.nlm.nih.gov/13174710/) | Research reference for target size, distance, and pointing performance | Linked only; no source copied |
+
+Design heuristics are context-dependent hypotheses and should be validated with representative user tasks. None of these references alone proves security, accessibility, usability, or AI reliability.
